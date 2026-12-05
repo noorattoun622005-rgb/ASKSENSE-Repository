@@ -1,0 +1,9 @@
+model_name,classifier,target,experiment,stop_words,n_classes,n_word_features,n_char_features,C,alpha,min_df,trained_on,saved_with_sklearn,validation_accuracy,validation_macro_f1
+lr_coarse_with_stopwords,LogisticRegression,coarse,A,none,6,6325,25765,10.0,,2,train.csv only,1.6.1,0.9013035381750466,0.8874713653673417
+lr_coarse_no_stopwords,LogisticRegression,coarse,B,english,6,22337,46326,30.0,,1,train.csv only,1.6.1,0.8696461824953445,0.8550835721917198
+nb_coarse_with_stopwords,MultinomialNB,coarse,A,none,6,6325,25765,,0.5,2,train.csv only,1.6.1,0.839851024208566,0.825737742792891
+nb_coarse_no_stopwords,MultinomialNB,coarse,B,english,6,2066,18927,,0.5,3,train.csv only,1.6.1,0.7392923649906891,0.7412523634745857
+lr_fine_with_stopwords,LogisticRegression,fine,A,none,50,3395,18927,10.0,,3,train.csv only,1.6.1,0.8286778398510242,0.7304035487952156
+lr_fine_no_stopwords,LogisticRegression,fine,B,english,50,3888,25765,10.0,,2,train.csv only,1.6.1,0.7839851024208566,0.6996301678189809
+nb_fine_with_stopwords,MultinomialNB,fine,A,none,50,3395,18927,,0.05,3,train.csv only,1.6.1,0.7206703910614525,0.6077925642433346
+nb_fine_no_stopwords,MultinomialNB,fine,B,english,50,2066,18927,,0.05,3,train.csv only,1.6.1,0.6163873370577281,0.5058920489564841

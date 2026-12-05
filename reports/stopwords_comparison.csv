@@ -1,0 +1,5 @@
+classifier,target,test_accuracy_with,test_accuracy_without,accuracy_diff_pp,test_macro_f1_with,test_macro_f1_without,macro_f1_diff_pp,fixed_label_macro_f1_diff_pp,validation_accuracy_diff_pp,validation_macro_f1_diff_pp,only_with_correct,only_without_correct,verdict
+LogisticRegression,coarse,0.89,0.854,3.600000000000003,0.878874527651976,0.8495443661082059,2.9330161543770106,2.9330161543770106,3.165735567970207,3.2387793175621904,30,12,keeping stop words is better on both metrics
+LogisticRegression,fine,0.806,0.808,-0.20000000000000018,0.7091142620091568,0.7174024204062434,-0.828815839708652,-0.6962053053552797,4.469273743016755,3.077338097623472,16,17,removing stop words is better on both metrics
+MultinomialNB,coarse,0.832,0.728,10.399999999999999,0.8339141223402073,0.7523813141873567,8.153280815285068,8.153280815285068,10.0558659217877,8.448537931830536,61,9,keeping stop words is better on both metrics
+MultinomialNB,fine,0.728,0.6,12.8,0.5349799859788691,0.44475724767996094,9.022273829890814,7.578710017108286,10.42830540037244,10.190051528685052,67,3,keeping stop words is better on both metrics

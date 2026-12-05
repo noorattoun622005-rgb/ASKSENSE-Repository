@@ -1,0 +1,878 @@
+sample_id,raw_question,question,model_name,classifier,classification_level,experiment,stop_words_setting,true_label,predicted_label,confidence,true_coarse,predicted_coarse,cross_coarse_error,question_length_words
+7,What is Australia 's national flower ?,what is australia 's national flower ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,DESC,0.40676770225991044,ENTY,DESC,True,7
+16,What metal has the highest melting point ?,what metal has the highest melting point ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,LOC,0.5659788707923702,ENTY,LOC,True,8
+27,What imaginary line is halfway between the North and South Poles ?,what imaginary line is halfway between the north and south poles ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,LOC,ENTY,0.46572599542012555,LOC,ENTY,True,12
+29,What hemisphere is the Philippines in ?,what hemisphere is the philippines in ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,LOC,ENTY,0.41364556474081526,LOC,ENTY,True,7
+44,What is the proper name for a female walrus ?,what is the proper name for a female walrus ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,DESC,0.3806382457178178,ENTY,DESC,True,10
+54,What is done with worn or outdated flags ?,what is done with worn or outdated flags ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,DESC,ENTY,0.39843517193203914,DESC,ENTY,True,9
+59,What is the speed hummingbirds fly ?,what is the speed hummingbirds fly ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,NUM,ENTY,0.620631998805488,NUM,ENTY,True,7
+90,The U.S. Department of Treasury first issued paper currency for the U.S. during which war ?,the u.s. department of treasury first issued paper currency for the u.s. during which war ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,HUM,0.5142512987483122,ENTY,HUM,True,16
+94,What is the oldest university in the US ?,what is the oldest university in the us ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,HUM,LOC,0.4013615841504139,HUM,LOC,True,9
+99,What is the longest major league baseball-winning streak ?,what is the longest major league baseball-winning streak ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,HUM,0.5367263218159164,ENTY,HUM,True,9
+107,What is the Ohio state bird ?,what is the ohio state bird ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,LOC,0.5849857871287021,ENTY,LOC,True,7
+113,What is the name of Neil Armstrong 's wife ?,what is the name of neil armstrong 's wife ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,HUM,ENTY,0.7381015572162468,HUM,ENTY,True,10
+114,What is Hawaii 's state flower ?,what is hawaii 's state flower ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,LOC,0.760382139735607,ENTY,LOC,True,7
+121,What is the diameter of a golf ball ?,what is the diameter of a golf ball ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,NUM,DESC,0.4329648735564984,NUM,DESC,True,9
+124,What is the earth 's diameter ?,what is the earth 's diameter ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,NUM,DESC,0.4431517654169966,NUM,DESC,True,7
+127,During which season do most thunderstorms occur ?,during which season do most thunderstorms occur ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,NUM,ENTY,0.626414451151967,NUM,ENTY,True,8
+158,In the late 1700 's British convicts were used to populate which colony ?,in the late 1700 's british convicts were used to populate which colony ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,LOC,ENTY,0.5288667134299105,LOC,ENTY,True,14
+165,What peninsula is Spain part of ?,what peninsula is spain part of ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,LOC,ENTY,0.711878516010973,LOC,ENTY,True,7
+184,What is natural gas composed of ?,what is natural gas composed of ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,DESC,0.5626466267250434,ENTY,DESC,True,7
+189,What is the birthstone for June ?,what is the birthstone for june ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,DESC,0.6784400858589509,ENTY,DESC,True,7
+190,What is the sales tax in Minnesota ?,what is the sales tax in minnesota ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,DESC,0.6136254571979602,ENTY,DESC,True,8
+191,What is the distance in miles from the earth to the sun ?,what is the distance in miles from the earth to the sun ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,NUM,LOC,0.3812993369574277,NUM,LOC,True,13
+204,What is the melting point of copper ?,what is the melting point of copper ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,NUM,DESC,0.8363897986264893,NUM,DESC,True,8
+223,"What is the electrical output in Madrid , Spain ?","what is the electrical output in madrid , spain ?",lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,DESC,0.5596893294411018,ENTY,DESC,True,10
+240,What French province is cognac produced in ?,what french province is cognac produced in ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,LOC,ENTY,0.6505919950931803,LOC,ENTY,True,8
+249,What is the criterion for being legally blind ?,what is the criterion for being legally blind ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,DESC,0.45742578583286175,ENTY,DESC,True,9
+256,What is the depth of the Nile river ?,what is the depth of the nile river ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,NUM,LOC,0.8852150020951927,NUM,LOC,True,9
+265,What does the word fortnight mean ?,what does the word fortnight mean ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,DESC,ABBR,0.6548142824135769,DESC,ABBR,True,7
+275,What is the esophagus used for ?,what is the esophagus used for ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,DESC,ENTY,0.6084522686115622,DESC,ENTY,True,7
+325,What does the technical term ISDN mean ?,what does the technical term isdn mean ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ABBR,DESC,0.906288745847337,ABBR,DESC,True,8
+334,What is the melting point of gold ?,what is the melting point of gold ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,NUM,DESC,0.6547284837302461,NUM,DESC,True,8
+341,What was President Lyndon Johnson 's reform program called ?,what was president lyndon johnson 's reform program called ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,HUM,0.5260017430679447,ENTY,HUM,True,10
+346,Name a stimulant .,name a stimulant .,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,HUM,0.7098801895487877,ENTY,HUM,True,4
+352,What is the Illinois state flower ?,what is the illinois state flower ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,LOC,0.5902592495602639,ENTY,LOC,True,7
+353,What is Maryland 's state bird ?,what is maryland 's state bird ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,LOC,0.5527337992434127,ENTY,LOC,True,7
+356,What is the speed of light ?,what is the speed of light ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,NUM,ENTY,0.6184229906753562,NUM,ENTY,True,7
+357,What is the width of a football field ?,what is the width of a football field ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,NUM,DESC,0.49465119947723957,NUM,DESC,True,9
+361,What does ciao mean ?,what does ciao mean ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,DESC,ABBR,0.5229546788108311,DESC,ABBR,True,5
+362,What is the only artery that carries blue blood from the heart to the lungs ?,what is the only artery that carries blue blood from the heart to the lungs ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,DESC,0.5726171592787742,ENTY,DESC,True,16
+365,"What is the elevation of St. Louis , MO ?","what is the elevation of st. louis , mo ?",lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,NUM,DESC,0.6591067792843164,NUM,DESC,True,10
+370,What is the atomic weight of silver ?,what is the atomic weight of silver ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,NUM,ENTY,0.48731532871947536,NUM,ENTY,True,8
+373,What is mad cow disease ?,what is mad cow disease ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,DESC,ENTY,0.7996337840660646,DESC,ENTY,True,6
+374,Name a food high in zinc .,name a food high in zinc .,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,HUM,0.5933022198036136,ENTY,HUM,True,7
+400,What is Shakespeare 's nickname ?,what is shakespeare 's nickname ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,HUM,DESC,0.39575511972789684,HUM,DESC,True,6
+401,What is the heaviest naturally occurring element ?,what is the heaviest naturally occurring element ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,DESC,0.6567050136267052,ENTY,DESC,True,8
+414,What is the state flower of Michigan ?,what is the state flower of michigan ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,LOC,0.3535800730962394,ENTY,LOC,True,8
+421,What are Canada 's two territories ?,what are canada 's two territories ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,LOC,DESC,0.7410497225827953,LOC,DESC,True,7
+425,What monastery was raided by Vikings in the late eighth century ?,what monastery was raided by vikings in the late eighth century ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,HUM,0.5028889386627444,ENTY,HUM,True,12
+431,What is the name given to the Tiger at Louisiana State University ?,what is the name given to the tiger at louisiana state university ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,HUM,0.34031680650205093,ENTY,HUM,True,13
+439,What is the smallest bird in Britain ?,what is the smallest bird in britain ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,LOC,0.510360928185325,ENTY,LOC,True,8
+443,What is the scientific name for elephant ?,what is the scientific name for elephant ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,DESC,0.44555474835380304,ENTY,DESC,True,8
+460,What did Jesse Jackson organize ?,what did jesse jackson organize ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,HUM,ENTY,0.8234332055549327,HUM,ENTY,True,6
+461,What is New York 's state bird ?,what is new york 's state bird ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,LOC,0.6799764911954862,ENTY,LOC,True,8
+489,In what spacecraft did U.S. astronaut Alan Shepard make his historic 1961 flight ?,in what spacecraft did u.s. astronaut alan shepard make his historic 1961 flight ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,HUM,0.34679165796087724,ENTY,HUM,True,14
+498,What is the birthstone of October ?,what is the birthstone of october ?,lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,ENTY,NUM,0.3524039582757766,ENTY,NUM,True,7
+4,When did Hawaii become a state ?,when did hawaii become a state ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,NUM,LOC,0.5626234575773026,NUM,LOC,True,7
+7,What is Australia 's national flower ?,what is australia 's national flower ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,LOC,0.3667778920411359,ENTY,LOC,True,7
+11,What person 's head is on a dime ?,what person 's head is on a dime ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,HUM,DESC,0.4175058725125359,HUM,DESC,True,9
+16,What metal has the highest melting point ?,what metal has the highest melting point ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,LOC,0.6472743936194428,ENTY,LOC,True,8
+27,What imaginary line is halfway between the North and South Poles ?,what imaginary line is halfway between the north and south poles ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,LOC,ENTY,0.4393844599369622,LOC,ENTY,True,12
+29,What hemisphere is the Philippines in ?,what hemisphere is the philippines in ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,LOC,NUM,0.27535804620067633,LOC,NUM,True,7
+32,What are invertebrates ?,what are invertebrates ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,DESC,ENTY,0.3968536686600356,DESC,ENTY,True,4
+44,What is the proper name for a female walrus ?,what is the proper name for a female walrus ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,HUM,0.4422977957502557,ENTY,HUM,True,10
+59,What is the speed hummingbirds fly ?,what is the speed hummingbirds fly ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,NUM,ENTY,0.5208025728190955,NUM,ENTY,True,7
+67,What are spider veins ?,what are spider veins ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,DESC,ENTY,0.6500141301669304,DESC,ENTY,True,5
+75,What is the pH scale ?,what is the ph scale ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,DESC,ENTY,0.4700605909491613,DESC,ENTY,True,6
+91,What is desktop publishing ?,what is desktop publishing ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,DESC,ENTY,0.45689405113085246,DESC,ENTY,True,5
+99,What is the longest major league baseball-winning streak ?,what is the longest major league baseball-winning streak ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,HUM,0.8619547632779752,ENTY,HUM,True,9
+107,What is the Ohio state bird ?,what is the ohio state bird ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,LOC,0.8819709705414576,ENTY,LOC,True,7
+110,What color is a poison arrow frog ?,what color is a poison arrow frog ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,DESC,0.943151902006434,ENTY,DESC,True,8
+112,What is the length of the coastline of the state of Alaska ?,what is the length of the coastline of the state of alaska ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,NUM,LOC,0.8056621470226866,NUM,LOC,True,13
+114,What is Hawaii 's state flower ?,what is hawaii 's state flower ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,LOC,0.9334476352461927,ENTY,LOC,True,7
+117,What mineral helps prevent osteoporosis ?,what mineral helps prevent osteoporosis ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,DESC,0.4791281309805052,ENTY,DESC,True,6
+121,What is the diameter of a golf ball ?,what is the diameter of a golf ball ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,NUM,ENTY,0.8197469644432249,NUM,ENTY,True,9
+124,What is the earth 's diameter ?,what is the earth 's diameter ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,NUM,ENTY,0.4529695584949514,NUM,ENTY,True,7
+127,During which season do most thunderstorms occur ?,during which season do most thunderstorms occur ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,NUM,ENTY,0.41749325534344695,NUM,ENTY,True,8
+147,What were Christopher Columbus ' three ships ?,what were christopher columbus ' three ships ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,DESC,0.5598713169715723,ENTY,DESC,True,8
+158,In the late 1700 's British convicts were used to populate which colony ?,in the late 1700 's british convicts were used to populate which colony ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,LOC,ENTY,0.6888262198868058,LOC,ENTY,True,14
+165,What peninsula is Spain part of ?,what peninsula is spain part of ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,LOC,ENTY,0.46922094706726303,LOC,ENTY,True,7
+168,What state has the least amount of rain per year ?,what state has the least amount of rain per year ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,LOC,NUM,0.7690730828838303,LOC,NUM,True,11
+175,What U.S. state 's motto is `` Live free or Die '' ?,"what u.s. state 's motto is "" live free or die "" ?",lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,LOC,DESC,0.6952092248591003,LOC,DESC,True,13
+184,What is natural gas composed of ?,what is natural gas composed of ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,DESC,0.5938197683044831,ENTY,DESC,True,7
+186,What French ruler was defeated at the battle of Waterloo ?,what french ruler was defeated at the battle of waterloo ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,HUM,ENTY,0.7256036180509394,HUM,ENTY,True,11
+189,What is the birthstone for June ?,what is the birthstone for june ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,DESC,0.831204004041366,ENTY,DESC,True,7
+190,What is the sales tax in Minnesota ?,what is the sales tax in minnesota ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,DESC,0.5228769603010042,ENTY,DESC,True,8
+191,What is the distance in miles from the earth to the sun ?,what is the distance in miles from the earth to the sun ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,NUM,LOC,0.5192943605133162,NUM,LOC,True,13
+204,What is the melting point of copper ?,what is the melting point of copper ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,NUM,DESC,0.5859769288649277,NUM,DESC,True,8
+212,What province is Montreal in ?,what province is montreal in ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,LOC,DESC,0.3170355970176473,LOC,DESC,True,6
+223,"What is the electrical output in Madrid , Spain ?","what is the electrical output in madrid , spain ?",lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,DESC,0.49917582133434824,ENTY,DESC,True,10
+227,What does your spleen do ?,what does your spleen do ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,DESC,ENTY,0.43730408182046954,DESC,ENTY,True,6
+240,What French province is cognac produced in ?,what french province is cognac produced in ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,LOC,ENTY,0.6331932520584428,LOC,ENTY,True,8
+255,What planet is known as the `` red '' planet ?,"what planet is known as the "" red "" planet ?",lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,LOC,DESC,0.8742935267221718,LOC,DESC,True,11
+256,What is the depth of the Nile river ?,what is the depth of the nile river ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,NUM,LOC,0.9857385794342927,NUM,LOC,True,9
+259,Mexican pesos are worth what in U.S. dollars ?,mexican pesos are worth what in u.s. dollars ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,NUM,LOC,0.3289651929468465,NUM,LOC,True,9
+265,What does the word fortnight mean ?,what does the word fortnight mean ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,DESC,ABBR,0.6828149290283468,DESC,ABBR,True,7
+275,What is the esophagus used for ?,what is the esophagus used for ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,DESC,ENTY,0.9689662184971057,DESC,ENTY,True,7
+287,What are Quaaludes ?,what are quaaludes ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,DESC,ENTY,0.47504391218199454,DESC,ENTY,True,4
+296,What color is indigo ?,what color is indigo ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,DESC,0.9162763693546283,ENTY,DESC,True,5
+322,What is TMJ ?,what is tmj ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ABBR,DESC,0.9417585715146504,ABBR,DESC,True,4
+325,What does the technical term ISDN mean ?,what does the technical term isdn mean ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ABBR,DESC,0.9690303356347381,ABBR,DESC,True,8
+329,What is the Milky Way ?,what is the milky way ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,DESC,ENTY,0.5878548176101985,DESC,ENTY,True,6
+334,What is the melting point of gold ?,what is the melting point of gold ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,NUM,DESC,0.5421730044220447,NUM,DESC,True,8
+341,What was President Lyndon Johnson 's reform program called ?,what was president lyndon johnson 's reform program called ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,HUM,0.687022093140947,ENTY,HUM,True,10
+352,What is the Illinois state flower ?,what is the illinois state flower ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,LOC,0.7897941000352328,ENTY,LOC,True,7
+353,What is Maryland 's state bird ?,what is maryland 's state bird ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,LOC,0.8760256805431826,ENTY,LOC,True,7
+356,What is the speed of light ?,what is the speed of light ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,NUM,ENTY,0.6961974703107254,NUM,ENTY,True,7
+357,What is the width of a football field ?,what is the width of a football field ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,NUM,DESC,0.32993498772023405,NUM,DESC,True,9
+362,What is the only artery that carries blue blood from the heart to the lungs ?,what is the only artery that carries blue blood from the heart to the lungs ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,DESC,0.29705615946756897,ENTY,DESC,True,16
+365,"What is the elevation of St. Louis , MO ?","what is the elevation of st. louis , mo ?",lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,NUM,DESC,0.6637104376250235,NUM,DESC,True,10
+370,What is the atomic weight of silver ?,what is the atomic weight of silver ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,NUM,ENTY,0.7035403312082221,NUM,ENTY,True,8
+373,What is mad cow disease ?,what is mad cow disease ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,DESC,ENTY,0.7816494406315446,DESC,ENTY,True,6
+380,Who killed John F. Kennedy ?,who killed john f. kennedy ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,HUM,ENTY,0.6970936130712694,HUM,ENTY,True,6
+382,What birthstone is turquoise ?,what birthstone is turquoise ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,DESC,0.4651412691456824,ENTY,DESC,True,5
+414,What is the state flower of Michigan ?,what is the state flower of michigan ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,LOC,0.7423943980526064,ENTY,LOC,True,8
+421,What are Canada 's two territories ?,what are canada 's two territories ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,LOC,DESC,0.4060195995710239,LOC,DESC,True,7
+422,What was the name of the plane Lindbergh flew solo across the Atlantic ?,what was the name of the plane lindbergh flew solo across the atlantic ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,HUM,0.45760194571068236,ENTY,HUM,True,14
+431,What is the name given to the Tiger at Louisiana State University ?,what is the name given to the tiger at louisiana state university ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,LOC,0.5183852797947731,ENTY,LOC,True,13
+439,What is the smallest bird in Britain ?,what is the smallest bird in britain ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,LOC,0.48722567201252076,ENTY,LOC,True,8
+441,What gasses are in the troposphere ?,what gasses are in the troposphere ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,DESC,0.3500904832865427,ENTY,DESC,True,7
+443,What is the scientific name for elephant ?,what is the scientific name for elephant ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,DESC,0.7532018021107333,ENTY,DESC,True,8
+454,How cold should a refrigerator be ?,how cold should a refrigerator be ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,NUM,DESC,0.7251432470661556,NUM,DESC,True,7
+460,What did Jesse Jackson organize ?,what did jesse jackson organize ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,HUM,ENTY,0.3347288104955648,HUM,ENTY,True,6
+461,What is New York 's state bird ?,what is new york 's state bird ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,LOC,0.6363142496062242,ENTY,LOC,True,8
+469,What is compounded interest ?,what is compounded interest ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,DESC,ENTY,0.3524908476978888,DESC,ENTY,True,5
+478,What color are crickets ?,what color are crickets ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,DESC,0.7526750790385793,ENTY,DESC,True,5
+481,What precious stone is a form of pure carbon ?,what precious stone is a form of pure carbon ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,DESC,0.48589953901542116,ENTY,DESC,True,10
+488,What is the source of natural gas ?,what is the source of natural gas ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,DESC,0.5473368241292912,ENTY,DESC,True,8
+489,In what spacecraft did U.S. astronaut Alan Shepard make his historic 1961 flight ?,in what spacecraft did u.s. astronaut alan shepard make his historic 1961 flight ?,lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,ENTY,HUM,0.32162512401849486,ENTY,HUM,True,14
+7,What is Australia 's national flower ?,what is australia 's national flower ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,LOC,0.5185837777181439,ENTY,LOC,True,7
+16,What metal has the highest melting point ?,what metal has the highest melting point ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,LOC,0.9813266936917063,ENTY,LOC,True,8
+26,What is caffeine ?,what is caffeine ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,DESC,ENTY,0.7028313704513266,DESC,ENTY,True,4
+29,What hemisphere is the Philippines in ?,what hemisphere is the philippines in ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,LOC,ENTY,0.42803709309389487,LOC,ENTY,True,7
+34,When did John F. Kennedy get elected as President ?,when did john f. kennedy get elected as president ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,NUM,HUM,0.7922297465403768,NUM,HUM,True,10
+59,What is the speed hummingbirds fly ?,what is the speed hummingbirds fly ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,NUM,ENTY,0.45258055499481986,NUM,ENTY,True,7
+67,What are spider veins ?,what are spider veins ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,DESC,ENTY,0.7835052922563057,DESC,ENTY,True,5
+90,The U.S. Department of Treasury first issued paper currency for the U.S. during which war ?,the u.s. department of treasury first issued paper currency for the u.s. during which war ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,HUM,0.8088817561960301,ENTY,HUM,True,16
+91,What is desktop publishing ?,what is desktop publishing ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,DESC,ENTY,0.5617726120739082,DESC,ENTY,True,5
+94,What is the oldest university in the US ?,what is the oldest university in the us ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,HUM,LOC,0.7404447970177536,HUM,LOC,True,9
+98,What are coral reefs ?,what are coral reefs ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,DESC,ENTY,0.4963569382927152,DESC,ENTY,True,5
+99,What is the longest major league baseball-winning streak ?,what is the longest major league baseball-winning streak ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,HUM,0.9544534689527258,ENTY,HUM,True,9
+106,"The sun 's core , what is the temperature ?","the sun 's core , what is the temperature ?",nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,NUM,ENTY,0.4048151561208489,NUM,ENTY,True,10
+107,What is the Ohio state bird ?,what is the ohio state bird ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,LOC,0.5539928176919575,ENTY,LOC,True,7
+112,What is the length of the coastline of the state of Alaska ?,what is the length of the coastline of the state of alaska ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,NUM,LOC,0.8823033495083008,NUM,LOC,True,13
+113,What is the name of Neil Armstrong 's wife ?,what is the name of neil armstrong 's wife ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,HUM,ENTY,0.49220030795534203,HUM,ENTY,True,10
+114,What is Hawaii 's state flower ?,what is hawaii 's state flower ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,LOC,0.8363512851000389,ENTY,LOC,True,7
+117,What mineral helps prevent osteoporosis ?,what mineral helps prevent osteoporosis ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,DESC,0.7028107635034458,ENTY,DESC,True,6
+118,What was the last year that the Chicago Cubs won the World Series ?,what was the last year that the chicago cubs won the world series ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,NUM,HUM,0.8030293466081718,NUM,HUM,True,14
+121,What is the diameter of a golf ball ?,what is the diameter of a golf ball ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,NUM,ENTY,0.813626834728457,NUM,ENTY,True,9
+127,During which season do most thunderstorms occur ?,during which season do most thunderstorms occur ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,NUM,ENTY,0.6952199211761859,NUM,ENTY,True,8
+133,What was the first satellite to go into space ?,what was the first satellite to go into space ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,HUM,0.4791403597500418,ENTY,HUM,True,10
+152,What are sunspots ?,what are sunspots ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,DESC,ENTY,0.5390263815216595,DESC,ENTY,True,4
+158,In the late 1700 's British convicts were used to populate which colony ?,in the late 1700 's british convicts were used to populate which colony ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,LOC,ENTY,0.7706724113010829,LOC,ENTY,True,14
+161,What are polymers ?,what are polymers ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,DESC,ENTY,0.5270816856240084,DESC,ENTY,True,4
+165,What peninsula is Spain part of ?,what peninsula is spain part of ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,LOC,ENTY,0.5813322788922403,LOC,ENTY,True,7
+178,What primary colors do you mix to make orange ?,what primary colors do you mix to make orange ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,DESC,0.6503017811853773,ENTY,DESC,True,10
+184,What is natural gas composed of ?,what is natural gas composed of ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,DESC,0.5242492419918809,ENTY,DESC,True,7
+189,What is the birthstone for June ?,what is the birthstone for june ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,DESC,0.6128374412619508,ENTY,DESC,True,7
+190,What is the sales tax in Minnesota ?,what is the sales tax in minnesota ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,DESC,0.6985515590163061,ENTY,DESC,True,8
+193,When was the first Wal-Mart store opened ?,when was the first wal-mart store opened ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,NUM,HUM,0.694441887720016,NUM,HUM,True,8
+200,What is the name of the satellite that the Soviet Union sent into space in 1957 ?,what is the name of the satellite that the soviet union sent into space in 1957 ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,HUM,0.8503053373716752,ENTY,HUM,True,17
+201,What city 's newspaper is called `` The Enquirer '' ?,"what city 's newspaper is called "" the enquirer "" ?",nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,LOC,ENTY,0.6166503764337122,LOC,ENTY,True,11
+204,What is the melting point of copper ?,what is the melting point of copper ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,NUM,DESC,0.8028547960282573,NUM,DESC,True,8
+212,What province is Montreal in ?,what province is montreal in ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,LOC,ENTY,0.37463571369828086,LOC,ENTY,True,6
+213,What New York City structure is also known as the Twin Towers ?,what new york city structure is also known as the twin towers ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,LOC,HUM,0.4834732338582286,LOC,HUM,True,13
+223,"What is the electrical output in Madrid , Spain ?","what is the electrical output in madrid , spain ?",nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,DESC,0.4830051878954698,ENTY,DESC,True,10
+240,What French province is cognac produced in ?,what french province is cognac produced in ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,LOC,ENTY,0.6463651318552658,LOC,ENTY,True,8
+255,What planet is known as the `` red '' planet ?,"what planet is known as the "" red "" planet ?",nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,LOC,ENTY,0.37673361350208584,LOC,ENTY,True,11
+256,What is the depth of the Nile river ?,what is the depth of the nile river ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,NUM,LOC,0.9322896548163147,NUM,LOC,True,9
+259,Mexican pesos are worth what in U.S. dollars ?,mexican pesos are worth what in u.s. dollars ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,NUM,LOC,0.39654436817533134,NUM,LOC,True,9
+275,What is the esophagus used for ?,what is the esophagus used for ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,DESC,ENTY,0.8519476259626139,DESC,ENTY,True,7
+279,What is a mirror made out of ?,what is a mirror made out of ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,DESC,0.6153509194050992,ENTY,DESC,True,8
+287,What are Quaaludes ?,what are quaaludes ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,DESC,ENTY,0.5266862614733803,DESC,ENTY,True,4
+302,What is solar wind ?,what is solar wind ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,DESC,ENTY,0.5324909050018708,DESC,ENTY,True,5
+319,What is the brightest star ?,what is the brightest star ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,LOC,ENTY,0.31636893876569827,LOC,ENTY,True,6
+321,When was President Kennedy shot ?,when was president kennedy shot ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,NUM,HUM,0.9628297024686235,NUM,HUM,True,6
+322,What is TMJ ?,what is tmj ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ABBR,DESC,0.78798574512664,ABBR,DESC,True,4
+325,What does the technical term ISDN mean ?,what does the technical term isdn mean ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ABBR,DESC,0.9931807830057292,ABBR,DESC,True,8
+327,What is the conversion rate between dollars and pounds ?,what is the conversion rate between dollars and pounds ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,NUM,DESC,0.6124441245665871,NUM,DESC,True,10
+329,What is the Milky Way ?,what is the milky way ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,DESC,ENTY,0.7965999952490417,DESC,ENTY,True,6
+334,What is the melting point of gold ?,what is the melting point of gold ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,NUM,DESC,0.49574156082751747,NUM,DESC,True,8
+338,What is Ursa Major ?,what is ursa major ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,DESC,HUM,0.6971077348895754,DESC,HUM,True,5
+341,What was President Lyndon Johnson 's reform program called ?,what was president lyndon johnson 's reform program called ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,HUM,0.9431320026149744,ENTY,HUM,True,10
+342,"What is the murder rate in Windsor , Ontario ?","what is the murder rate in windsor , ontario ?",nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,NUM,LOC,0.577767359653103,NUM,LOC,True,10
+352,What is the Illinois state flower ?,what is the illinois state flower ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,LOC,0.8173070372193697,ENTY,LOC,True,7
+353,What is Maryland 's state bird ?,what is maryland 's state bird ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,LOC,0.7474689770875703,ENTY,LOC,True,7
+356,What is the speed of light ?,what is the speed of light ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,NUM,ENTY,0.5420479134496269,NUM,ENTY,True,7
+357,What is the width of a football field ?,what is the width of a football field ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,NUM,HUM,0.6103602092859517,NUM,HUM,True,9
+365,"What is the elevation of St. Louis , MO ?","what is the elevation of st. louis , mo ?",nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,NUM,HUM,0.3004274970644393,NUM,HUM,True,10
+369,What soviet seaport is on the Black Sea ?,what soviet seaport is on the black sea ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,LOC,ENTY,0.37459878944348507,LOC,ENTY,True,9
+370,What is the atomic weight of silver ?,what is the atomic weight of silver ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,NUM,ENTY,0.5715230806844113,NUM,ENTY,True,8
+371,What currency do they use in Brazil ?,what currency do they use in brazil ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,DESC,0.5566696036027301,ENTY,DESC,True,8
+373,What is mad cow disease ?,what is mad cow disease ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,DESC,ENTY,0.9783213730683666,DESC,ENTY,True,6
+397,What is the sales tax rate in New York ?,what is the sales tax rate in new york ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,NUM,DESC,0.34658859359789645,NUM,DESC,True,10
+405,What city 's newspaper is called `` The Star '' ?,"what city 's newspaper is called "" the star "" ?",nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,LOC,ENTY,0.4883941903681398,LOC,ENTY,True,11
+408,When was the Boston tea party ?,when was the boston tea party ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,NUM,HUM,0.5060696943658517,NUM,HUM,True,7
+414,What is the state flower of Michigan ?,what is the state flower of michigan ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,LOC,0.5255951132540311,ENTY,LOC,True,8
+422,What was the name of the plane Lindbergh flew solo across the Atlantic ?,what was the name of the plane lindbergh flew solo across the atlantic ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,HUM,0.8783209367496174,ENTY,HUM,True,14
+425,What monastery was raided by Vikings in the late eighth century ?,what monastery was raided by vikings in the late eighth century ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,HUM,0.6535006659063747,ENTY,HUM,True,12
+431,What is the name given to the Tiger at Louisiana State University ?,what is the name given to the tiger at louisiana state university ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,HUM,0.42712119713888547,ENTY,HUM,True,13
+436,What is the spirometer test ?,what is the spirometer test ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,DESC,ENTY,0.513200272965479,DESC,ENTY,True,6
+439,What is the smallest bird in Britain ?,what is the smallest bird in britain ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,LOC,0.7112435881994088,ENTY,LOC,True,8
+441,What gasses are in the troposphere ?,what gasses are in the troposphere ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,NUM,0.39909181857591414,ENTY,NUM,True,7
+443,What is the scientific name for elephant ?,what is the scientific name for elephant ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,DESC,0.719099756198379,ENTY,DESC,True,8
+454,How cold should a refrigerator be ?,how cold should a refrigerator be ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,NUM,DESC,0.5280264804195928,NUM,DESC,True,7
+460,What did Jesse Jackson organize ?,what did jesse jackson organize ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,HUM,ENTY,0.36090347334446327,HUM,ENTY,True,6
+461,What is New York 's state bird ?,what is new york 's state bird ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,LOC,0.7010903892987358,ENTY,LOC,True,8
+467,"What chain store is headquartered in Bentonville , Arkansas ?","what chain store is headquartered in bentonville , arkansas ?",nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,HUM,LOC,0.6357727863221143,HUM,LOC,True,10
+468,What are solar cells ?,what are solar cells ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,DESC,ENTY,0.4547307375956842,DESC,ENTY,True,5
+480,What was the name of the first U.S. satellite sent into space ?,what was the name of the first u.s. satellite sent into space ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,HUM,0.5319644255203092,ENTY,HUM,True,13
+481,What precious stone is a form of pure carbon ?,what precious stone is a form of pure carbon ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,DESC,0.5033216526717891,ENTY,DESC,True,10
+489,In what spacecraft did U.S. astronaut Alan Shepard make his historic 1961 flight ?,in what spacecraft did u.s. astronaut alan shepard make his historic 1961 flight ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,HUM,0.5608254553118922,ENTY,HUM,True,14
+496,What is the money they use in Zambia ?,what is the money they use in zambia ?,nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,ENTY,DESC,0.4691161461456383,ENTY,DESC,True,9
+4,When did Hawaii become a state ?,when did hawaii become a state ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,LOC,0.7220400568541461,NUM,LOC,True,7
+7,What is Australia 's national flower ?,what is australia 's national flower ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,LOC,0.6636109823847803,ENTY,LOC,True,7
+14,When did Idaho become a state ?,when did idaho become a state ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,LOC,0.5510283942106915,NUM,LOC,True,7
+16,What metal has the highest melting point ?,what metal has the highest melting point ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,LOC,0.9747553671434201,ENTY,LOC,True,8
+23,What is bipolar disorder ?,what is bipolar disorder ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.2977986680058613,DESC,ENTY,True,5
+26,What is caffeine ?,what is caffeine ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.8026079831035043,DESC,ENTY,True,4
+29,What hemisphere is the Philippines in ?,what hemisphere is the philippines in ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,LOC,ENTY,0.482135086801256,LOC,ENTY,True,7
+32,What are invertebrates ?,what are invertebrates ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,NUM,0.2455223320348423,DESC,NUM,True,4
+34,When did John F. Kennedy get elected as President ?,when did john f. kennedy get elected as president ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,HUM,0.9054527102387401,NUM,HUM,True,10
+37,How far is the service line from the net in tennis ?,how far is the service line from the net in tennis ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,ENTY,0.3187516792012284,NUM,ENTY,True,12
+42,What is amitriptyline ?,what is amitriptyline ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.36231522663384536,DESC,ENTY,True,4
+43,What is a shaman ?,what is a shaman ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.4071090607384343,DESC,ENTY,True,5
+44,What is the proper name for a female walrus ?,what is the proper name for a female walrus ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,HUM,0.5081711072219245,ENTY,HUM,True,10
+50,What are amphibians ?,what are amphibians ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.3351104996518292,DESC,ENTY,True,4
+54,What is done with worn or outdated flags ?,what is done with worn or outdated flags ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.3540722515507241,DESC,ENTY,True,9
+59,What is the speed hummingbirds fly ?,what is the speed hummingbirds fly ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,ENTY,0.5233052887853321,NUM,ENTY,True,7
+65,Who was Abraham Lincoln ?,who was abraham lincoln ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,HUM,LOC,0.5989685521158682,HUM,LOC,True,5
+66,What do you call a newborn kangaroo ?,what do you call a newborn kangaroo ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,DESC,0.4801600425049414,ENTY,DESC,True,8
+67,What are spider veins ?,what are spider veins ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.7110459066019722,DESC,ENTY,True,5
+75,What is the pH scale ?,what is the ph scale ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.4950163813468697,DESC,ENTY,True,6
+81,When was the first liver transplant ?,when was the first liver transplant ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,HUM,0.5251017236057085,NUM,HUM,True,7
+90,The U.S. Department of Treasury first issued paper currency for the U.S. during which war ?,the u.s. department of treasury first issued paper currency for the u.s. during which war ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,HUM,0.8736043848207784,ENTY,HUM,True,16
+91,What is desktop publishing ?,what is desktop publishing ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.5746927733220086,DESC,ENTY,True,5
+94,What is the oldest university in the US ?,what is the oldest university in the us ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,HUM,LOC,0.5331653989615087,HUM,LOC,True,9
+98,What are coral reefs ?,what are coral reefs ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.4555367507347209,DESC,ENTY,True,5
+99,What is the longest major league baseball-winning streak ?,what is the longest major league baseball-winning streak ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,HUM,0.981589660140653,ENTY,HUM,True,9
+107,What is the Ohio state bird ?,what is the ohio state bird ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,LOC,0.6041701591942947,ENTY,LOC,True,7
+112,What is the length of the coastline of the state of Alaska ?,what is the length of the coastline of the state of alaska ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,LOC,0.908206206178395,NUM,LOC,True,13
+114,What is Hawaii 's state flower ?,what is hawaii 's state flower ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,LOC,0.9173360378292285,ENTY,LOC,True,7
+117,What mineral helps prevent osteoporosis ?,what mineral helps prevent osteoporosis ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,DESC,0.8093109355718997,ENTY,DESC,True,6
+118,What was the last year that the Chicago Cubs won the World Series ?,what was the last year that the chicago cubs won the world series ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,HUM,0.5892415276874424,NUM,HUM,True,14
+121,What is the diameter of a golf ball ?,what is the diameter of a golf ball ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,ENTY,0.8075796067513937,NUM,ENTY,True,9
+127,During which season do most thunderstorms occur ?,during which season do most thunderstorms occur ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,ENTY,0.46821487040972315,NUM,ENTY,True,8
+128,What is Wimbledon ?,what is wimbledon ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.5461998125744175,DESC,ENTY,True,4
+133,What was the first satellite to go into space ?,what was the first satellite to go into space ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,HUM,0.4918024334400223,ENTY,HUM,True,10
+134,What is foreclosure ?,what is foreclosure ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.4764683826251091,DESC,ENTY,True,4
+135,What is the major fault line near Kentucky ?,what is the major fault line near kentucky ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,LOC,0.5433579066146418,ENTY,LOC,True,9
+139,What are platelets ?,what are platelets ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.40191099192861124,DESC,ENTY,True,4
+144,What is poliomyelitis ?,what is poliomyelitis ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,HUM,0.31045237709183443,DESC,HUM,True,4
+152,What are sunspots ?,what are sunspots ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.5370555103199267,DESC,ENTY,True,4
+158,In the late 1700 's British convicts were used to populate which colony ?,in the late 1700 's british convicts were used to populate which colony ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,LOC,ENTY,0.6631185491705353,LOC,ENTY,True,14
+161,What are polymers ?,what are polymers ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.4232527585919774,DESC,ENTY,True,4
+165,What peninsula is Spain part of ?,what peninsula is spain part of ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,LOC,ENTY,0.590292563087788,LOC,ENTY,True,7
+167,What is acetaminophen ?,what is acetaminophen ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.40067963336943724,DESC,ENTY,True,4
+168,What state has the least amount of rain per year ?,what state has the least amount of rain per year ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,LOC,NUM,0.6159264714027022,LOC,NUM,True,11
+172,When is the summer solstice ?,when is the summer solstice ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,LOC,0.41750046827116205,NUM,LOC,True,6
+173,What is supernova ?,what is supernova ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,HUM,0.44897810637594976,DESC,HUM,True,4
+177,When was the first stamp issued ?,when was the first stamp issued ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,HUM,0.42400742468111496,NUM,HUM,True,7
+178,What primary colors do you mix to make orange ?,what primary colors do you mix to make orange ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,DESC,0.6009757550664437,ENTY,DESC,True,10
+184,What is natural gas composed of ?,what is natural gas composed of ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,DESC,0.4865267190538039,ENTY,DESC,True,7
+188,Where did Howard Hughes die ?,where did howard hughes die ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,LOC,NUM,0.827706310039171,LOC,NUM,True,6
+189,What is the birthstone for June ?,what is the birthstone for june ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,DESC,0.38205144034148525,ENTY,DESC,True,7
+190,What is the sales tax in Minnesota ?,what is the sales tax in minnesota ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,DESC,0.45278540788207716,ENTY,DESC,True,8
+193,When was the first Wal-Mart store opened ?,when was the first wal-mart store opened ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,HUM,0.7921740088590252,NUM,HUM,True,8
+200,What is the name of the satellite that the Soviet Union sent into space in 1957 ?,what is the name of the satellite that the soviet union sent into space in 1957 ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,HUM,0.9195681599536082,ENTY,HUM,True,17
+201,What city 's newspaper is called `` The Enquirer '' ?,"what city 's newspaper is called "" the enquirer "" ?",nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,LOC,ENTY,0.7234110694271256,LOC,ENTY,True,11
+204,What is the melting point of copper ?,what is the melting point of copper ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,DESC,0.7407939878025712,NUM,DESC,True,8
+212,What province is Montreal in ?,what province is montreal in ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,LOC,ENTY,0.4721954681817019,LOC,ENTY,True,6
+213,What New York City structure is also known as the Twin Towers ?,what new york city structure is also known as the twin towers ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,LOC,HUM,0.43233845459689835,LOC,HUM,True,13
+214,What is fungus ?,what is fungus ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.5774209759206794,DESC,ENTY,True,4
+221,What year was the Mona Lisa painted ?,what year was the mona lisa painted ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,HUM,0.6508196959026417,NUM,HUM,True,8
+235,What is sonar ?,what is sonar ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.3453928384764313,DESC,ENTY,True,4
+240,What French province is cognac produced in ?,what french province is cognac produced in ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,LOC,ENTY,0.7521159441761293,LOC,ENTY,True,8
+241,What is Valentine 's Day ?,what is valentine 's day ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,NUM,0.46140116634006023,DESC,NUM,True,6
+244,What is bandwidth ?,what is bandwidth ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.3543891604599526,DESC,ENTY,True,4
+250,Who is the tallest man in the world ?,who is the tallest man in the world ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,HUM,LOC,0.7420183659752407,HUM,LOC,True,9
+255,What planet is known as the `` red '' planet ?,"what planet is known as the "" red "" planet ?",nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,LOC,DESC,0.5426997056611172,LOC,DESC,True,11
+256,What is the depth of the Nile river ?,what is the depth of the nile river ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,LOC,0.9707730765160172,NUM,LOC,True,9
+259,Mexican pesos are worth what in U.S. dollars ?,mexican pesos are worth what in u.s. dollars ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,LOC,0.43078425066662274,NUM,LOC,True,9
+269,How did Janice Joplin die ?,how did janice joplin die ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,NUM,0.6097234192301813,DESC,NUM,True,6
+274,What is peyote ?,what is peyote ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.3107677278391824,DESC,ENTY,True,4
+275,What is the esophagus used for ?,what is the esophagus used for ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.9184843738135692,DESC,ENTY,True,7
+276,What is viscosity ?,what is viscosity ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,LOC,0.34989732281884883,DESC,LOC,True,4
+287,What are Quaaludes ?,what are quaaludes ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.4338347110521738,DESC,ENTY,True,4
+289,What is strep throat ?,what is strep throat ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.3298850303047603,DESC,ENTY,True,5
+293,What do you call a professional map drawer ?,what do you call a professional map drawer ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,HUM,0.6603132718354198,ENTY,HUM,True,9
+295,What is hybridization ?,what is hybridization ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,HUM,0.3391063813037878,DESC,HUM,True,4
+302,What is solar wind ?,what is solar wind ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.5466129919806039,DESC,ENTY,True,5
+311,Where is the Eiffel Tower ?,where is the eiffel tower ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,LOC,DESC,0.5249380015995972,LOC,DESC,True,6
+319,What is the brightest star ?,what is the brightest star ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,LOC,HUM,0.544200682080807,LOC,HUM,True,6
+321,When was President Kennedy shot ?,when was president kennedy shot ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,HUM,0.9918162316077739,NUM,HUM,True,6
+322,What is TMJ ?,what is tmj ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ABBR,DESC,0.4144121639830803,ABBR,DESC,True,4
+325,What does the technical term ISDN mean ?,what does the technical term isdn mean ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ABBR,DESC,0.9937652293198129,ABBR,DESC,True,8
+328,When was Abraham Lincoln born ?,when was abraham lincoln born ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,LOC,0.5202509611512409,NUM,LOC,True,6
+329,What is the Milky Way ?,what is the milky way ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.8424282752333093,DESC,ENTY,True,6
+330,What is mold ?,what is mold ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.5177369328438866,DESC,ENTY,True,4
+333,What is the name of William Penn 's ship ?,what is the name of william penn 's ship ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,HUM,0.5220286849780059,ENTY,HUM,True,10
+334,What is the melting point of gold ?,what is the melting point of gold ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,DESC,0.3976188066751385,NUM,DESC,True,8
+338,What is Ursa Major ?,what is ursa major ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,HUM,0.8621954440688259,DESC,HUM,True,5
+341,What was President Lyndon Johnson 's reform program called ?,what was president lyndon johnson 's reform program called ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,HUM,0.9015712846327965,ENTY,HUM,True,10
+342,"What is the murder rate in Windsor , Ontario ?","what is the murder rate in windsor , ontario ?",nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,LOC,0.6952876600946073,NUM,LOC,True,10
+350,What is the date of Mexico 's independence ?,what is the date of mexico 's independence ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,DESC,0.28989753779615224,NUM,DESC,True,9
+352,What is the Illinois state flower ?,what is the illinois state flower ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,LOC,0.8780251202963416,ENTY,LOC,True,7
+353,What is Maryland 's state bird ?,what is maryland 's state bird ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,LOC,0.8598700702678039,ENTY,LOC,True,7
+356,What is the speed of light ?,what is the speed of light ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,ENTY,0.6276839008728038,NUM,ENTY,True,7
+357,What is the width of a football field ?,what is the width of a football field ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,HUM,0.7983358711865276,NUM,HUM,True,9
+358,Why in tennis are zero points called love ?,why in tennis are zero points called love ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.46084898494559756,DESC,ENTY,True,9
+362,What is the only artery that carries blue blood from the heart to the lungs ?,what is the only artery that carries blue blood from the heart to the lungs ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,DESC,0.5104349098657331,ENTY,DESC,True,16
+365,"What is the elevation of St. Louis , MO ?","what is the elevation of st. louis , mo ?",nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,HUM,0.4119334672053328,NUM,HUM,True,10
+366,What color does litmus paper turn when it comes into contact with a strong acid ?,what color does litmus paper turn when it comes into contact with a strong acid ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,DESC,0.49416013866877645,ENTY,DESC,True,16
+369,What soviet seaport is on the Black Sea ?,what soviet seaport is on the black sea ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,LOC,HUM,0.4462688856418443,LOC,HUM,True,9
+370,What is the atomic weight of silver ?,what is the atomic weight of silver ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,ENTY,0.4994986060446038,NUM,ENTY,True,8
+373,What is mad cow disease ?,what is mad cow disease ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.9918123051584719,DESC,ENTY,True,6
+380,Who killed John F. Kennedy ?,who killed john f. kennedy ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,HUM,ENTY,0.7904122626718714,HUM,ENTY,True,6
+384,How old was the youngest president of the United States ?,how old was the youngest president of the united states ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,HUM,0.5037611568903275,NUM,HUM,True,11
+387,Who lived in the Neuschwanstein castle ?,who lived in the neuschwanstein castle ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,HUM,LOC,0.7602907580679249,HUM,LOC,True,7
+397,What is the sales tax rate in New York ?,what is the sales tax rate in new york ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,DESC,0.2616464638394545,NUM,DESC,True,10
+402,When is Father 's Day ?,when is father 's day ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,HUM,0.6092211590025134,NUM,HUM,True,6
+405,What city 's newspaper is called `` The Star '' ?,"what city 's newspaper is called "" the star "" ?",nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,LOC,ENTY,0.5838328390812693,LOC,ENTY,True,11
+408,When was the Boston tea party ?,when was the boston tea party ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,HUM,0.833277283642394,NUM,HUM,True,7
+414,What is the state flower of Michigan ?,what is the state flower of michigan ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,LOC,0.6395400659469661,ENTY,LOC,True,8
+415,What are semiconductors ?,what are semiconductors ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.5078276177869154,DESC,ENTY,True,4
+417,What is a tsunami ?,what is a tsunami ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.4094617411517475,DESC,ENTY,True,5
+420,When was the first kidney transplant ?,when was the first kidney transplant ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,HUM,0.5580569227770843,NUM,HUM,True,7
+422,What was the name of the plane Lindbergh flew solo across the Atlantic ?,what was the name of the plane lindbergh flew solo across the atlantic ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,HUM,0.7454573418136016,ENTY,HUM,True,14
+425,What monastery was raided by Vikings in the late eighth century ?,what monastery was raided by vikings in the late eighth century ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,HUM,0.5609754279050521,ENTY,HUM,True,12
+430,What is bangers and mash ?,what is bangers and mash ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.36305207116965305,DESC,ENTY,True,6
+431,What is the name given to the Tiger at Louisiana State University ?,what is the name given to the tiger at louisiana state university ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,LOC,0.5308947923576044,ENTY,LOC,True,13
+432,Where are the British crown jewels kept ?,where are the british crown jewels kept ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,LOC,ENTY,0.48821548388472447,LOC,ENTY,True,8
+436,What is the spirometer test ?,what is the spirometer test ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.5873744299770941,DESC,ENTY,True,6
+439,What is the smallest bird in Britain ?,what is the smallest bird in britain ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,LOC,0.8272438829913468,ENTY,LOC,True,8
+441,What gasses are in the troposphere ?,what gasses are in the troposphere ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,DESC,0.43331980345871335,ENTY,DESC,True,7
+443,What is the scientific name for elephant ?,what is the scientific name for elephant ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,DESC,0.7860669174437349,ENTY,DESC,True,8
+454,How cold should a refrigerator be ?,how cold should a refrigerator be ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,DESC,0.6459680816580129,NUM,DESC,True,7
+455,When was the telephone invented ?,when was the telephone invented ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,NUM,HUM,0.7546010312258324,NUM,HUM,True,6
+459,What is angiotensin ?,what is angiotensin ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.46979066047344475,DESC,ENTY,True,4
+461,What is New York 's state bird ?,what is new york 's state bird ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,LOC,0.8028368553440298,ENTY,LOC,True,8
+467,"What chain store is headquartered in Bentonville , Arkansas ?","what chain store is headquartered in bentonville , arkansas ?",nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,HUM,LOC,0.6383062592629037,HUM,LOC,True,10
+468,What are solar cells ?,what are solar cells ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.40361463682160986,DESC,ENTY,True,5
+469,What is compounded interest ?,what is compounded interest ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,HUM,0.4733920007587533,DESC,HUM,True,5
+470,What are capers ?,what are capers ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.2952467535018145,DESC,ENTY,True,4
+480,What was the name of the first U.S. satellite sent into space ?,what was the name of the first u.s. satellite sent into space ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,HUM,0.6664640376519622,ENTY,HUM,True,13
+485,What is cerebral palsy ?,what is cerebral palsy ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,ENTY,0.49217011427077373,DESC,ENTY,True,5
+488,What is the source of natural gas ?,what is the source of natural gas ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,DESC,0.46355188033691513,ENTY,DESC,True,8
+489,In what spacecraft did U.S. astronaut Alan Shepard make his historic 1961 flight ?,in what spacecraft did u.s. astronaut alan shepard make his historic 1961 flight ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,ENTY,HUM,0.6626888791590807,ENTY,HUM,True,14
+491,What is bio-diversity ?,what is bio-diversity ?,nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,DESC,LOC,0.3946201239556024,DESC,LOC,True,4
+1,"What county is Modesto , California in ?","what county is modesto , california in ?",lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,LOC:city,LOC:other,0.3034698577239472,LOC,LOC,False,8
+15,What is the life expectancy for crickets ?,what is the life expectancy for crickets ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,NUM:other,NUM:period,0.22260145783576463,NUM,NUM,False,8
+16,What metal has the highest melting point ?,what metal has the highest melting point ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:substance,LOC:mount,0.4254865959658066,ENTY,LOC,True,8
+27,What imaginary line is halfway between the North and South Poles ?,what imaginary line is halfway between the north and south poles ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,LOC:other,ENTY:other,0.2654672162403053,LOC,ENTY,True,12
+29,What hemisphere is the Philippines in ?,what hemisphere is the philippines in ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,LOC:other,ENTY:other,0.11151884147779459,LOC,ENTY,True,7
+30,What is the average speed of the horses at the Kentucky Derby ?,what is the average speed of the horses at the kentucky derby ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,NUM:speed,ENTY:animal,0.17163548065676687,NUM,ENTY,True,13
+31,Where are the Rocky Mountains ?,where are the rocky mountains ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,LOC:mount,LOC:other,0.902741751200623,LOC,LOC,False,6
+44,What is the proper name for a female walrus ?,what is the proper name for a female walrus ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:animal,ENTY:termeq,0.3971329629767056,ENTY,ENTY,False,10
+45,What is a group of turkeys called ?,what is a group of turkeys called ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:animal,ENTY:termeq,0.3021870078510395,ENTY,ENTY,False,8
+54,What is done with worn or outdated flags ?,what is done with worn or outdated flags ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,DESC:desc,DESC:def,0.16657325964611197,DESC,DESC,False,9
+58,Where is Milan ?,where is milan ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,LOC:city,LOC:other,0.9995613838667524,LOC,LOC,False,4
+59,What is the speed hummingbirds fly ?,what is the speed hummingbirds fly ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,NUM:speed,ENTY:animal,0.28006400277027316,NUM,ENTY,True,7
+94,What is the oldest university in the US ?,what is the oldest university in the us ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,HUM:gr,ENTY:other,0.20730905944260825,HUM,ENTY,True,9
+99,What is the longest major league baseball-winning streak ?,what is the longest major league baseball-winning streak ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:other,HUM:gr,0.3747748337261162,ENTY,HUM,True,9
+104,"What county is Phoenix , AZ in ?","what county is phoenix , az in ?",lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,LOC:city,DESC:def,0.1850941954027332,LOC,DESC,True,8
+107,What is the Ohio state bird ?,what is the ohio state bird ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:animal,LOC:state,0.7987411165865983,ENTY,LOC,True,7
+109,What is the highest dam in the U.S. ?,what is the highest dam in the u.s. ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,LOC:other,LOC:mount,0.3374070458357032,LOC,LOC,False,9
+112,What is the length of the coastline of the state of Alaska ?,what is the length of the coastline of the state of alaska ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,NUM:dist,LOC:state,0.3247850655472744,NUM,LOC,True,13
+113,What is the name of Neil Armstrong 's wife ?,what is the name of neil armstrong 's wife ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,HUM:ind,ENTY:animal,0.21316003767871855,HUM,ENTY,True,10
+114,What is Hawaii 's state flower ?,what is hawaii 's state flower ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:plant,LOC:state,0.7273276499790173,ENTY,LOC,True,7
+117,What mineral helps prevent osteoporosis ?,what mineral helps prevent osteoporosis ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:substance,DESC:desc,0.15036976700760055,ENTY,DESC,True,6
+118,What was the last year that the Chicago Cubs won the World Series ?,what was the last year that the chicago cubs won the world series ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,NUM:date,ENTY:cremat,0.20314398874148804,NUM,ENTY,True,14
+121,What is the diameter of a golf ball ?,what is the diameter of a golf ball ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,NUM:dist,ENTY:other,0.2449814057103046,NUM,ENTY,True,9
+124,What is the earth 's diameter ?,what is the earth 's diameter ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,NUM:dist,DESC:def,0.26975157595436344,NUM,DESC,True,7
+127,During which season do most thunderstorms occur ?,during which season do most thunderstorms occur ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,NUM:date,ENTY:other,0.3148966430679197,NUM,ENTY,True,8
+133,What was the first satellite to go into space ?,what was the first satellite to go into space ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:product,ENTY:cremat,0.12941600512288165,ENTY,ENTY,False,10
+135,What is the major fault line near Kentucky ?,what is the major fault line near kentucky ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:other,DESC:desc,0.12092888674911063,ENTY,DESC,True,9
+138,What position did Willie Davis play in baseball ?,what position did willie davis play in baseball ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,HUM:title,HUM:gr,0.19986422724712347,HUM,HUM,False,9
+143,What is a baby turkey called ?,what is a baby turkey called ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:animal,ENTY:termeq,0.5542011125712193,ENTY,ENTY,False,7
+146,Who is a German philosopher ?,who is a german philosopher ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,HUM:ind,HUM:desc,0.6694100991596336,HUM,HUM,False,6
+158,In the late 1700 's British convicts were used to populate which colony ?,in the late 1700 's british convicts were used to populate which colony ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,LOC:other,HUM:ind,0.1411667587803124,LOC,HUM,True,14
+165,What peninsula is Spain part of ?,what peninsula is spain part of ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,LOC:other,ENTY:body,0.23635980871119,LOC,ENTY,True,7
+184,What is natural gas composed of ?,what is natural gas composed of ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:substance,ENTY:other,0.39851355781684134,ENTY,ENTY,False,7
+189,What is the birthstone for June ?,what is the birthstone for june ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:substance,DESC:def,0.26102435685906517,ENTY,DESC,True,7
+190,What is the sales tax in Minnesota ?,what is the sales tax in minnesota ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:other,DESC:def,0.4766576407000298,ENTY,DESC,True,8
+191,What is the distance in miles from the earth to the sun ?,what is the distance in miles from the earth to the sun ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,NUM:dist,LOC:other,0.23207239329641402,NUM,LOC,True,13
+198,What was the most popular toy in 1957 ?,what was the most popular toy in 1957 ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:product,ENTY:cremat,0.21409101758192323,ENTY,ENTY,False,9
+200,What is the name of the satellite that the Soviet Union sent into space in 1957 ?,what is the name of the satellite that the soviet union sent into space in 1957 ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:product,HUM:gr,0.18381403114029854,ENTY,HUM,True,17
+204,What is the melting point of copper ?,what is the melting point of copper ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,NUM:other,DESC:def,0.36763643394259193,NUM,DESC,True,8
+208,What does a defibrillator do ?,what does a defibrillator do ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,DESC:desc,ENTY:other,0.2452668022249851,DESC,ENTY,True,6
+212,What province is Montreal in ?,what province is montreal in ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,LOC:state,ENTY:other,0.28035508727640074,LOC,ENTY,True,6
+213,What New York City structure is also known as the Twin Towers ?,what new york city structure is also known as the twin towers ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,LOC:other,LOC:city,0.3338927162203414,LOC,LOC,False,13
+223,"What is the electrical output in Madrid , Spain ?","what is the electrical output in madrid , spain ?",lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:other,DESC:def,0.21084361364800755,ENTY,DESC,True,10
+234,What are the two houses of the Legislative branch ?,what are the two houses of the legislative branch ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:other,ENTY:body,0.08737653331447981,ENTY,ENTY,False,10
+240,What French province is cognac produced in ?,what french province is cognac produced in ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,LOC:state,ENTY:other,0.15378027909870817,LOC,ENTY,True,8
+245,What is the longest suspension bridge in the U.S. ?,what is the longest suspension bridge in the u.s. ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,LOC:other,ENTY:other,0.4621187068868004,LOC,ENTY,True,10
+249,What is the criterion for being legally blind ?,what is the criterion for being legally blind ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:other,DESC:def,0.1707749190560093,ENTY,DESC,True,9
+256,What is the depth of the Nile river ?,what is the depth of the nile river ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,NUM:dist,LOC:other,0.7651571733226549,NUM,LOC,True,9
+265,What does the word fortnight mean ?,what does the word fortnight mean ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,DESC:def,ABBR:exp,0.5484171467882751,DESC,ABBR,True,7
+281,What was J.F.K. 's wife 's name ?,what was j.f.k. 's wife 's name ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,HUM:ind,ENTY:animal,0.32090046427204644,HUM,ENTY,True,8
+292,What is the life expectancy of a dollar bill ?,what is the life expectancy of a dollar bill ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,NUM:other,NUM:period,0.15774090329869978,NUM,NUM,False,10
+315,What is a fuel cell ?,what is a fuel cell ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,DESC:def,ENTY:substance,0.39508132302612303,DESC,ENTY,True,6
+319,What is the brightest star ?,what is the brightest star ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,LOC:other,DESC:def,0.35515432202067376,LOC,DESC,True,6
+322,What is TMJ ?,what is tmj ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ABBR:exp,DESC:def,0.5085918682787447,ABBR,DESC,True,4
+325,What does the technical term ISDN mean ?,what does the technical term isdn mean ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ABBR:exp,DESC:def,0.8235857688597541,ABBR,DESC,True,8
+327,What is the conversion rate between dollars and pounds ?,what is the conversion rate between dollars and pounds ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,NUM:money,NUM:perc,0.16774026410158255,NUM,NUM,False,10
+329,What is the Milky Way ?,what is the milky way ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,DESC:def,ENTY:techmeth,0.5533672192398476,DESC,ENTY,True,6
+332,What is a group of frogs called ?,what is a group of frogs called ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:animal,ENTY:termeq,0.3335940875798913,ENTY,ENTY,False,8
+334,What is the melting point of gold ?,what is the melting point of gold ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,NUM:other,DESC:def,0.2919120282867506,NUM,DESC,True,8
+341,What was President Lyndon Johnson 's reform program called ?,what was president lyndon johnson 's reform program called ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:event,ENTY:cremat,0.2535934716227388,ENTY,ENTY,False,10
+346,Name a stimulant .,name a stimulant .,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:dismed,HUM:ind,0.42465883216198386,ENTY,HUM,True,4
+352,What is the Illinois state flower ?,what is the illinois state flower ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:plant,LOC:state,0.7787174631284496,ENTY,LOC,True,7
+353,What is Maryland 's state bird ?,what is maryland 's state bird ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:animal,LOC:state,0.5675658744697011,ENTY,LOC,True,7
+356,What is the speed of light ?,what is the speed of light ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,NUM:speed,DESC:def,0.11034170625576295,NUM,DESC,True,7
+357,What is the width of a football field ?,what is the width of a football field ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,NUM:dist,DESC:def,0.19715330059576291,NUM,DESC,True,9
+363,How often does Old Faithful erupt at Yellowstone National Park ?,how often does old faithful erupt at yellowstone national park ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,NUM:other,NUM:period,0.23196883691966833,NUM,NUM,False,11
+365,"What is the elevation of St. Louis , MO ?","what is the elevation of st. louis , mo ?",lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,NUM:dist,DESC:desc,0.34839714369286345,NUM,DESC,True,10
+371,What currency do they use in Brazil ?,what currency do they use in brazil ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:currency,DESC:desc,0.18303563404922119,ENTY,DESC,True,8
+373,What is mad cow disease ?,what is mad cow disease ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,DESC:def,ENTY:dismed,0.9624273252462395,DESC,ENTY,True,6
+374,Name a food high in zinc .,name a food high in zinc .,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:food,HUM:gr,0.35971335569093715,ENTY,HUM,True,7
+382,What birthstone is turquoise ?,what birthstone is turquoise ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:substance,ENTY:other,0.47250568416939454,ENTY,ENTY,False,5
+392,What is a baby lion called ?,what is a baby lion called ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:animal,ENTY:termeq,0.4444938982485404,ENTY,ENTY,False,7
+393,What is the world 's population ?,what is the world 's population ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,NUM:other,NUM:count,0.48299224302267924,NUM,NUM,False,7
+397,What is the sales tax rate in New York ?,what is the sales tax rate in new york ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,NUM:other,NUM:money,0.23112763838246128,NUM,NUM,False,10
+400,What is Shakespeare 's nickname ?,what is shakespeare 's nickname ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,HUM:ind,DESC:def,0.19191602888189982,HUM,DESC,True,6
+414,What is the state flower of Michigan ?,what is the state flower of michigan ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:plant,LOC:state,0.5500275353684659,ENTY,LOC,True,8
+421,What are Canada 's two territories ?,what are canada 's two territories ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,LOC:other,DESC:def,0.5569075647156906,LOC,DESC,True,7
+422,What was the name of the plane Lindbergh flew solo across the Atlantic ?,what was the name of the plane lindbergh flew solo across the atlantic ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:veh,LOC:other,0.1588432824745891,ENTY,LOC,True,14
+425,What monastery was raided by Vikings in the late eighth century ?,what monastery was raided by vikings in the late eighth century ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:other,HUM:ind,0.20507142049585209,ENTY,HUM,True,12
+431,What is the name given to the Tiger at Louisiana State University ?,what is the name given to the tiger at louisiana state university ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:animal,LOC:state,0.18593406901388174,ENTY,LOC,True,13
+439,What is the smallest bird in Britain ?,what is the smallest bird in britain ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:animal,LOC:other,0.3602826132534207,ENTY,LOC,True,8
+441,What gasses are in the troposphere ?,what gasses are in the troposphere ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:substance,ENTY:other,0.16057644085493605,ENTY,ENTY,False,7
+443,What is the scientific name for elephant ?,what is the scientific name for elephant ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:animal,ENTY:termeq,0.2586959255523589,ENTY,ENTY,False,8
+452,What is the active ingredient in baking soda ?,what is the active ingredient in baking soda ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:food,NUM:temp,0.1739359275103296,ENTY,NUM,True,9
+454,How cold should a refrigerator be ?,how cold should a refrigerator be ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,NUM:temp,DESC:manner,0.2633269153240068,NUM,DESC,True,7
+460,What did Jesse Jackson organize ?,what did jesse jackson organize ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,HUM:gr,ENTY:other,0.654081832313041,HUM,ENTY,True,6
+461,What is New York 's state bird ?,what is new york 's state bird ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:animal,LOC:state,0.6692343830917472,ENTY,LOC,True,8
+463,What is Susan B. Anthony 's birthday ?,what is susan b. anthony 's birthday ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,NUM:date,DESC:def,0.3322416347490435,NUM,DESC,True,8
+472,What currency does Luxembourg use ?,what currency does luxembourg use ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:currency,ENTY:substance,0.2657948069743515,ENTY,ENTY,False,6
+474,What type of polymer is used for bulletproof vests ?,what type of polymer is used for bulletproof vests ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:other,ENTY:currency,0.21560124456205076,ENTY,ENTY,False,10
+475,What currency does Argentina use ?,what currency does argentina use ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:currency,ENTY:substance,0.22719804084743972,ENTY,ENTY,False,6
+480,What was the name of the first U.S. satellite sent into space ?,what was the name of the first u.s. satellite sent into space ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:product,ENTY:event,0.3212215546596951,ENTY,ENTY,False,13
+481,What precious stone is a form of pure carbon ?,what precious stone is a form of pure carbon ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:substance,ENTY:other,0.35565007343825217,ENTY,ENTY,False,10
+482,What kind of gas is in a fluorescent bulb ?,what kind of gas is in a fluorescent bulb ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:substance,ENTY:other,0.2845527109339014,ENTY,ENTY,False,10
+489,In what spacecraft did U.S. astronaut Alan Shepard make his historic 1961 flight ?,in what spacecraft did u.s. astronaut alan shepard make his historic 1961 flight ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:veh,HUM:ind,0.14618885268487575,ENTY,HUM,True,14
+496,What is the money they use in Zambia ?,what is the money they use in zambia ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:currency,NUM:money,0.14636101524218317,ENTY,NUM,True,9
+498,What is the birthstone of October ?,what is the birthstone of october ?,lr_fine_with_stopwords,LogisticRegression,fine,A,with_stopwords,ENTY:substance,ENTY:other,0.34909799188726615,ENTY,ENTY,False,7
+1,"What county is Modesto , California in ?","what county is modesto , california in ?",lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,LOC:city,LOC:other,0.3603847135641518,LOC,LOC,False,8
+14,When did Idaho become a state ?,when did idaho become a state ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,NUM:date,LOC:state,0.8162768211010768,NUM,LOC,True,7
+15,What is the life expectancy for crickets ?,what is the life expectancy for crickets ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,NUM:other,NUM:period,0.5494968953067427,NUM,NUM,False,8
+16,What metal has the highest melting point ?,what metal has the highest melting point ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:substance,LOC:mount,0.5505752907204036,ENTY,LOC,True,8
+27,What imaginary line is halfway between the North and South Poles ?,what imaginary line is halfway between the north and south poles ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,LOC:other,ENTY:other,0.2121403886440558,LOC,ENTY,True,12
+29,What hemisphere is the Philippines in ?,what hemisphere is the philippines in ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,LOC:other,DESC:def,0.14538179530394882,LOC,DESC,True,7
+30,What is the average speed of the horses at the Kentucky Derby ?,what is the average speed of the horses at the kentucky derby ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,NUM:speed,ENTY:animal,0.24048692140205552,NUM,ENTY,True,13
+31,Where are the Rocky Mountains ?,where are the rocky mountains ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,LOC:mount,LOC:other,0.9142770656312027,LOC,LOC,False,6
+44,What is the proper name for a female walrus ?,what is the proper name for a female walrus ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:animal,HUM:ind,0.3110505913488342,ENTY,HUM,True,10
+45,What is a group of turkeys called ?,what is a group of turkeys called ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:animal,HUM:gr,0.4276032905620865,ENTY,HUM,True,8
+54,What is done with worn or outdated flags ?,what is done with worn or outdated flags ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,DESC:desc,DESC:def,0.09874861467700363,DESC,DESC,False,9
+58,Where is Milan ?,where is milan ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,LOC:city,LOC:other,0.9942598652599534,LOC,LOC,False,4
+59,What is the speed hummingbirds fly ?,what is the speed hummingbirds fly ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,NUM:speed,ENTY:animal,0.3668637698681311,NUM,ENTY,True,7
+99,What is the longest major league baseball-winning streak ?,what is the longest major league baseball-winning streak ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:other,HUM:gr,0.4806949787210844,ENTY,HUM,True,9
+103,Who is Duke Ellington ?,who is duke ellington ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,HUM:desc,HUM:ind,0.34026731997010934,HUM,HUM,False,5
+104,"What county is Phoenix , AZ in ?","what county is phoenix , az in ?",lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,LOC:city,DESC:def,0.41846431496471087,LOC,DESC,True,8
+107,What is the Ohio state bird ?,what is the ohio state bird ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:animal,LOC:state,0.9477868393007841,ENTY,LOC,True,7
+109,What is the highest dam in the U.S. ?,what is the highest dam in the u.s. ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,LOC:other,LOC:mount,0.2644376550599311,LOC,LOC,False,9
+112,What is the length of the coastline of the state of Alaska ?,what is the length of the coastline of the state of alaska ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,NUM:dist,LOC:state,0.6881765346982406,NUM,LOC,True,13
+114,What is Hawaii 's state flower ?,what is hawaii 's state flower ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:plant,LOC:state,0.7855161359940989,ENTY,LOC,True,7
+117,What mineral helps prevent osteoporosis ?,what mineral helps prevent osteoporosis ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:substance,DESC:desc,0.18975091764914204,ENTY,DESC,True,6
+121,What is the diameter of a golf ball ?,what is the diameter of a golf ball ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,NUM:dist,ENTY:other,0.26502065829555116,NUM,ENTY,True,9
+124,What is the earth 's diameter ?,what is the earth 's diameter ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,NUM:dist,DESC:def,0.24389836884097194,NUM,DESC,True,7
+126,How wide is the Milky Way galaxy ?,how wide is the milky way galaxy ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,NUM:dist,ENTY:techmeth,0.19832751163815782,NUM,ENTY,True,8
+133,What was the first satellite to go into space ?,what was the first satellite to go into space ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:product,ENTY:other,0.1369541157760263,ENTY,ENTY,False,10
+135,What is the major fault line near Kentucky ?,what is the major fault line near kentucky ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:other,HUM:gr,0.08835439514070735,ENTY,HUM,True,9
+138,What position did Willie Davis play in baseball ?,what position did willie davis play in baseball ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,HUM:title,HUM:gr,0.25692831254231774,HUM,HUM,False,9
+143,What is a baby turkey called ?,what is a baby turkey called ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:animal,ENTY:termeq,0.3581373999789249,ENTY,ENTY,False,7
+158,In the late 1700 's British convicts were used to populate which colony ?,in the late 1700 's british convicts were used to populate which colony ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,LOC:other,HUM:ind,0.1781602802801565,LOC,HUM,True,14
+165,What peninsula is Spain part of ?,what peninsula is spain part of ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,LOC:other,DESC:def,0.14021901645333937,LOC,DESC,True,7
+180,What body of water are the Canary Islands in ?,what body of water are the canary islands in ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,LOC:other,ENTY:body,0.3933469067186657,LOC,ENTY,True,10
+184,What is natural gas composed of ?,what is natural gas composed of ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:substance,ENTY:other,0.35723956702679355,ENTY,ENTY,False,7
+186,What French ruler was defeated at the battle of Waterloo ?,what french ruler was defeated at the battle of waterloo ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,HUM:ind,ENTY:event,0.1947414111519625,HUM,ENTY,True,11
+189,What is the birthstone for June ?,what is the birthstone for june ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:substance,DESC:def,0.4108810706141852,ENTY,DESC,True,7
+190,What is the sales tax in Minnesota ?,what is the sales tax in minnesota ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:other,DESC:def,0.32579168617610976,ENTY,DESC,True,8
+191,What is the distance in miles from the earth to the sun ?,what is the distance in miles from the earth to the sun ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,NUM:dist,LOC:other,0.29182520216129265,NUM,LOC,True,13
+198,What was the most popular toy in 1957 ?,what was the most popular toy in 1957 ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:product,ENTY:cremat,0.14668611180345004,ENTY,ENTY,False,9
+200,What is the name of the satellite that the Soviet Union sent into space in 1957 ?,what is the name of the satellite that the soviet union sent into space in 1957 ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:product,HUM:gr,0.20706467784263757,ENTY,HUM,True,17
+204,What is the melting point of copper ?,what is the melting point of copper ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,NUM:other,DESC:def,0.3055731558384066,NUM,DESC,True,8
+208,What does a defibrillator do ?,what does a defibrillator do ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,DESC:desc,ENTY:other,0.4282333418401571,DESC,ENTY,True,6
+213,What New York City structure is also known as the Twin Towers ?,what new york city structure is also known as the twin towers ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,LOC:other,LOC:city,0.41247587908675165,LOC,LOC,False,13
+223,"What is the electrical output in Madrid , Spain ?","what is the electrical output in madrid , spain ?",lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:other,DESC:def,0.09258543447354559,ENTY,DESC,True,10
+227,What does your spleen do ?,what does your spleen do ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,DESC:desc,ENTY:other,0.35707026107475387,DESC,ENTY,True,6
+234,What are the two houses of the Legislative branch ?,what are the two houses of the legislative branch ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:other,ENTY:substance,0.08994220536774165,ENTY,ENTY,False,10
+241,What is Valentine 's Day ?,what is valentine 's day ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,DESC:def,NUM:date,0.35230647340571875,DESC,NUM,True,6
+248,What do meteorologists do ?,what do meteorologists do ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,DESC:desc,DESC:def,0.33678884516310886,DESC,DESC,False,5
+249,What is the criterion for being legally blind ?,what is the criterion for being legally blind ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:other,DESC:def,0.09785650642545786,ENTY,DESC,True,9
+255,What planet is known as the `` red '' planet ?,"what planet is known as the "" red "" planet ?",lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,LOC:other,DESC:def,0.40984875706918783,LOC,DESC,True,11
+256,What is the depth of the Nile river ?,what is the depth of the nile river ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,NUM:dist,LOC:other,0.8106166482049257,NUM,LOC,True,9
+265,What does the word fortnight mean ?,what does the word fortnight mean ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,DESC:def,ABBR:exp,0.5442748815845854,DESC,ABBR,True,7
+275,What is the esophagus used for ?,what is the esophagus used for ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,DESC:reason,ENTY:currency,0.30903025751224267,DESC,ENTY,True,7
+292,What is the life expectancy of a dollar bill ?,what is the life expectancy of a dollar bill ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,NUM:other,NUM:period,0.45559071911540355,NUM,NUM,False,10
+294,What are Aborigines ?,what are aborigines ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,DESC:def,DESC:desc,0.36806311780936846,DESC,DESC,False,4
+315,What is a fuel cell ?,what is a fuel cell ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,DESC:def,ENTY:substance,0.6155494888584887,DESC,ENTY,True,6
+322,What is TMJ ?,what is tmj ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ABBR:exp,DESC:def,0.7020686506213077,ABBR,DESC,True,4
+325,What does the technical term ISDN mean ?,what does the technical term isdn mean ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ABBR:exp,DESC:def,0.5932008199420332,ABBR,DESC,True,8
+327,What is the conversion rate between dollars and pounds ?,what is the conversion rate between dollars and pounds ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,NUM:money,NUM:other,0.18613021133445545,NUM,NUM,False,10
+329,What is the Milky Way ?,what is the milky way ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,DESC:def,ENTY:techmeth,0.9220240272821435,DESC,ENTY,True,6
+332,What is a group of frogs called ?,what is a group of frogs called ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:animal,HUM:gr,0.3232545430080925,ENTY,HUM,True,8
+334,What is the melting point of gold ?,what is the melting point of gold ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,NUM:other,DESC:def,0.2892586280220062,NUM,DESC,True,8
+341,What was President Lyndon Johnson 's reform program called ?,what was president lyndon johnson 's reform program called ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:event,HUM:ind,0.22939475080051852,ENTY,HUM,True,10
+342,"What is the murder rate in Windsor , Ontario ?","what is the murder rate in windsor , ontario ?",lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,NUM:perc,NUM:other,0.12686725963914824,NUM,NUM,False,10
+346,Name a stimulant .,name a stimulant .,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:dismed,HUM:ind,0.23329785365970035,ENTY,HUM,True,4
+352,What is the Illinois state flower ?,what is the illinois state flower ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:plant,LOC:state,0.8559242352350667,ENTY,LOC,True,7
+353,What is Maryland 's state bird ?,what is maryland 's state bird ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:animal,LOC:state,0.8270855013565404,ENTY,LOC,True,7
+356,What is the speed of light ?,what is the speed of light ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,NUM:speed,DESC:reason,0.104521912390996,NUM,DESC,True,7
+357,What is the width of a football field ?,what is the width of a football field ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,NUM:dist,HUM:gr,0.3140967773618143,NUM,HUM,True,9
+363,How often does Old Faithful erupt at Yellowstone National Park ?,how often does old faithful erupt at yellowstone national park ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,NUM:other,NUM:period,0.3356290941394323,NUM,NUM,False,11
+365,"What is the elevation of St. Louis , MO ?","what is the elevation of st. louis , mo ?",lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,NUM:dist,DESC:desc,0.37052375928473413,NUM,DESC,True,10
+369,What soviet seaport is on the Black Sea ?,what soviet seaport is on the black sea ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,LOC:other,LOC:city,0.15460985115461684,LOC,LOC,False,9
+373,What is mad cow disease ?,what is mad cow disease ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,DESC:def,ENTY:dismed,0.9269319014144136,DESC,ENTY,True,6
+380,Who killed John F. Kennedy ?,who killed john f. kennedy ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,HUM:ind,ENTY:animal,0.24280280751118802,HUM,ENTY,True,6
+382,What birthstone is turquoise ?,what birthstone is turquoise ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:substance,DESC:def,0.39341052409106797,ENTY,DESC,True,5
+392,What is a baby lion called ?,what is a baby lion called ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:animal,ENTY:termeq,0.34975971369374675,ENTY,ENTY,False,7
+397,What is the sales tax rate in New York ?,what is the sales tax rate in new york ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,NUM:other,NUM:perc,0.1837210262429698,NUM,NUM,False,10
+404,How long is the Columbia River in miles ?,how long is the columbia river in miles ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,NUM:dist,LOC:other,0.39257254334814734,NUM,LOC,True,9
+414,What is the state flower of Michigan ?,what is the state flower of michigan ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:plant,LOC:state,0.7916225021099943,ENTY,LOC,True,8
+421,What are Canada 's two territories ?,what are canada 's two territories ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,LOC:other,DESC:def,0.2660002503710314,LOC,DESC,True,7
+422,What was the name of the plane Lindbergh flew solo across the Atlantic ?,what was the name of the plane lindbergh flew solo across the atlantic ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:veh,HUM:ind,0.17629276318867423,ENTY,HUM,True,14
+425,What monastery was raided by Vikings in the late eighth century ?,what monastery was raided by vikings in the late eighth century ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:other,HUM:ind,0.21355673226214264,ENTY,HUM,True,12
+431,What is the name given to the Tiger at Louisiana State University ?,what is the name given to the tiger at louisiana state university ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:animal,LOC:state,0.2831603797252687,ENTY,LOC,True,13
+439,What is the smallest bird in Britain ?,what is the smallest bird in britain ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:animal,LOC:other,0.32330828931507444,ENTY,LOC,True,8
+441,What gasses are in the troposphere ?,what gasses are in the troposphere ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:substance,LOC:other,0.2408080642867888,ENTY,LOC,True,7
+443,What is the scientific name for elephant ?,what is the scientific name for elephant ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:animal,DESC:def,0.1487509846389365,ENTY,DESC,True,8
+452,What is the active ingredient in baking soda ?,what is the active ingredient in baking soda ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:food,DESC:def,0.12016076279940764,ENTY,DESC,True,9
+454,How cold should a refrigerator be ?,how cold should a refrigerator be ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,NUM:temp,DESC:manner,0.2779471062982275,NUM,DESC,True,7
+460,What did Jesse Jackson organize ?,what did jesse jackson organize ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,HUM:gr,NUM:date,0.19544932745379964,HUM,NUM,True,6
+461,What is New York 's state bird ?,what is new york 's state bird ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:animal,LOC:state,0.7846259245146607,ENTY,LOC,True,8
+465,What do you call a word that is spelled the same backwards and forwards ?,what do you call a word that is spelled the same backwards and forwards ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:termeq,ENTY:word,0.8605709320191611,ENTY,ENTY,False,15
+474,What type of polymer is used for bulletproof vests ?,what type of polymer is used for bulletproof vests ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:other,ENTY:currency,0.187555685650273,ENTY,ENTY,False,10
+480,What was the name of the first U.S. satellite sent into space ?,what was the name of the first u.s. satellite sent into space ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:product,HUM:ind,0.20256111361698764,ENTY,HUM,True,13
+481,What precious stone is a form of pure carbon ?,what precious stone is a form of pure carbon ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:substance,ENTY:other,0.22897561407849681,ENTY,ENTY,False,10
+482,What kind of gas is in a fluorescent bulb ?,what kind of gas is in a fluorescent bulb ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:substance,ENTY:other,0.3835565989141343,ENTY,ENTY,False,10
+489,In what spacecraft did U.S. astronaut Alan Shepard make his historic 1961 flight ?,in what spacecraft did u.s. astronaut alan shepard make his historic 1961 flight ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:veh,DESC:desc,0.11717135581075802,ENTY,DESC,True,14
+496,What is the money they use in Zambia ?,what is the money they use in zambia ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:currency,ENTY:substance,0.2376321197801728,ENTY,ENTY,False,9
+498,What is the birthstone of October ?,what is the birthstone of october ?,lr_fine_no_stopwords,LogisticRegression,fine,B,no_stopwords,ENTY:substance,ENTY:other,0.42689079759135107,ENTY,ENTY,False,7
+1,"What county is Modesto , California in ?","what county is modesto , california in ?",nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,LOC:city,LOC:other,0.4451323278057514,LOC,LOC,False,8
+2,Who was Galileo ?,who was galileo ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,HUM:desc,HUM:ind,0.9359124493355339,HUM,HUM,False,4
+7,What is Australia 's national flower ?,what is australia 's national flower ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:plant,LOC:country,0.7881992393359962,ENTY,LOC,True,7
+15,What is the life expectancy for crickets ?,what is the life expectancy for crickets ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:other,NUM:period,0.8458968836701702,NUM,NUM,False,8
+16,What metal has the highest melting point ?,what metal has the highest melting point ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:substance,LOC:country,0.672426150379558,ENTY,LOC,True,8
+26,What is caffeine ?,what is caffeine ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,DESC:def,ENTY:food,0.9992683678476512,DESC,ENTY,True,4
+27,What imaginary line is halfway between the North and South Poles ?,what imaginary line is halfway between the north and south poles ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,LOC:other,ENTY:other,0.3819464647493247,LOC,ENTY,True,12
+29,What hemisphere is the Philippines in ?,what hemisphere is the philippines in ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,LOC:other,ENTY:event,0.5260342570484787,LOC,ENTY,True,7
+30,What is the average speed of the horses at the Kentucky Derby ?,what is the average speed of the horses at the kentucky derby ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:speed,ENTY:animal,0.5142261350851117,NUM,ENTY,True,13
+31,Where are the Rocky Mountains ?,where are the rocky mountains ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,LOC:mount,LOC:other,0.9854193837014636,LOC,LOC,False,6
+33,What is the temperature at the center of the earth ?,what is the temperature at the center of the earth ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:temp,LOC:other,0.6575938253208377,NUM,LOC,True,11
+40,Material called linen is made from what plant ?,material called linen is made from what plant ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:plant,ENTY:substance,0.4600434609562067,ENTY,ENTY,False,9
+44,What is the proper name for a female walrus ?,what is the proper name for a female walrus ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:animal,ENTY:termeq,0.7503142154705431,ENTY,ENTY,False,10
+54,What is done with worn or outdated flags ?,what is done with worn or outdated flags ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,DESC:desc,LOC:other,0.4198911274162131,DESC,LOC,True,9
+58,Where is Milan ?,where is milan ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,LOC:city,LOC:other,0.999991564791365,LOC,LOC,False,4
+59,What is the speed hummingbirds fly ?,what is the speed hummingbirds fly ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:speed,ENTY:animal,0.9485964107776901,NUM,ENTY,True,7
+64,What state did the Battle of Bighorn take place in ?,what state did the battle of bighorn take place in ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,LOC:state,NUM:date,0.683857025277915,LOC,NUM,True,11
+67,What are spider veins ?,what are spider veins ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,DESC:def,ENTY:animal,0.48459800991970103,DESC,ENTY,True,5
+69,What strait separates North America from Asia ?,what strait separates north america from asia ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,LOC:other,LOC:country,0.9395636947096299,LOC,LOC,False,8
+78,How much does the human adult female brain weigh ?,how much does the human adult female brain weigh ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:weight,NUM:count,0.9989671040534231,NUM,NUM,False,10
+90,The U.S. Department of Treasury first issued paper currency for the U.S. during which war ?,the u.s. department of treasury first issued paper currency for the u.s. during which war ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:event,HUM:ind,0.9433608343376032,ENTY,HUM,True,16
+92,What is the temperature of the sun 's surface ?,what is the temperature of the sun 's surface ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:temp,LOC:other,0.8656918080208432,NUM,LOC,True,10
+94,What is the oldest university in the US ?,what is the oldest university in the us ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,HUM:gr,LOC:other,0.9346717381739992,HUM,LOC,True,9
+99,What is the longest major league baseball-winning streak ?,what is the longest major league baseball-winning streak ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:other,HUM:gr,0.9998688072362291,ENTY,HUM,True,9
+103,Who is Duke Ellington ?,who is duke ellington ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,HUM:desc,HUM:ind,0.9011537217311739,HUM,HUM,False,5
+104,"What county is Phoenix , AZ in ?","what county is phoenix , az in ?",nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,LOC:city,DESC:def,0.849704156341724,LOC,DESC,True,8
+107,What is the Ohio state bird ?,what is the ohio state bird ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:animal,LOC:state,0.6899247038551171,ENTY,LOC,True,7
+112,What is the length of the coastline of the state of Alaska ?,what is the length of the coastline of the state of alaska ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:dist,LOC:state,0.9989078706808078,NUM,LOC,True,13
+114,What is Hawaii 's state flower ?,what is hawaii 's state flower ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:plant,LOC:state,0.9985007769636719,ENTY,LOC,True,7
+117,What mineral helps prevent osteoporosis ?,what mineral helps prevent osteoporosis ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:substance,DESC:desc,0.5735800150134612,ENTY,DESC,True,6
+118,What was the last year that the Chicago Cubs won the World Series ?,what was the last year that the chicago cubs won the world series ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:date,HUM:ind,0.8163874291891142,NUM,HUM,True,14
+121,What is the diameter of a golf ball ?,what is the diameter of a golf ball ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:dist,ENTY:other,0.8930107658931138,NUM,ENTY,True,9
+124,What is the earth 's diameter ?,what is the earth 's diameter ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:dist,ENTY:other,0.4698092186450245,NUM,ENTY,True,7
+126,How wide is the Milky Way galaxy ?,how wide is the milky way galaxy ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:dist,NUM:period,0.726917124097944,NUM,NUM,False,8
+127,During which season do most thunderstorms occur ?,during which season do most thunderstorms occur ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:date,ENTY:other,0.8518597520994675,NUM,ENTY,True,8
+133,What was the first satellite to go into space ?,what was the first satellite to go into space ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:product,HUM:ind,0.7290224859717555,ENTY,HUM,True,10
+135,What is the major fault line near Kentucky ?,what is the major fault line near kentucky ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:other,LOC:city,0.9700917617496956,ENTY,LOC,True,9
+138,What position did Willie Davis play in baseball ?,what position did willie davis play in baseball ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,HUM:title,HUM:ind,0.49499000633051726,HUM,HUM,False,9
+143,What is a baby turkey called ?,what is a baby turkey called ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:animal,DESC:reason,0.6742870318044766,ENTY,DESC,True,7
+145,What is the longest bone in the human body ?,what is the longest bone in the human body ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:body,NUM:period,0.9632435496263553,ENTY,NUM,True,10
+158,In the late 1700 's British convicts were used to populate which colony ?,in the late 1700 's british convicts were used to populate which colony ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,LOC:other,HUM:ind,0.8528529419097604,LOC,HUM,True,14
+165,What peninsula is Spain part of ?,what peninsula is spain part of ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,LOC:other,HUM:gr,0.32406700127864746,LOC,HUM,True,7
+178,What primary colors do you mix to make orange ?,what primary colors do you mix to make orange ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:color,DESC:manner,0.9840961756696365,ENTY,DESC,True,10
+184,What is natural gas composed of ?,what is natural gas composed of ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:substance,ENTY:other,0.9543372137363982,ENTY,ENTY,False,7
+189,What is the birthstone for June ?,what is the birthstone for june ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:substance,DESC:def,0.8686292707873915,ENTY,DESC,True,7
+190,What is the sales tax in Minnesota ?,what is the sales tax in minnesota ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:other,DESC:def,0.9572814205682328,ENTY,DESC,True,8
+191,What is the distance in miles from the earth to the sun ?,what is the distance in miles from the earth to the sun ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:dist,LOC:other,0.6478244836923459,NUM,LOC,True,13
+198,What was the most popular toy in 1957 ?,what was the most popular toy in 1957 ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:product,ENTY:cremat,0.4901459049348484,ENTY,ENTY,False,9
+200,What is the name of the satellite that the Soviet Union sent into space in 1957 ?,what is the name of the satellite that the soviet union sent into space in 1957 ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:product,HUM:gr,0.9469563291903715,ENTY,HUM,True,17
+204,What is the melting point of copper ?,what is the melting point of copper ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:other,DESC:def,0.9966964775794359,NUM,DESC,True,8
+207,What is the average body temperature ?,what is the average body temperature ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:temp,NUM:period,0.9611708820233938,NUM,NUM,False,7
+208,What does a defibrillator do ?,what does a defibrillator do ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,DESC:desc,DESC:def,0.987503621883646,DESC,DESC,False,6
+213,What New York City structure is also known as the Twin Towers ?,what new york city structure is also known as the twin towers ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,LOC:other,HUM:ind,0.9641557351528214,LOC,HUM,True,13
+216,What is sodium chloride ?,what is sodium chloride ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,DESC:def,DESC:desc,0.7408089399051823,DESC,DESC,False,5
+223,"What is the electrical output in Madrid , Spain ?","what is the electrical output in madrid , spain ?",nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:other,NUM:date,0.3328876176109619,ENTY,NUM,True,10
+224,Which mountain range in North America stretches from Maine to Georgia ?,which mountain range in north america stretches from maine to georgia ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,LOC:mount,LOC:other,0.923765824544069,LOC,LOC,False,12
+227,What does your spleen do ?,what does your spleen do ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,DESC:desc,DESC:manner,0.3846823628460315,DESC,DESC,False,6
+234,What are the two houses of the Legislative branch ?,what are the two houses of the legislative branch ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:other,LOC:city,0.2640101976850427,ENTY,LOC,True,10
+240,What French province is cognac produced in ?,what french province is cognac produced in ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,LOC:state,HUM:gr,0.686782647503951,LOC,HUM,True,8
+248,What do meteorologists do ?,what do meteorologists do ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,DESC:desc,DESC:def,0.8526528294253263,DESC,DESC,False,5
+249,What is the criterion for being legally blind ?,what is the criterion for being legally blind ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:other,LOC:other,0.45479935920551057,ENTY,LOC,True,9
+250,Who is the tallest man in the world ?,who is the tallest man in the world ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,HUM:ind,LOC:other,0.5109746496430186,HUM,LOC,True,9
+256,What is the depth of the Nile river ?,what is the depth of the nile river ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:dist,LOC:other,0.9948441408320517,NUM,LOC,True,9
+257,What is the colorful Korean traditional dress called ?,what is the colorful korean traditional dress called ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:termeq,LOC:other,0.6962990953665383,ENTY,LOC,True,9
+259,Mexican pesos are worth what in U.S. dollars ?,mexican pesos are worth what in u.s. dollars ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:money,NUM:count,0.35380154056113106,NUM,NUM,False,9
+275,What is the esophagus used for ?,what is the esophagus used for ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,DESC:reason,ENTY:dismed,0.47886744704186335,DESC,ENTY,True,7
+278,What is the abbreviation for Texas ?,what is the abbreviation for texas ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ABBR:abb,ABBR:exp,0.6390085238218123,ABBR,ABBR,False,7
+279,What is a mirror made out of ?,what is a mirror made out of ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:substance,HUM:ind,0.5819389958582698,ENTY,HUM,True,8
+287,What are Quaaludes ?,what are quaaludes ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,DESC:def,ENTY:other,0.41449812343484804,DESC,ENTY,True,4
+292,What is the life expectancy of a dollar bill ?,what is the life expectancy of a dollar bill ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:other,NUM:period,0.5137118272274462,NUM,NUM,False,10
+294,What are Aborigines ?,what are aborigines ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,DESC:def,DESC:desc,0.8539480929897735,DESC,DESC,False,4
+302,What is solar wind ?,what is solar wind ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,DESC:def,LOC:other,0.4359422155849952,DESC,LOC,True,5
+315,What is a fuel cell ?,what is a fuel cell ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,DESC:def,ENTY:substance,0.8964987520120952,DESC,ENTY,True,6
+321,When was President Kennedy shot ?,when was president kennedy shot ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:date,HUM:ind,0.7071244229727186,NUM,HUM,True,6
+322,What is TMJ ?,what is tmj ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ABBR:exp,DESC:def,0.9759277133690002,ABBR,DESC,True,4
+325,What does the technical term ISDN mean ?,what does the technical term isdn mean ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ABBR:exp,DESC:def,0.9945736871168276,ABBR,DESC,True,8
+327,What is the conversion rate between dollars and pounds ?,what is the conversion rate between dollars and pounds ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:money,DESC:desc,0.7798497985719727,NUM,DESC,True,10
+329,What is the Milky Way ?,what is the milky way ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,DESC:def,ENTY:techmeth,0.2477774706899961,DESC,ENTY,True,6
+332,What is a group of frogs called ?,what is a group of frogs called ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:animal,ENTY:termeq,0.5421715644021265,ENTY,ENTY,False,8
+333,What is the name of William Penn 's ship ?,what is the name of william penn 's ship ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:veh,HUM:ind,0.8819595679272286,ENTY,HUM,True,10
+334,What is the melting point of gold ?,what is the melting point of gold ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:other,DESC:def,0.992917041785949,NUM,DESC,True,8
+338,What is Ursa Major ?,what is ursa major ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,DESC:def,HUM:gr,0.8442225661914056,DESC,HUM,True,5
+341,What was President Lyndon Johnson 's reform program called ?,what was president lyndon johnson 's reform program called ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:event,HUM:ind,0.9705501916329843,ENTY,HUM,True,10
+342,"What is the murder rate in Windsor , Ontario ?","what is the murder rate in windsor , ontario ?",nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:perc,LOC:other,0.8296230064422467,NUM,LOC,True,10
+346,Name a stimulant .,name a stimulant .,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:dismed,HUM:ind,0.4408639873973235,ENTY,HUM,True,4
+349,What is acid rain ?,what is acid rain ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,DESC:def,DESC:desc,0.9321600489360887,DESC,DESC,False,5
+350,What is the date of Mexico 's independence ?,what is the date of mexico 's independence ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:date,LOC:country,0.2642552702222868,NUM,LOC,True,9
+352,What is the Illinois state flower ?,what is the illinois state flower ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:plant,LOC:state,0.9998912616841682,ENTY,LOC,True,7
+353,What is Maryland 's state bird ?,what is maryland 's state bird ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:animal,DESC:desc,0.5853997043939475,ENTY,DESC,True,7
+356,What is the speed of light ?,what is the speed of light ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:speed,ENTY:dismed,0.8057762704944692,NUM,ENTY,True,7
+357,What is the width of a football field ?,what is the width of a football field ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:dist,HUM:gr,0.925515765119268,NUM,HUM,True,9
+358,Why in tennis are zero points called love ?,why in tennis are zero points called love ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,DESC:reason,ENTY:termeq,0.9532928106815536,DESC,ENTY,True,9
+362,What is the only artery that carries blue blood from the heart to the lungs ?,what is the only artery that carries blue blood from the heart to the lungs ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:body,HUM:ind,0.57967504735062,ENTY,HUM,True,16
+363,How often does Old Faithful erupt at Yellowstone National Park ?,how often does old faithful erupt at yellowstone national park ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:other,LOC:other,0.4915350072145827,NUM,LOC,True,11
+364,What is acetic acid ?,what is acetic acid ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,DESC:def,DESC:desc,0.7119256351301161,DESC,DESC,False,5
+365,"What is the elevation of St. Louis , MO ?","what is the elevation of st. louis , mo ?",nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:dist,DESC:desc,0.5942052477519058,NUM,DESC,True,10
+366,What color does litmus paper turn when it comes into contact with a strong acid ?,what color does litmus paper turn when it comes into contact with a strong acid ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:color,DESC:manner,0.934773336229938,ENTY,DESC,True,16
+369,What soviet seaport is on the Black Sea ?,what soviet seaport is on the black sea ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,LOC:other,HUM:ind,0.6814760983232001,LOC,HUM,True,9
+371,What currency do they use in Brazil ?,what currency do they use in brazil ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:currency,DESC:reason,0.5449745085351867,ENTY,DESC,True,8
+373,What is mad cow disease ?,what is mad cow disease ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,DESC:def,ENTY:dismed,0.9999424828180044,DESC,ENTY,True,6
+374,Name a food high in zinc .,name a food high in zinc .,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:food,HUM:gr,0.8674529120536477,ENTY,HUM,True,7
+380,Who killed John F. Kennedy ?,who killed john f. kennedy ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,HUM:ind,ENTY:cremat,0.5888221559849834,HUM,ENTY,True,6
+382,What birthstone is turquoise ?,what birthstone is turquoise ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:substance,DESC:def,0.6234896667985659,ENTY,DESC,True,5
+384,How old was the youngest president of the United States ?,how old was the youngest president of the united states ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:period,HUM:ind,0.9766547674360175,NUM,HUM,True,11
+387,Who lived in the Neuschwanstein castle ?,who lived in the neuschwanstein castle ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,HUM:ind,LOC:country,0.769828048936287,HUM,LOC,True,7
+392,What is a baby lion called ?,what is a baby lion called ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:animal,HUM:ind,0.46690546604461247,ENTY,HUM,True,7
+393,What is the world 's population ?,what is the world 's population ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:other,LOC:country,0.45672808684264693,NUM,LOC,True,7
+395,What is die-casting ?,what is die-casting ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,DESC:def,NUM:date,0.831701673999325,DESC,NUM,True,4
+397,What is the sales tax rate in New York ?,what is the sales tax rate in new york ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:other,NUM:money,0.9536346659007843,NUM,NUM,False,10
+398,Developing nations comprise what percentage of the world 's population ?,developing nations comprise what percentage of the world 's population ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:perc,LOC:country,0.5359016251060733,NUM,LOC,True,11
+404,How long is the Columbia River in miles ?,how long is the columbia river in miles ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:dist,NUM:count,0.6226531828430331,NUM,NUM,False,9
+414,What is the state flower of Michigan ?,what is the state flower of michigan ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:plant,LOC:state,0.984185771989087,ENTY,LOC,True,8
+416,What is nuclear power ?,what is nuclear power ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,DESC:def,NUM:date,0.5306944060525293,DESC,NUM,True,5
+421,What are Canada 's two territories ?,what are canada 's two territories ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,LOC:other,LOC:country,0.9521651483923733,LOC,LOC,False,7
+422,What was the name of the plane Lindbergh flew solo across the Atlantic ?,what was the name of the plane lindbergh flew solo across the atlantic ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:veh,HUM:ind,0.7740617641239005,ENTY,HUM,True,14
+425,What monastery was raided by Vikings in the late eighth century ?,what monastery was raided by vikings in the late eighth century ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:other,HUM:ind,0.9851847599402695,ENTY,HUM,True,12
+431,What is the name given to the Tiger at Louisiana State University ?,what is the name given to the tiger at louisiana state university ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:animal,HUM:ind,0.652310651926574,ENTY,HUM,True,13
+439,What is the smallest bird in Britain ?,what is the smallest bird in britain ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:animal,LOC:other,0.9777010876683566,ENTY,LOC,True,8
+441,What gasses are in the troposphere ?,what gasses are in the troposphere ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:substance,NUM:count,0.7949585348795282,ENTY,NUM,True,7
+443,What is the scientific name for elephant ?,what is the scientific name for elephant ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:animal,DESC:def,0.6193767857187562,ENTY,DESC,True,8
+452,What is the active ingredient in baking soda ?,what is the active ingredient in baking soda ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:food,ENTY:other,0.5452057448639975,ENTY,ENTY,False,9
+454,How cold should a refrigerator be ?,how cold should a refrigerator be ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,NUM:temp,DESC:reason,0.4528164200102639,NUM,DESC,True,7
+456,What is the most common eye color ?,what is the most common eye color ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:color,ENTY:dismed,0.8685480081230202,ENTY,ENTY,False,8
+460,What did Jesse Jackson organize ?,what did jesse jackson organize ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,HUM:gr,LOC:country,0.32694192895153895,HUM,LOC,True,6
+461,What is New York 's state bird ?,what is new york 's state bird ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:animal,LOC:other,0.739651909316716,ENTY,LOC,True,8
+464,In which state would you find the Catskill Mountains ?,in which state would you find the catskill mountains ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,LOC:state,LOC:other,0.9581657962440093,LOC,LOC,False,10
+467,"What chain store is headquartered in Bentonville , Arkansas ?","what chain store is headquartered in bentonville , arkansas ?",nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,HUM:gr,LOC:other,0.8379773159321959,HUM,LOC,True,10
+468,What are solar cells ?,what are solar cells ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,DESC:def,NUM:count,0.280835150197502,DESC,NUM,True,5
+472,What currency does Luxembourg use ?,what currency does luxembourg use ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:currency,DESC:reason,0.3071184643354978,ENTY,DESC,True,6
+475,What currency does Argentina use ?,what currency does argentina use ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:currency,ENTY:other,0.23091906490218747,ENTY,ENTY,False,6
+480,What was the name of the first U.S. satellite sent into space ?,what was the name of the first u.s. satellite sent into space ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:product,HUM:ind,0.9603744055748095,ENTY,HUM,True,13
+481,What precious stone is a form of pure carbon ?,what precious stone is a form of pure carbon ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:substance,ENTY:other,0.8085481555367896,ENTY,ENTY,False,10
+482,What kind of gas is in a fluorescent bulb ?,what kind of gas is in a fluorescent bulb ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:substance,ENTY:other,0.5512191590588317,ENTY,ENTY,False,10
+489,In what spacecraft did U.S. astronaut Alan Shepard make his historic 1961 flight ?,in what spacecraft did u.s. astronaut alan shepard make his historic 1961 flight ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:veh,HUM:ind,0.8331920433574854,ENTY,HUM,True,14
+496,What is the money they use in Zambia ?,what is the money they use in zambia ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:currency,DESC:reason,0.34924471730014495,ENTY,DESC,True,9
+498,What is the birthstone of October ?,what is the birthstone of october ?,nb_fine_with_stopwords,MultinomialNB,fine,A,with_stopwords,ENTY:substance,DESC:def,0.8515194953148763,ENTY,DESC,True,7
+1,"What county is Modesto , California in ?","what county is modesto , california in ?",nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,LOC:city,LOC:other,0.4539696416024036,LOC,LOC,False,8
+2,Who was Galileo ?,who was galileo ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,HUM:desc,HUM:ind,0.9479052878335604,HUM,HUM,False,4
+5,How tall is the Sears Building ?,how tall is the sears building ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:dist,LOC:other,0.6103250125030989,NUM,LOC,True,7
+7,What is Australia 's national flower ?,what is australia 's national flower ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:plant,LOC:country,0.6935648637479955,ENTY,LOC,True,7
+8,Why does the moon turn orange ?,why does the moon turn orange ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:reason,DESC:def,0.49188221908245855,DESC,DESC,False,7
+13,Who was the first man to fly across the Pacific Ocean ?,who was the first man to fly across the pacific ocean ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,HUM:ind,LOC:other,0.9632816096662684,HUM,LOC,True,12
+15,What is the life expectancy for crickets ?,what is the life expectancy for crickets ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:other,NUM:period,0.9609490413410171,NUM,NUM,False,8
+16,What metal has the highest melting point ?,what metal has the highest melting point ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:substance,DESC:def,0.38399590751292345,ENTY,DESC,True,8
+21,What is a biosphere ?,what is a biosphere ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,DESC:reason,0.36408038084179095,DESC,DESC,False,5
+23,What is bipolar disorder ?,what is bipolar disorder ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,HUM:ind,0.3057424420800989,DESC,HUM,True,5
+26,What is caffeine ?,what is caffeine ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,ENTY:food,0.9996535932710807,DESC,ENTY,True,4
+29,What hemisphere is the Philippines in ?,what hemisphere is the philippines in ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,LOC:other,ENTY:event,0.5279882475492406,LOC,ENTY,True,7
+30,What is the average speed of the horses at the Kentucky Derby ?,what is the average speed of the horses at the kentucky derby ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:speed,ENTY:animal,0.49559852463900156,NUM,ENTY,True,13
+31,Where are the Rocky Mountains ?,where are the rocky mountains ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,LOC:mount,LOC:other,0.8127632369250246,LOC,LOC,False,6
+32,What are invertebrates ?,what are invertebrates ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,NUM:date,0.20452373087392003,DESC,NUM,True,4
+33,What is the temperature at the center of the earth ?,what is the temperature at the center of the earth ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:temp,LOC:other,0.907569498466597,NUM,LOC,True,11
+37,How far is the service line from the net in tennis ?,how far is the service line from the net in tennis ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:dist,HUM:ind,0.7676879537111128,NUM,HUM,True,12
+40,Material called linen is made from what plant ?,material called linen is made from what plant ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:plant,ENTY:termeq,0.7133897600495119,ENTY,ENTY,False,9
+44,What is the proper name for a female walrus ?,what is the proper name for a female walrus ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:animal,HUM:ind,0.7564932232818309,ENTY,HUM,True,10
+45,What is a group of turkeys called ?,what is a group of turkeys called ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:animal,HUM:gr,0.7156718800765799,ENTY,HUM,True,8
+47,What are triglycerides ?,what are triglycerides ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,LOC:other,0.2745660390686017,DESC,LOC,True,4
+54,What is done with worn or outdated flags ?,what is done with worn or outdated flags ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:desc,LOC:other,0.30943779898711726,DESC,LOC,True,9
+58,Where is Milan ?,where is milan ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,LOC:city,LOC:other,0.994190521846002,LOC,LOC,False,4
+59,What is the speed hummingbirds fly ?,what is the speed hummingbirds fly ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:speed,ENTY:animal,0.9482450223931987,NUM,ENTY,True,7
+64,What state did the Battle of Bighorn take place in ?,what state did the battle of bighorn take place in ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,LOC:state,LOC:other,0.6984175352434436,LOC,LOC,False,11
+65,Who was Abraham Lincoln ?,who was abraham lincoln ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,HUM:desc,LOC:other,0.9483233246410376,HUM,LOC,True,5
+66,What do you call a newborn kangaroo ?,what do you call a newborn kangaroo ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:termeq,LOC:other,0.36881636216612224,ENTY,LOC,True,8
+67,What are spider veins ?,what are spider veins ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,ENTY:animal,0.4560429141983978,DESC,ENTY,True,5
+69,What strait separates North America from Asia ?,what strait separates north america from asia ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,LOC:other,LOC:country,0.917714300718902,LOC,LOC,False,8
+71,How much was a ticket for the Titanic ?,how much was a ticket for the titanic ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:money,NUM:count,0.8282511684861444,NUM,NUM,False,9
+77,"How tall is the Gateway Arch in St. Louis , MO ?","how tall is the gateway arch in st. louis , mo ?",nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:dist,HUM:gr,0.5329839287386032,NUM,HUM,True,12
+78,How much does the human adult female brain weigh ?,how much does the human adult female brain weigh ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:weight,NUM:count,0.9995750714077206,NUM,NUM,False,10
+90,The U.S. Department of Treasury first issued paper currency for the U.S. during which war ?,the u.s. department of treasury first issued paper currency for the u.s. during which war ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:event,HUM:ind,0.8804503553887633,ENTY,HUM,True,16
+91,What is desktop publishing ?,what is desktop publishing ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,ENTY:cremat,0.3735241072706786,DESC,ENTY,True,5
+92,What is the temperature of the sun 's surface ?,what is the temperature of the sun 's surface ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:temp,LOC:other,0.9122430105406264,NUM,LOC,True,10
+94,What is the oldest university in the US ?,what is the oldest university in the us ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,HUM:gr,LOC:other,0.8271037906499411,HUM,LOC,True,9
+96,"Mercury , what year was it discovered ?","mercury , what year was it discovered ?",nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:date,NUM:money,0.37828755803440284,NUM,NUM,False,8
+99,What is the longest major league baseball-winning streak ?,what is the longest major league baseball-winning streak ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:other,HUM:gr,0.9998548048247646,ENTY,HUM,True,9
+103,Who is Duke Ellington ?,who is duke ellington ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,HUM:desc,HUM:ind,0.7720624825266086,HUM,HUM,False,5
+104,"What county is Phoenix , AZ in ?","what county is phoenix , az in ?",nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,LOC:city,DESC:def,0.7444767584712754,LOC,DESC,True,8
+105,What is a micron ?,what is a micron ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,DESC:desc,0.2234232109645131,DESC,DESC,False,5
+106,"The sun 's core , what is the temperature ?","the sun 's core , what is the temperature ?",nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:temp,LOC:other,0.4492922327915877,NUM,LOC,True,10
+107,What is the Ohio state bird ?,what is the ohio state bird ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:animal,LOC:state,0.8068976322183453,ENTY,LOC,True,7
+108,When were William Shakespeare 's twins born ?,when were william shakespeare 's twins born ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:date,HUM:ind,0.5085309279383087,NUM,HUM,True,8
+112,What is the length of the coastline of the state of Alaska ?,what is the length of the coastline of the state of alaska ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:dist,LOC:state,0.9994586930918994,NUM,LOC,True,13
+114,What is Hawaii 's state flower ?,what is hawaii 's state flower ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:plant,LOC:state,0.999049740976369,ENTY,LOC,True,7
+117,What mineral helps prevent osteoporosis ?,what mineral helps prevent osteoporosis ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:substance,DESC:desc,0.5276727718632084,ENTY,DESC,True,6
+118,What was the last year that the Chicago Cubs won the World Series ?,what was the last year that the chicago cubs won the world series ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:date,HUM:ind,0.7753871871629758,NUM,HUM,True,14
+121,What is the diameter of a golf ball ?,what is the diameter of a golf ball ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:dist,ENTY:other,0.9108306272316372,NUM,ENTY,True,9
+122,What is an eclipse ?,what is an eclipse ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,HUM:ind,0.32528577427713645,DESC,HUM,True,5
+124,What is the earth 's diameter ?,what is the earth 's diameter ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:dist,ENTY:other,0.49308698297950654,NUM,ENTY,True,7
+126,How wide is the Milky Way galaxy ?,how wide is the milky way galaxy ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:dist,NUM:period,0.6112983392237895,NUM,NUM,False,8
+130,How far is a nautical mile ?,how far is a nautical mile ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:dist,NUM:count,0.7576248871331531,NUM,NUM,False,7
+133,What was the first satellite to go into space ?,what was the first satellite to go into space ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:product,HUM:ind,0.7260877325268346,ENTY,HUM,True,10
+134,What is foreclosure ?,what is foreclosure ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,ENTY:other,0.3216846267907534,DESC,ENTY,True,4
+135,What is the major fault line near Kentucky ?,what is the major fault line near kentucky ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:other,LOC:city,0.9849634907668912,ENTY,LOC,True,9
+138,What position did Willie Davis play in baseball ?,what position did willie davis play in baseball ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,HUM:title,HUM:gr,0.6282333554456081,HUM,HUM,False,9
+140,What is severance pay ?,what is severance pay ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,DESC:desc,0.3299200315287034,DESC,DESC,False,5
+143,What is a baby turkey called ?,what is a baby turkey called ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:animal,DESC:reason,0.7430507367914277,ENTY,DESC,True,7
+145,What is the longest bone in the human body ?,what is the longest bone in the human body ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:body,NUM:period,0.9827419388989376,ENTY,NUM,True,10
+149,What is nicotine ?,what is nicotine ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,HUM:ind,0.36025412306401106,DESC,HUM,True,4
+158,In the late 1700 's British convicts were used to populate which colony ?,in the late 1700 's british convicts were used to populate which colony ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,LOC:other,HUM:ind,0.8365324590056425,LOC,HUM,True,14
+165,What peninsula is Spain part of ?,what peninsula is spain part of ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,LOC:other,NUM:date,0.34760160545777474,LOC,NUM,True,7
+172,When is the summer solstice ?,when is the summer solstice ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:date,LOC:other,0.8921379820038822,NUM,LOC,True,6
+173,What is supernova ?,what is supernova ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,HUM:ind,0.3848422127679688,DESC,HUM,True,4
+175,What U.S. state 's motto is `` Live free or Die '' ?,"what u.s. state 's motto is "" live free or die "" ?",nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,LOC:state,DESC:desc,0.45568137988957813,LOC,DESC,True,13
+178,What primary colors do you mix to make orange ?,what primary colors do you mix to make orange ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:color,DESC:manner,0.7068292612460882,ENTY,DESC,True,10
+184,What is natural gas composed of ?,what is natural gas composed of ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:substance,ENTY:other,0.9410530921345993,ENTY,ENTY,False,7
+188,Where did Howard Hughes die ?,where did howard hughes die ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,LOC:other,NUM:date,0.42513882985615004,LOC,NUM,True,6
+189,What is the birthstone for June ?,what is the birthstone for june ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:substance,DESC:def,0.6270626027236808,ENTY,DESC,True,7
+190,What is the sales tax in Minnesota ?,what is the sales tax in minnesota ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:other,DESC:def,0.644602298639733,ENTY,DESC,True,8
+191,What is the distance in miles from the earth to the sun ?,what is the distance in miles from the earth to the sun ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:dist,LOC:other,0.5875629696158144,NUM,LOC,True,13
+193,When was the first Wal-Mart store opened ?,when was the first wal-mart store opened ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:date,HUM:ind,0.40465440762278293,NUM,HUM,True,8
+198,What was the most popular toy in 1957 ?,what was the most popular toy in 1957 ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:product,HUM:gr,0.7006632668770919,ENTY,HUM,True,9
+199,What is pastrami made of ?,what is pastrami made of ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:substance,HUM:ind,0.355138241101093,ENTY,HUM,True,6
+200,What is the name of the satellite that the Soviet Union sent into space in 1957 ?,what is the name of the satellite that the soviet union sent into space in 1957 ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:product,HUM:gr,0.7994827564417092,ENTY,HUM,True,17
+204,What is the melting point of copper ?,what is the melting point of copper ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:other,DESC:def,0.978668512399846,NUM,DESC,True,8
+207,What is the average body temperature ?,what is the average body temperature ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:temp,NUM:period,0.9070109969920366,NUM,NUM,False,7
+208,What does a defibrillator do ?,what does a defibrillator do ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:desc,DESC:def,0.98425993942062,DESC,DESC,False,6
+213,What New York City structure is also known as the Twin Towers ?,what new york city structure is also known as the twin towers ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,LOC:other,HUM:ind,0.8902169447783334,LOC,HUM,True,13
+214,What is fungus ?,what is fungus ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,ENTY:animal,0.3292722491680542,DESC,ENTY,True,4
+216,What is sodium chloride ?,what is sodium chloride ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,DESC:desc,0.6975251256839136,DESC,DESC,False,5
+219,What is influenza ?,what is influenza ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,DESC:desc,0.4590639306093914,DESC,DESC,False,4
+223,"What is the electrical output in Madrid , Spain ?","what is the electrical output in madrid , spain ?",nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:other,NUM:date,0.6820872239595483,ENTY,NUM,True,10
+224,Which mountain range in North America stretches from Maine to Georgia ?,which mountain range in north america stretches from maine to georgia ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,LOC:mount,LOC:other,0.8256945988469724,LOC,LOC,False,12
+225,What is plastic made of ?,what is plastic made of ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:substance,ENTY:other,0.2503408156384524,ENTY,ENTY,False,6
+227,What does your spleen do ?,what does your spleen do ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:desc,DESC:manner,0.5732018536296876,DESC,DESC,False,6
+234,What are the two houses of the Legislative branch ?,what are the two houses of the legislative branch ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:other,DESC:reason,0.7067211843452873,ENTY,DESC,True,10
+235,What is sonar ?,what is sonar ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,HUM:ind,0.47041780127370497,DESC,HUM,True,4
+239,How fast is sound ?,how fast is sound ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:speed,HUM:ind,0.37317546912349125,NUM,HUM,True,5
+240,What French province is cognac produced in ?,what french province is cognac produced in ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,LOC:state,HUM:gr,0.6683751847456508,LOC,HUM,True,8
+241,What is Valentine 's Day ?,what is valentine 's day ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,DESC:desc,0.3374447556998928,DESC,DESC,False,6
+244,What is bandwidth ?,what is bandwidth ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,HUM:ind,0.44928409538727954,DESC,HUM,True,4
+248,What do meteorologists do ?,what do meteorologists do ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:desc,DESC:def,0.9323356167317521,DESC,DESC,False,5
+249,What is the criterion for being legally blind ?,what is the criterion for being legally blind ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:other,LOC:other,0.6869897032675898,ENTY,LOC,True,9
+250,Who is the tallest man in the world ?,who is the tallest man in the world ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,HUM:ind,LOC:other,0.9020634005823135,HUM,LOC,True,9
+253,What is the statue of liberty made of ?,what is the statue of liberty made of ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:substance,ENTY:other,0.5497137540643418,ENTY,ENTY,False,9
+256,What is the depth of the Nile river ?,what is the depth of the nile river ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:dist,LOC:other,0.9956647094280161,NUM,LOC,True,9
+257,What is the colorful Korean traditional dress called ?,what is the colorful korean traditional dress called ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:termeq,LOC:other,0.690797547194094,ENTY,LOC,True,9
+259,Mexican pesos are worth what in U.S. dollars ?,mexican pesos are worth what in u.s. dollars ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:money,LOC:other,0.31756900598673315,NUM,LOC,True,9
+266,What is dianetics ?,what is dianetics ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,LOC:other,0.6442074795923732,DESC,LOC,True,4
+274,What is peyote ?,what is peyote ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,HUM:ind,0.5783837627881223,DESC,HUM,True,4
+275,What is the esophagus used for ?,what is the esophagus used for ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:reason,ENTY:other,0.41387946083284893,DESC,ENTY,True,7
+278,What is the abbreviation for Texas ?,what is the abbreviation for texas ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ABBR:abb,ABBR:exp,0.6191737930548203,ABBR,ABBR,False,7
+279,What is a mirror made out of ?,what is a mirror made out of ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:substance,HUM:ind,0.5944299752850678,ENTY,HUM,True,8
+284,Where is Hitler buried ?,where is hitler buried ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,LOC:other,HUM:ind,0.511625263951151,LOC,HUM,True,5
+286,What is pulmonary fibrosis ?,what is pulmonary fibrosis ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,LOC:other,0.3154609120275144,DESC,LOC,True,5
+287,What are Quaaludes ?,what are quaaludes ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,ENTY:other,0.442337319847417,DESC,ENTY,True,4
+289,What is strep throat ?,what is strep throat ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,LOC:other,0.4599392192972782,DESC,LOC,True,5
+292,What is the life expectancy of a dollar bill ?,what is the life expectancy of a dollar bill ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:other,NUM:period,0.5899970759160839,NUM,NUM,False,10
+293,What do you call a professional map drawer ?,what do you call a professional map drawer ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:termeq,HUM:gr,0.8461912738548099,ENTY,HUM,True,9
+294,What are Aborigines ?,what are aborigines ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,DESC:desc,0.6264452128661292,DESC,DESC,False,4
+295,What is hybridization ?,what is hybridization ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,HUM:gr,0.3725119334374158,DESC,HUM,True,4
+302,What is solar wind ?,what is solar wind ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,LOC:other,0.449365532410008,DESC,LOC,True,5
+307,What planet has the strongest magnetic field of all the planets ?,what planet has the strongest magnetic field of all the planets ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,LOC:other,DESC:def,0.7735784116351339,LOC,DESC,True,12
+311,Where is the Eiffel Tower ?,where is the eiffel tower ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,LOC:other,DESC:desc,0.6567416955561574,LOC,DESC,True,6
+315,What is a fuel cell ?,what is a fuel cell ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,ENTY:substance,0.6480614852175572,DESC,ENTY,True,6
+318,What are the two types of twins ?,what are the two types of twins ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:other,NUM:count,0.8185582305533701,ENTY,NUM,True,8
+319,What is the brightest star ?,what is the brightest star ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,LOC:other,HUM:ind,0.5208642235968765,LOC,HUM,True,6
+320,What is diabetes ?,what is diabetes ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,DESC:desc,0.4031726920696714,DESC,DESC,False,4
+321,When was President Kennedy shot ?,when was president kennedy shot ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:date,HUM:ind,0.9852111525892081,NUM,HUM,True,6
+322,What is TMJ ?,what is tmj ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ABBR:exp,DESC:def,0.6607869150331878,ABBR,DESC,True,4
+325,What does the technical term ISDN mean ?,what does the technical term isdn mean ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ABBR:exp,DESC:def,0.9911754207015417,ABBR,DESC,True,8
+326,Why is the sun yellow ?,why is the sun yellow ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:reason,ENTY:food,0.5152924945241112,DESC,ENTY,True,6
+327,What is the conversion rate between dollars and pounds ?,what is the conversion rate between dollars and pounds ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:money,NUM:count,0.3453062096593394,NUM,NUM,False,10
+328,When was Abraham Lincoln born ?,when was abraham lincoln born ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:date,LOC:other,0.9890281839876364,NUM,LOC,True,6
+329,What is the Milky Way ?,what is the milky way ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,ENTY:techmeth,0.5476200588183993,DESC,ENTY,True,6
+332,What is a group of frogs called ?,what is a group of frogs called ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:animal,ENTY:termeq,0.48164231588964335,ENTY,ENTY,False,8
+333,What is the name of William Penn 's ship ?,what is the name of william penn 's ship ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:veh,HUM:ind,0.8483673896692322,ENTY,HUM,True,10
+334,What is the melting point of gold ?,what is the melting point of gold ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:other,DESC:def,0.9714559212519702,NUM,DESC,True,8
+338,What is Ursa Major ?,what is ursa major ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,HUM:gr,0.8641095498280322,DESC,HUM,True,5
+341,What was President Lyndon Johnson 's reform program called ?,what was president lyndon johnson 's reform program called ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:event,HUM:ind,0.9457877638711562,ENTY,HUM,True,10
+342,"What is the murder rate in Windsor , Ontario ?","what is the murder rate in windsor , ontario ?",nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:perc,LOC:other,0.7591610106894078,NUM,LOC,True,10
+344,What is the population of Australia ?,what is the population of australia ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:other,LOC:country,0.6474884422190476,NUM,LOC,True,7
+346,Name a stimulant .,name a stimulant .,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:dismed,DESC:def,0.5073374517151512,ENTY,DESC,True,4
+349,What is acid rain ?,what is acid rain ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,DESC:desc,0.8602911516643457,DESC,DESC,False,5
+350,What is the date of Mexico 's independence ?,what is the date of mexico 's independence ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:date,LOC:country,0.5162776401646351,NUM,LOC,True,9
+352,What is the Illinois state flower ?,what is the illinois state flower ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:plant,LOC:state,0.9999549967872051,ENTY,LOC,True,7
+353,What is Maryland 's state bird ?,what is maryland 's state bird ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:animal,DESC:desc,0.5608941606565063,ENTY,DESC,True,7
+354,What is quicksilver ?,what is quicksilver ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,DESC:manner,0.2460560619012366,DESC,DESC,False,4
+356,What is the speed of light ?,what is the speed of light ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:speed,ENTY:dismed,0.5772987656713571,NUM,ENTY,True,7
+357,What is the width of a football field ?,what is the width of a football field ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:dist,HUM:gr,0.9577047693953993,NUM,HUM,True,9
+358,Why in tennis are zero points called love ?,why in tennis are zero points called love ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:reason,ENTY:termeq,0.9904414127644056,DESC,ENTY,True,9
+362,What is the only artery that carries blue blood from the heart to the lungs ?,what is the only artery that carries blue blood from the heart to the lungs ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:body,HUM:ind,0.5215740181386576,ENTY,HUM,True,16
+363,How often does Old Faithful erupt at Yellowstone National Park ?,how often does old faithful erupt at yellowstone national park ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:other,LOC:other,0.758956179908732,NUM,LOC,True,11
+364,What is acetic acid ?,what is acetic acid ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,DESC:desc,0.6961512102202811,DESC,DESC,False,5
+365,"What is the elevation of St. Louis , MO ?","what is the elevation of st. louis , mo ?",nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:dist,DESC:desc,0.4995562048401489,NUM,DESC,True,10
+366,What color does litmus paper turn when it comes into contact with a strong acid ?,what color does litmus paper turn when it comes into contact with a strong acid ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:color,DESC:manner,0.9771142507404471,ENTY,DESC,True,16
+368,What is the Moulin Rouge ?,what is the moulin rouge ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,HUM:ind,0.31231706646238816,DESC,HUM,True,6
+369,What soviet seaport is on the Black Sea ?,what soviet seaport is on the black sea ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,LOC:other,HUM:ind,0.7012129474616207,LOC,HUM,True,9
+371,What currency do they use in Brazil ?,what currency do they use in brazil ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:currency,DESC:desc,0.3930347114877121,ENTY,DESC,True,8
+373,What is mad cow disease ?,what is mad cow disease ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,ENTY:dismed,0.9999581190318971,DESC,ENTY,True,6
+374,Name a food high in zinc .,name a food high in zinc .,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:food,HUM:gr,0.7552330815631415,ENTY,HUM,True,7
+375,When did North Carolina enter the union ?,when did north carolina enter the union ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:date,NUM:count,0.7272386628921875,NUM,NUM,False,8
+380,Who killed John F. Kennedy ?,who killed john f. kennedy ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,HUM:ind,ENTY:cremat,0.6927876133845768,HUM,ENTY,True,6
+382,What birthstone is turquoise ?,what birthstone is turquoise ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:substance,DESC:def,0.5062888696470667,ENTY,DESC,True,5
+384,How old was the youngest president of the United States ?,how old was the youngest president of the united states ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:period,HUM:ind,0.9839953752766106,NUM,HUM,True,11
+387,Who lived in the Neuschwanstein castle ?,who lived in the neuschwanstein castle ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,HUM:ind,LOC:country,0.5547472437125841,HUM,LOC,True,7
+392,What is a baby lion called ?,what is a baby lion called ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:animal,HUM:ind,0.5988082194939667,ENTY,HUM,True,7
+393,What is the world 's population ?,what is the world 's population ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:other,NUM:count,0.6258458167884476,NUM,NUM,False,7
+395,What is die-casting ?,what is die-casting ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,NUM:date,0.9716724891471757,DESC,NUM,True,4
+397,What is the sales tax rate in New York ?,what is the sales tax rate in new york ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:other,NUM:money,0.960081341730343,NUM,NUM,False,10
+398,Developing nations comprise what percentage of the world 's population ?,developing nations comprise what percentage of the world 's population ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:perc,LOC:country,0.9254329457308501,NUM,LOC,True,11
+402,When is Father 's Day ?,when is father 's day ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:date,HUM:ind,0.8311654437051772,NUM,HUM,True,6
+404,How long is the Columbia River in miles ?,how long is the columbia river in miles ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:dist,NUM:count,0.8048758242023969,NUM,NUM,False,9
+408,When was the Boston tea party ?,when was the boston tea party ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:date,HUM:gr,0.9535852567430451,NUM,HUM,True,7
+411,What are cigarettes made of ?,what are cigarettes made of ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:substance,HUM:gr,0.2731573744938165,ENTY,HUM,True,6
+414,What is the state flower of Michigan ?,what is the state flower of michigan ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:plant,LOC:state,0.9555610739684963,ENTY,LOC,True,8
+415,What are semiconductors ?,what are semiconductors ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,HUM:ind,0.30663628877718124,DESC,HUM,True,4
+416,What is nuclear power ?,what is nuclear power ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,NUM:date,0.860069761554739,DESC,NUM,True,5
+421,What are Canada 's two territories ?,what are canada 's two territories ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,LOC:other,LOC:country,0.8984159353774632,LOC,LOC,False,7
+422,What was the name of the plane Lindbergh flew solo across the Atlantic ?,what was the name of the plane lindbergh flew solo across the atlantic ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:veh,HUM:ind,0.743108923120772,ENTY,HUM,True,14
+425,What monastery was raided by Vikings in the late eighth century ?,what monastery was raided by vikings in the late eighth century ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:other,HUM:ind,0.9738864264916577,ENTY,HUM,True,12
+426,What is an earthquake ?,what is an earthquake ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,LOC:other,0.37011719197169185,DESC,LOC,True,5
+430,What is bangers and mash ?,what is bangers and mash ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,HUM:ind,0.6739740049508531,DESC,HUM,True,6
+431,What is the name given to the Tiger at Louisiana State University ?,what is the name given to the tiger at louisiana state university ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:animal,HUM:ind,0.5840262391138654,ENTY,HUM,True,13
+432,Where are the British crown jewels kept ?,where are the british crown jewels kept ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,LOC:other,HUM:ind,0.4997292942976519,LOC,HUM,True,8
+439,What is the smallest bird in Britain ?,what is the smallest bird in britain ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:animal,LOC:other,0.9607922304969214,ENTY,LOC,True,8
+441,What gasses are in the troposphere ?,what gasses are in the troposphere ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:substance,DESC:def,0.3399894612698258,ENTY,DESC,True,7
+452,What is the active ingredient in baking soda ?,what is the active ingredient in baking soda ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:food,NUM:temp,0.3839470999425731,ENTY,NUM,True,9
+453,When was Thomas Jefferson born ?,when was thomas jefferson born ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:date,LOC:other,0.6408836146456874,NUM,LOC,True,6
+454,How cold should a refrigerator be ?,how cold should a refrigerator be ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,NUM:temp,DESC:reason,0.8905733483922235,NUM,DESC,True,7
+456,What is the most common eye color ?,what is the most common eye color ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:color,ENTY:dismed,0.5298623231092752,ENTY,ENTY,False,8
+460,What did Jesse Jackson organize ?,what did jesse jackson organize ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,HUM:gr,NUM:date,0.4346194577427585,HUM,NUM,True,6
+461,What is New York 's state bird ?,what is new york 's state bird ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:animal,LOC:other,0.7451127557756455,ENTY,LOC,True,8
+464,In which state would you find the Catskill Mountains ?,in which state would you find the catskill mountains ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,LOC:state,LOC:other,0.9041571520200903,LOC,LOC,False,10
+467,"What chain store is headquartered in Bentonville , Arkansas ?","what chain store is headquartered in bentonville , arkansas ?",nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,HUM:gr,LOC:other,0.8165776997730352,HUM,LOC,True,10
+468,What are solar cells ?,what are solar cells ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,NUM:count,0.4531671746305536,DESC,NUM,True,5
+469,What is compounded interest ?,what is compounded interest ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,HUM:gr,0.48715402877787994,DESC,HUM,True,5
+472,What currency does Luxembourg use ?,what currency does luxembourg use ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:currency,DESC:reason,0.32416257085614353,ENTY,DESC,True,6
+475,What currency does Argentina use ?,what currency does argentina use ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:currency,ENTY:other,0.24253084048234527,ENTY,ENTY,False,6
+479,Which country gave New York the Statue of Liberty ?,which country gave new york the statue of liberty ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,LOC:country,LOC:other,0.40672504425281386,LOC,LOC,False,10
+480,What was the name of the first U.S. satellite sent into space ?,what was the name of the first u.s. satellite sent into space ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:product,HUM:ind,0.9315636715232026,ENTY,HUM,True,13
+481,What precious stone is a form of pure carbon ?,what precious stone is a form of pure carbon ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:substance,ENTY:other,0.5506318102945371,ENTY,ENTY,False,10
+482,What kind of gas is in a fluorescent bulb ?,what kind of gas is in a fluorescent bulb ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:substance,ENTY:other,0.7570797212604199,ENTY,ENTY,False,10
+486,What city is also known as `` The Gateway to the West '' ?,"what city is also known as "" the gateway to the west "" ?",nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,LOC:city,HUM:ind,0.6406343641793001,LOC,HUM,True,14
+489,In what spacecraft did U.S. astronaut Alan Shepard make his historic 1961 flight ?,in what spacecraft did u.s. astronaut alan shepard make his historic 1961 flight ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:veh,HUM:ind,0.8227987444290649,ENTY,HUM,True,14
+491,What is bio-diversity ?,what is bio-diversity ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,DESC:def,HUM:gr,0.4726727623044033,DESC,HUM,True,4
+496,What is the money they use in Zambia ?,what is the money they use in zambia ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:currency,ENTY:substance,0.40182928142710905,ENTY,ENTY,False,9
+498,What is the birthstone of October ?,what is the birthstone of october ?,nb_fine_no_stopwords,MultinomialNB,fine,B,no_stopwords,ENTY:substance,DESC:def,0.5515617693113838,ENTY,DESC,True,7

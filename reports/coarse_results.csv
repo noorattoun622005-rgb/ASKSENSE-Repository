@@ -1,0 +1,5 @@
+model_name,classifier,target,experiment,stop_words_setting,test_accuracy,test_macro_f1,fixed_label_macro_f1,n_scored_classes,n_test_samples,correct_predictions,incorrect_predictions,validation_accuracy,validation_macro_f1,validation_n_scored_classes,n_fixed_labels,n_absent_classes,absent_classes,n_unknown_labels,unknown_labels
+lr_coarse_with_stopwords,LogisticRegression,coarse,A,with_stopwords,0.89,0.878874527651976,0.878874527651976,6,500,445,55,0.9013035381750466,0.8874713653673417,6,6,0,,0,
+lr_coarse_no_stopwords,LogisticRegression,coarse,B,no_stopwords,0.854,0.8495443661082059,0.8495443661082059,6,500,427,73,0.8696461824953445,0.8550835721917198,6,6,0,,0,
+nb_coarse_with_stopwords,MultinomialNB,coarse,A,with_stopwords,0.832,0.8339141223402073,0.8339141223402073,6,500,416,84,0.839851024208566,0.825737742792891,6,6,0,,0,
+nb_coarse_no_stopwords,MultinomialNB,coarse,B,no_stopwords,0.728,0.7523813141873567,0.7523813141873567,6,500,364,136,0.7392923649906891,0.7412523634745857,6,6,0,,0,
