@@ -1,0 +1,78 @@
+{
+  "experiment_A_with_stopwords": {
+    "coarse": {
+      "logreg": {
+        "C": 10.0,
+        "alpha": null,
+        "min_df": 2,
+        "val_accuracy": 0.9013035381750466,
+        "val_macro_f1": 0.8874713653673417,
+        "model_bundle": "models/lr_coarse_with_stopwords.joblib"
+      },
+      "nb": {
+        "C": null,
+        "alpha": 0.5,
+        "min_df": 2,
+        "val_accuracy": 0.839851024208566,
+        "val_macro_f1": 0.825737742792891,
+        "model_bundle": "models/nb_coarse_with_stopwords.joblib"
+      }
+    },
+    "fine": {
+      "logreg": {
+        "C": 10.0,
+        "alpha": null,
+        "min_df": 3,
+        "val_accuracy": 0.8286778398510242,
+        "val_macro_f1": 0.7304035487952156,
+        "model_bundle": "models/lr_fine_with_stopwords.joblib"
+      },
+      "nb": {
+        "C": null,
+        "alpha": 0.05,
+        "min_df": 3,
+        "val_accuracy": 0.7206703910614525,
+        "val_macro_f1": 0.6077925642433346,
+        "model_bundle": "models/nb_fine_with_stopwords.joblib"
+      }
+    }
+  },
+  "experiment_B_without_stopwords": {
+    "coarse": {
+      "logreg": {
+        "C": 30.0,
+        "alpha": null,
+        "min_df": 1,
+        "val_accuracy": 0.8696461824953445,
+        "val_macro_f1": 0.8550835721917198,
+        "model_bundle": "models/lr_coarse_no_stopwords.joblib"
+      },
+      "nb": {
+        "C": null,
+        "alpha": 0.5,
+        "min_df": 3,
+        "val_accuracy": 0.7392923649906891,
+        "val_macro_f1": 0.7412523634745857,
+        "model_bundle": "models/nb_coarse_no_stopwords.joblib"
+      }
+    },
+    "fine": {
+      "logreg": {
+        "C": 10.0,
+        "alpha": null,
+        "min_df": 2,
+        "val_accuracy": 0.7839851024208566,
+        "val_macro_f1": 0.6996301678189809,
+        "model_bundle": "models/lr_fine_no_stopwords.joblib"
+      },
+      "nb": {
+        "C": null,
+        "alpha": 0.05,
+        "min_df": 3,
+        "val_accuracy": 0.6163873370577281,
+        "val_macro_f1": 0.5058920489564841,
+        "model_bundle": "models/nb_fine_no_stopwords.joblib"
+      }
+    }
+  }
+}
