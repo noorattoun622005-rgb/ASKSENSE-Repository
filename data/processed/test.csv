@@ -1,0 +1,501 @@
+question,coarse,fine,raw_question
+how far is it from denver to aspen ?,NUM,NUM:dist,How far is it from Denver to Aspen ?
+"what county is modesto , california in ?",LOC,LOC:city,"What county is Modesto , California in ?"
+who was galileo ?,HUM,HUM:desc,Who was Galileo ?
+what is an atom ?,DESC,DESC:def,What is an atom ?
+when did hawaii become a state ?,NUM,NUM:date,When did Hawaii become a state ?
+how tall is the sears building ?,NUM,NUM:dist,How tall is the Sears Building ?
+george bush purchased a small interest in which baseball team ?,HUM,HUM:gr,George Bush purchased a small interest in which baseball team ?
+what is australia 's national flower ?,ENTY,ENTY:plant,What is Australia 's national flower ?
+why does the moon turn orange ?,DESC,DESC:reason,Why does the moon turn orange ?
+what is autism ?,DESC,DESC:def,What is autism ?
+what city had a world fair in 1900 ?,LOC,LOC:city,What city had a world fair in 1900 ?
+what person 's head is on a dime ?,HUM,HUM:ind,What person 's head is on a dime ?
+what is the average weight of a yellow labrador ?,NUM,NUM:weight,What is the average weight of a Yellow Labrador ?
+who was the first man to fly across the pacific ocean ?,HUM,HUM:ind,Who was the first man to fly across the Pacific Ocean ?
+when did idaho become a state ?,NUM,NUM:date,When did Idaho become a state ?
+what is the life expectancy for crickets ?,NUM,NUM:other,What is the life expectancy for crickets ?
+what metal has the highest melting point ?,ENTY,ENTY:substance,What metal has the highest melting point ?
+who developed the vaccination against polio ?,HUM,HUM:ind,Who developed the vaccination against polio ?
+what is epilepsy ?,DESC,DESC:def,What is epilepsy ?
+what year did the titanic sink ?,NUM,NUM:date,What year did the Titanic sink ?
+who was the first american to walk in space ?,HUM,HUM:ind,Who was the first American to walk in space ?
+what is a biosphere ?,DESC,DESC:def,What is a biosphere ?
+what river in the us is known as the big muddy ?,LOC,LOC:other,What river in the US is known as the Big Muddy ?
+what is bipolar disorder ?,DESC,DESC:def,What is bipolar disorder ?
+what is cholesterol ?,DESC,DESC:def,What is cholesterol ?
+who developed the macintosh computer ?,HUM,HUM:ind,Who developed the Macintosh computer ?
+what is caffeine ?,DESC,DESC:def,What is caffeine ?
+what imaginary line is halfway between the north and south poles ?,LOC,LOC:other,What imaginary line is halfway between the North and South Poles ?
+where is john wayne airport ?,LOC,LOC:other,Where is John Wayne airport ?
+what hemisphere is the philippines in ?,LOC,LOC:other,What hemisphere is the Philippines in ?
+what is the average speed of the horses at the kentucky derby ?,NUM,NUM:speed,What is the average speed of the horses at the Kentucky Derby ?
+where are the rocky mountains ?,LOC,LOC:mount,Where are the Rocky Mountains ?
+what are invertebrates ?,DESC,DESC:def,What are invertebrates ?
+what is the temperature at the center of the earth ?,NUM,NUM:temp,What is the temperature at the center of the earth ?
+when did john f. kennedy get elected as president ?,NUM,NUM:date,When did John F. Kennedy get elected as President ?
+how old was elvis presley when he died ?,NUM,NUM:period,How old was Elvis Presley when he died ?
+where is the orinoco river ?,LOC,LOC:other,Where is the Orinoco River ?
+how far is the service line from the net in tennis ?,NUM,NUM:dist,How far is the service line from the net in tennis ?
+how much fiber should you have per day ?,NUM,NUM:count,How much fiber should you have per day ?
+how many great lakes are there ?,NUM,NUM:count,How many Great Lakes are there ?
+material called linen is made from what plant ?,ENTY,ENTY:plant,Material called linen is made from what plant ?
+what is teflon ?,DESC,DESC:def,What is Teflon ?
+what is amitriptyline ?,DESC,DESC:def,What is amitriptyline ?
+what is a shaman ?,DESC,DESC:def,What is a shaman ?
+what is the proper name for a female walrus ?,ENTY,ENTY:animal,What is the proper name for a female walrus ?
+what is a group of turkeys called ?,ENTY,ENTY:animal,What is a group of turkeys called ?
+how long did rip van winkle sleep ?,NUM,NUM:period,How long did Rip Van Winkle sleep ?
+what are triglycerides ?,DESC,DESC:def,What are triglycerides ?
+how many liters in a gallon ?,NUM,NUM:count,How many liters in a gallon ?
+what is the name of the chocolate company in san francisco ?,HUM,HUM:gr,What is the name of the chocolate company in San Francisco ?
+what are amphibians ?,DESC,DESC:def,What are amphibians ?
+who discovered x-rays ?,HUM,HUM:ind,Who discovered x-rays ?
+"which comedian 's signature line is "" can we talk "" ?",HUM,HUM:ind,Which comedian 's signature line is `` Can we talk '' ?
+what is fibromyalgia ?,DESC,DESC:def,What is fibromyalgia ?
+what is done with worn or outdated flags ?,DESC,DESC:desc,What is done with worn or outdated flags ?
+what does cc in engines mean ?,DESC,DESC:def,What does cc in engines mean ?
+when did elvis presley die ?,NUM,NUM:date,When did Elvis Presley die ?
+what is the capital of yugoslavia ?,LOC,LOC:city,What is the capital of Yugoslavia ?
+where is milan ?,LOC,LOC:city,Where is Milan ?
+what is the speed hummingbirds fly ?,NUM,NUM:speed,What is the speed hummingbirds fly ?
+what is the oldest city in the united states ?,LOC,LOC:city,What is the oldest city in the United States ?
+what was w.c. fields ' real name ?,HUM,HUM:ind,What was W.C. Fields ' real name ?
+"what river flows between fargo , north dakota and moorhead , minnesota ?",LOC,LOC:other,"What river flows between Fargo , North Dakota and Moorhead , Minnesota ?"
+what do bats eat ?,ENTY,ENTY:food,What do bats eat ?
+what state did the battle of bighorn take place in ?,LOC,LOC:state,What state did the Battle of Bighorn take place in ?
+who was abraham lincoln ?,HUM,HUM:desc,Who was Abraham Lincoln ?
+what do you call a newborn kangaroo ?,ENTY,ENTY:termeq,What do you call a newborn kangaroo ?
+what are spider veins ?,DESC,DESC:def,What are spider veins ?
+what day and month did john lennon die ?,NUM,NUM:date,What day and month did John Lennon die ?
+what strait separates north america from asia ?,LOC,LOC:other,What strait separates North America from Asia ?
+what is the population of seattle ?,NUM,NUM:other,What is the population of Seattle ?
+how much was a ticket for the titanic ?,NUM,NUM:money,How much was a ticket for the Titanic ?
+what is the largest city in the world ?,LOC,LOC:city,What is the largest city in the world ?
+"what american composer wrote the music for "" west side story "" ?",HUM,HUM:ind,What American composer wrote the music for `` West Side Story '' ?
+where is the mall of the america ?,LOC,LOC:other,Where is the Mall of the America ?
+what is the ph scale ?,DESC,DESC:def,What is the pH scale ?
+what type of currency is used in australia ?,ENTY,ENTY:currency,What type of currency is used in Australia ?
+"how tall is the gateway arch in st. louis , mo ?",NUM,NUM:dist,"How tall is the Gateway Arch in St. Louis , MO ?"
+how much does the human adult female brain weigh ?,NUM,NUM:weight,How much does the human adult female brain weigh ?
+who was the first governor of alaska ?,HUM,HUM:ind,Who was the first governor of Alaska ?
+what is a prism ?,DESC,DESC:def,What is a prism ?
+when was the first liver transplant ?,NUM,NUM:date,When was the first liver transplant ?
+who was elected president of south africa in 1994 ?,HUM,HUM:ind,Who was elected president of South Africa in 1994 ?
+what is the population of china ?,NUM,NUM:other,What is the population of China ?
+when was rosa parks born ?,NUM,NUM:date,When was Rosa Parks born ?
+why is a ladybug helpful ?,DESC,DESC:reason,Why is a ladybug helpful ?
+what is amoxicillin ?,DESC,DESC:def,What is amoxicillin ?
+who was the first female united states representative ?,HUM,HUM:ind,Who was the first female United States Representative ?
+what are xerophytes ?,DESC,DESC:def,What are xerophytes ?
+what country did ponce de leon come from ?,LOC,LOC:country,What country did Ponce de Leon come from ?
+the u.s. department of treasury first issued paper currency for the u.s. during which war ?,ENTY,ENTY:event,The U.S. Department of Treasury first issued paper currency for the U.S. during which war ?
+what is desktop publishing ?,DESC,DESC:def,What is desktop publishing ?
+what is the temperature of the sun 's surface ?,NUM,NUM:temp,What is the temperature of the sun 's surface ?
+what year did canada join the united nations ?,NUM,NUM:date,What year did Canada join the United Nations ?
+what is the oldest university in the us ?,HUM,HUM:gr,What is the oldest university in the US ?
+where is prince edward island ?,LOC,LOC:other,Where is Prince Edward Island ?
+"mercury , what year was it discovered ?",NUM,NUM:date,"Mercury , what year was it discovered ?"
+what is cryogenics ?,DESC,DESC:def,What is cryogenics ?
+what are coral reefs ?,DESC,DESC:def,What are coral reefs ?
+what is the longest major league baseball-winning streak ?,ENTY,ENTY:other,What is the longest major league baseball-winning streak ?
+what is neurology ?,DESC,DESC:def,What is neurology ?
+who invented the calculator ?,HUM,HUM:ind,Who invented the calculator ?
+how do you measure earthquakes ?,DESC,DESC:manner,How do you measure earthquakes ?
+who is duke ellington ?,HUM,HUM:desc,Who is Duke Ellington ?
+"what county is phoenix , az in ?",LOC,LOC:city,"What county is Phoenix , AZ in ?"
+what is a micron ?,DESC,DESC:def,What is a micron ?
+"the sun 's core , what is the temperature ?",NUM,NUM:temp,"The sun 's core , what is the temperature ?"
+what is the ohio state bird ?,ENTY,ENTY:animal,What is the Ohio state bird ?
+when were william shakespeare 's twins born ?,NUM,NUM:date,When were William Shakespeare 's twins born ?
+what is the highest dam in the u.s. ?,LOC,LOC:other,What is the highest dam in the U.S. ?
+what color is a poison arrow frog ?,ENTY,ENTY:color,What color is a poison arrow frog ?
+what is acupuncture ?,DESC,DESC:def,What is acupuncture ?
+what is the length of the coastline of the state of alaska ?,NUM,NUM:dist,What is the length of the coastline of the state of Alaska ?
+what is the name of neil armstrong 's wife ?,HUM,HUM:ind,What is the name of Neil Armstrong 's wife ?
+what is hawaii 's state flower ?,ENTY,ENTY:plant,What is Hawaii 's state flower ?
+who won ms. american in 1989 ?,HUM,HUM:ind,Who won Ms. American in 1989 ?
+when did the hindenberg crash ?,NUM,NUM:date,When did the Hindenberg crash ?
+what mineral helps prevent osteoporosis ?,ENTY,ENTY:substance,What mineral helps prevent osteoporosis ?
+what was the last year that the chicago cubs won the world series ?,NUM,NUM:date,What was the last year that the Chicago Cubs won the World Series ?
+where is perth ?,LOC,LOC:other,Where is Perth ?
+what year did wwii begin ?,NUM,NUM:date,What year did WWII begin ?
+what is the diameter of a golf ball ?,NUM,NUM:dist,What is the diameter of a golf ball ?
+what is an eclipse ?,DESC,DESC:def,What is an eclipse ?
+who discovered america ?,HUM,HUM:ind,Who discovered America ?
+what is the earth 's diameter ?,NUM,NUM:dist,What is the earth 's diameter ?
+which president was unmarried ?,HUM,HUM:ind,Which president was unmarried ?
+how wide is the milky way galaxy ?,NUM,NUM:dist,How wide is the Milky Way galaxy ?
+during which season do most thunderstorms occur ?,NUM,NUM:date,During which season do most thunderstorms occur ?
+what is wimbledon ?,DESC,DESC:def,What is Wimbledon ?
+what is the gestation period for a cat ?,NUM,NUM:period,What is the gestation period for a cat ?
+how far is a nautical mile ?,NUM,NUM:dist,How far is a nautical mile ?
+who was the abolitionist who led the raid on harper 's ferry in 1859 ?,HUM,HUM:ind,Who was the abolitionist who led the raid on Harper 's Ferry in 1859 ?
+what does target heart rate mean ?,DESC,DESC:def,What does target heart rate mean ?
+what was the first satellite to go into space ?,ENTY,ENTY:product,What was the first satellite to go into space ?
+what is foreclosure ?,DESC,DESC:def,What is foreclosure ?
+what is the major fault line near kentucky ?,ENTY,ENTY:other,What is the major fault line near Kentucky ?
+where is the holland tunnel ?,LOC,LOC:other,Where is the Holland Tunnel ?
+"who wrote the hymn "" amazing grace "" ?",HUM,HUM:ind,Who wrote the hymn `` Amazing Grace '' ?
+what position did willie davis play in baseball ?,HUM,HUM:title,What position did Willie Davis play in baseball ?
+what are platelets ?,DESC,DESC:def,What are platelets ?
+what is severance pay ?,DESC,DESC:def,What is severance pay ?
+what is the name of roy roger 's dog ?,ENTY,ENTY:animal,What is the name of Roy Roger 's dog ?
+where are the national archives ?,LOC,LOC:other,Where are the National Archives ?
+what is a baby turkey called ?,ENTY,ENTY:animal,What is a baby turkey called ?
+what is poliomyelitis ?,DESC,DESC:def,What is poliomyelitis ?
+what is the longest bone in the human body ?,ENTY,ENTY:body,What is the longest bone in the human body ?
+who is a german philosopher ?,HUM,HUM:ind,Who is a German philosopher ?
+what were christopher columbus ' three ships ?,ENTY,ENTY:veh,What were Christopher Columbus ' three ships ?
+what does phi beta kappa mean ?,DESC,DESC:def,What does Phi Beta Kappa mean ?
+what is nicotine ?,DESC,DESC:def,What is nicotine ?
+what is another name for vitamin b1 ?,ENTY,ENTY:termeq,What is another name for vitamin B1 ?
+who discovered radium ?,HUM,HUM:ind,Who discovered radium ?
+what are sunspots ?,DESC,DESC:def,What are sunspots ?
+when was algeria colonized ?,NUM,NUM:date,When was Algeria colonized ?
+what baseball team was the first to make numbers part of their uniform ?,HUM,HUM:gr,What baseball team was the first to make numbers part of their uniform ?
+what continent is egypt on ?,LOC,LOC:other,What continent is Egypt on ?
+what is the capital of mongolia ?,LOC,LOC:city,What is the capital of Mongolia ?
+what is nanotechnology ?,DESC,DESC:def,What is nanotechnology ?
+in the late 1700 's british convicts were used to populate which colony ?,LOC,LOC:other,In the late 1700 's British convicts were used to populate which colony ?
+what state is the geographic center of the lower 48 states ?,LOC,LOC:state,What state is the geographic center of the lower 48 states ?
+what is an obtuse angle ?,DESC,DESC:def,What is an obtuse angle ?
+what are polymers ?,DESC,DESC:def,What are polymers ?
+when is hurricane season in the caribbean ?,NUM,NUM:date,When is hurricane season in the Caribbean ?
+where is the volcano mauna loa ?,LOC,LOC:other,Where is the volcano Mauna Loa ?
+what is another astronomic term for the northern lights ?,ENTY,ENTY:termeq,What is another astronomic term for the Northern Lights ?
+what peninsula is spain part of ?,LOC,LOC:other,What peninsula is Spain part of ?
+when was lyndon b. johnson born ?,NUM,NUM:date,When was Lyndon B. Johnson born ?
+what is acetaminophen ?,DESC,DESC:def,What is acetaminophen ?
+what state has the least amount of rain per year ?,LOC,LOC:state,What state has the least amount of rain per year ?
+who founded american red cross ?,HUM,HUM:ind,Who founded American Red Cross ?
+what year did the milwaukee braves become the atlanta braves ?,NUM,NUM:date,What year did the Milwaukee Braves become the Atlanta Braves ?
+how fast is alcohol absorbed ?,NUM,NUM:speed,How fast is alcohol absorbed ?
+when is the summer solstice ?,NUM,NUM:date,When is the summer solstice ?
+what is supernova ?,DESC,DESC:def,What is supernova ?
+where is the shawnee national forest ?,LOC,LOC:other,Where is the Shawnee National Forest ?
+"what u.s. state 's motto is "" live free or die "" ?",LOC,LOC:state,What U.S. state 's motto is `` Live free or Die '' ?
+where is the lourve ?,LOC,LOC:other,Where is the Lourve ?
+when was the first stamp issued ?,NUM,NUM:date,When was the first stamp issued ?
+what primary colors do you mix to make orange ?,ENTY,ENTY:color,What primary colors do you mix to make orange ?
+how far is pluto from the sun ?,NUM,NUM:dist,How far is Pluto from the sun ?
+what body of water are the canary islands in ?,LOC,LOC:other,What body of water are the Canary Islands in ?
+what is neuropathy ?,DESC,DESC:def,What is neuropathy ?
+where is the euphrates river ?,LOC,LOC:other,Where is the Euphrates River ?
+what is cryptography ?,DESC,DESC:def,What is cryptography ?
+what is natural gas composed of ?,ENTY,ENTY:substance,What is natural gas composed of ?
+who is the prime minister of canada ?,HUM,HUM:ind,Who is the Prime Minister of Canada ?
+what french ruler was defeated at the battle of waterloo ?,HUM,HUM:ind,What French ruler was defeated at the battle of Waterloo ?
+what is leukemia ?,DESC,DESC:def,What is leukemia ?
+where did howard hughes die ?,LOC,LOC:other,Where did Howard Hughes die ?
+what is the birthstone for june ?,ENTY,ENTY:substance,What is the birthstone for June ?
+what is the sales tax in minnesota ?,ENTY,ENTY:other,What is the sales tax in Minnesota ?
+what is the distance in miles from the earth to the sun ?,NUM,NUM:dist,What is the distance in miles from the earth to the sun ?
+what is the average life span for a chicken ?,NUM,NUM:period,What is the average life span for a chicken ?
+when was the first wal-mart store opened ?,NUM,NUM:date,When was the first Wal-Mart store opened ?
+what is relative humidity ?,DESC,DESC:def,What is relative humidity ?
+what city has the zip code of 35824 ?,LOC,LOC:city,What city has the zip code of 35824 ?
+what currency is used in algeria ?,ENTY,ENTY:currency,What currency is used in Algeria ?
+who invented the hula hoop ?,HUM,HUM:ind,Who invented the hula hoop ?
+what was the most popular toy in 1957 ?,ENTY,ENTY:product,What was the most popular toy in 1957 ?
+what is pastrami made of ?,ENTY,ENTY:substance,What is pastrami made of ?
+what is the name of the satellite that the soviet union sent into space in 1957 ?,ENTY,ENTY:product,What is the name of the satellite that the Soviet Union sent into space in 1957 ?
+"what city 's newspaper is called "" the enquirer "" ?",LOC,LOC:city,What city 's newspaper is called `` The Enquirer '' ?
+who invented the slinky ?,HUM,HUM:ind,Who invented the slinky ?
+what are the animals that don 't have backbones called ?,ENTY,ENTY:animal,What are the animals that don 't have backbones called ?
+what is the melting point of copper ?,NUM,NUM:other,What is the melting point of copper ?
+where is the volcano olympus mons located ?,LOC,LOC:other,Where is the volcano Olympus Mons located ?
+who was the 23rd president of the united states ?,HUM,HUM:ind,Who was the 23rd president of the United States ?
+what is the average body temperature ?,NUM,NUM:temp,What is the average body temperature ?
+what does a defibrillator do ?,DESC,DESC:desc,What does a defibrillator do ?
+what is the effect of acid rain ?,DESC,DESC:desc,What is the effect of acid rain ?
+what year did the united states abolish the draft ?,NUM,NUM:date,What year did the United States abolish the draft ?
+how fast is the speed of light ?,NUM,NUM:speed,How fast is the speed of light ?
+what province is montreal in ?,LOC,LOC:state,What province is Montreal in ?
+what new york city structure is also known as the twin towers ?,LOC,LOC:other,What New York City structure is also known as the Twin Towers ?
+what is fungus ?,DESC,DESC:def,What is fungus ?
+what is the most frequently spoken language in the netherlands ?,ENTY,ENTY:lang,What is the most frequently spoken language in the Netherlands ?
+what is sodium chloride ?,DESC,DESC:def,What is sodium chloride ?
+what are the spots on dominoes called ?,ENTY,ENTY:termeq,What are the spots on dominoes called ?
+how many pounds in a ton ?,NUM,NUM:count,How many pounds in a ton ?
+what is influenza ?,DESC,DESC:def,What is influenza ?
+what is ozone depletion ?,DESC,DESC:def,What is ozone depletion ?
+what year was the mona lisa painted ?,NUM,NUM:date,What year was the Mona Lisa painted ?
+"what does "" sitting shiva "" mean ?",DESC,DESC:def,What does `` Sitting Shiva '' mean ?
+"what is the electrical output in madrid , spain ?",ENTY,ENTY:other,"What is the electrical output in Madrid , Spain ?"
+which mountain range in north america stretches from maine to georgia ?,LOC,LOC:mount,Which mountain range in North America stretches from Maine to Georgia ?
+what is plastic made of ?,ENTY,ENTY:substance,What is plastic made of ?
+what is the population of nigeria ?,NUM,NUM:other,What is the population of Nigeria ?
+what does your spleen do ?,DESC,DESC:desc,What does your spleen do ?
+where is the grand canyon ?,LOC,LOC:other,Where is the Grand Canyon ?
+who invented the telephone ?,HUM,HUM:ind,Who invented the telephone ?
+what year did the u.s. buy alaska ?,NUM,NUM:date,What year did the U.S. buy Alaska ?
+what is the name of the leader of ireland ?,HUM,HUM:ind,What is the name of the leader of Ireland ?
+what is phenylalanine ?,DESC,DESC:def,What is phenylalanine ?
+how many gallons of water are there in a cubic foot ?,NUM,NUM:count,How many gallons of water are there in a cubic foot ?
+what are the two houses of the legislative branch ?,ENTY,ENTY:other,What are the two houses of the Legislative branch ?
+what is sonar ?,DESC,DESC:def,What is sonar ?
+"in poland , where do most people live ?",LOC,LOC:other,"In Poland , where do most people live ?"
+what is phosphorus ?,DESC,DESC:def,What is phosphorus ?
+what is the location of the sea of tranquility ?,LOC,LOC:other,What is the location of the Sea of Tranquility ?
+how fast is sound ?,NUM,NUM:speed,How fast is sound ?
+what french province is cognac produced in ?,LOC,LOC:state,What French province is cognac produced in ?
+what is valentine 's day ?,DESC,DESC:def,What is Valentine 's Day ?
+what causes gray hair ?,DESC,DESC:reason,What causes gray hair ?
+what is hypertension ?,DESC,DESC:def,What is hypertension ?
+what is bandwidth ?,DESC,DESC:def,What is bandwidth ?
+what is the longest suspension bridge in the u.s. ?,LOC,LOC:other,What is the longest suspension bridge in the U.S. ?
+what is a parasite ?,DESC,DESC:def,What is a parasite ?
+what is home equity ?,DESC,DESC:def,What is home equity ?
+what do meteorologists do ?,DESC,DESC:desc,What do meteorologists do ?
+what is the criterion for being legally blind ?,ENTY,ENTY:other,What is the criterion for being legally blind ?
+who is the tallest man in the world ?,HUM,HUM:ind,Who is the tallest man in the world ?
+what are the twin cities ?,LOC,LOC:city,What are the twin cities ?
+what did edward binney and howard smith invent in 1903 ?,ENTY,ENTY:other,What did Edward Binney and Howard Smith invent in 1903 ?
+what is the statue of liberty made of ?,ENTY,ENTY:substance,What is the statue of liberty made of ?
+what is pilates ?,DESC,DESC:def,What is pilates ?
+"what planet is known as the "" red "" planet ?",LOC,LOC:other,What planet is known as the `` red '' planet ?
+what is the depth of the nile river ?,NUM,NUM:dist,What is the depth of the Nile river ?
+what is the colorful korean traditional dress called ?,ENTY,ENTY:termeq,What is the colorful Korean traditional dress called ?
+what is mardi gras ?,DESC,DESC:def,What is Mardi Gras ?
+mexican pesos are worth what in u.s. dollars ?,NUM,NUM:money,Mexican pesos are worth what in U.S. dollars ?
+who was the first african american to play for the brooklyn dodgers ?,HUM,HUM:ind,Who was the first African American to play for the Brooklyn Dodgers ?
+who was the first prime minister of canada ?,HUM,HUM:ind,Who was the first Prime Minister of Canada ?
+how many admirals are there in the u.s. navy ?,NUM,NUM:count,How many Admirals are there in the U.S. Navy ?
+what instrument did glenn miller play ?,ENTY,ENTY:instru,What instrument did Glenn Miller play ?
+how old was joan of arc when she died ?,NUM,NUM:period,How old was Joan of Arc when she died ?
+what does the word fortnight mean ?,DESC,DESC:def,What does the word fortnight mean ?
+what is dianetics ?,DESC,DESC:def,What is dianetics ?
+what is the capital of ethiopia ?,LOC,LOC:city,What is the capital of Ethiopia ?
+for how long is an elephant pregnant ?,NUM,NUM:period,For how long is an elephant pregnant ?
+how did janice joplin die ?,DESC,DESC:manner,How did Janice Joplin die ?
+what is the primary language in iceland ?,ENTY,ENTY:lang,What is the primary language in Iceland ?
+what is the difference between am radio stations and fm radio stations ?,DESC,DESC:desc,What is the difference between AM radio stations and FM radio stations ?
+what is osteoporosis ?,DESC,DESC:def,What is osteoporosis ?
+who was the first woman governor in the u.s. ?,HUM,HUM:ind,Who was the first woman governor in the U.S. ?
+what is peyote ?,DESC,DESC:def,What is peyote ?
+what is the esophagus used for ?,DESC,DESC:reason,What is the esophagus used for ?
+what is viscosity ?,DESC,DESC:def,What is viscosity ?
+what year did oklahoma become a state ?,NUM,NUM:date,What year did Oklahoma become a state ?
+what is the abbreviation for texas ?,ABBR,ABBR:abb,What is the abbreviation for Texas ?
+what is a mirror made out of ?,ENTY,ENTY:substance,What is a mirror made out of ?
+where on the body is a mortarboard worn ?,LOC,LOC:other,Where on the body is a mortarboard worn ?
+what was j.f.k. 's wife 's name ?,HUM,HUM:ind,What was J.F.K. 's wife 's name ?
+what does i.v. stand for ?,ABBR,ABBR:exp,What does I.V. stand for ?
+what is the chunnel ?,DESC,DESC:def,What is the chunnel ?
+where is hitler buried ?,LOC,LOC:other,Where is Hitler buried ?
+what are antacids ?,DESC,DESC:def,What are antacids ?
+what is pulmonary fibrosis ?,DESC,DESC:def,What is pulmonary fibrosis ?
+what are quaaludes ?,DESC,DESC:def,What are Quaaludes ?
+what is naproxen ?,DESC,DESC:def,What is naproxen ?
+what is strep throat ?,DESC,DESC:def,What is strep throat ?
+what is the largest city in the u.s. ?,LOC,LOC:city,What is the largest city in the U.S. ?
+what is foot and mouth disease ?,ENTY,ENTY:dismed,What is foot and mouth disease ?
+what is the life expectancy of a dollar bill ?,NUM,NUM:other,What is the life expectancy of a dollar bill ?
+what do you call a professional map drawer ?,ENTY,ENTY:termeq,What do you call a professional map drawer ?
+what are aborigines ?,DESC,DESC:def,What are Aborigines ?
+what is hybridization ?,DESC,DESC:def,What is hybridization ?
+what color is indigo ?,ENTY,ENTY:color,What color is indigo ?
+how old do you have to be in order to rent a car in italy ?,NUM,NUM:period,How old do you have to be in order to rent a car in Italy ?
+what does a barometer measure ?,ENTY,ENTY:other,What does a barometer measure ?
+what color is a giraffe 's tongue ?,ENTY,ENTY:color,What color is a giraffe 's tongue ?
+what does usps stand for ?,ABBR,ABBR:exp,What does USPS stand for ?
+what year did the nfl go on strike ?,NUM,NUM:date,What year did the NFL go on strike ?
+what is solar wind ?,DESC,DESC:def,What is solar wind ?
+what date did neil armstrong land on the moon ?,NUM,NUM:date,What date did Neil Armstrong land on the moon ?
+when was hiroshima bombed ?,NUM,NUM:date,When was Hiroshima bombed ?
+where is the savannah river ?,LOC,LOC:other,Where is the Savannah River ?
+who was the first woman killed in the vietnam war ?,HUM,HUM:ind,Who was the first woman killed in the Vietnam War ?
+what planet has the strongest magnetic field of all the planets ?,LOC,LOC:other,What planet has the strongest magnetic field of all the planets ?
+who is the governor of alaska ?,HUM,HUM:ind,Who is the governor of Alaska ?
+what year did mussolini seize power in italy ?,NUM,NUM:date,What year did Mussolini seize power in Italy ?
+what is the capital of persia ?,LOC,LOC:city,What is the capital of Persia ?
+where is the eiffel tower ?,LOC,LOC:other,Where is the Eiffel Tower ?
+how many hearts does an octopus have ?,NUM,NUM:count,How many hearts does an octopus have ?
+what is pneumonia ?,DESC,DESC:def,What is pneumonia ?
+what is the deepest lake in the us ?,LOC,LOC:other,What is the deepest lake in the US ?
+what is a fuel cell ?,DESC,DESC:def,What is a fuel cell ?
+who was the first u.s. president to appear on tv ?,HUM,HUM:ind,Who was the first U.S. president to appear on TV ?
+where is the little league museum ?,LOC,LOC:other,Where is the Little League Museum ?
+what are the two types of twins ?,ENTY,ENTY:other,What are the two types of twins ?
+what is the brightest star ?,LOC,LOC:other,What is the brightest star ?
+what is diabetes ?,DESC,DESC:def,What is diabetes ?
+when was president kennedy shot ?,NUM,NUM:date,When was President Kennedy shot ?
+what is tmj ?,ABBR,ABBR:exp,What is TMJ ?
+what color is yak milk ?,ENTY,ENTY:color,What color is yak milk ?
+what date was dwight d. eisenhower born ?,NUM,NUM:date,What date was Dwight D. Eisenhower born ?
+what does the technical term isdn mean ?,ABBR,ABBR:exp,What does the technical term ISDN mean ?
+why is the sun yellow ?,DESC,DESC:reason,Why is the sun yellow ?
+what is the conversion rate between dollars and pounds ?,NUM,NUM:money,What is the conversion rate between dollars and pounds ?
+when was abraham lincoln born ?,NUM,NUM:date,When was Abraham Lincoln born ?
+what is the milky way ?,DESC,DESC:def,What is the Milky Way ?
+what is mold ?,DESC,DESC:def,What is mold ?
+what year was mozart born ?,NUM,NUM:date,What year was Mozart born ?
+what is a group of frogs called ?,ENTY,ENTY:animal,What is a group of frogs called ?
+what is the name of william penn 's ship ?,ENTY,ENTY:veh,What is the name of William Penn 's ship ?
+what is the melting point of gold ?,NUM,NUM:other,What is the melting point of gold ?
+what is the street address of the white house ?,LOC,LOC:other,What is the street address of the White House ?
+what is semolina ?,DESC,DESC:def,What is semolina ?
+what fruit is melba sauce made from ?,ENTY,ENTY:food,What fruit is Melba sauce made from ?
+what is ursa major ?,DESC,DESC:def,What is Ursa Major ?
+what is the percentage of water content in the human body ?,NUM,NUM:perc,What is the percentage of water content in the human body ?
+how much does water weigh ?,NUM,NUM:weight,How much does water weigh ?
+what was president lyndon johnson 's reform program called ?,ENTY,ENTY:event,What was President Lyndon Johnson 's reform program called ?
+"what is the murder rate in windsor , ontario ?",NUM,NUM:perc,"What is the murder rate in Windsor , Ontario ?"
+who is the only president to serve 2 non-consecutive terms ?,HUM,HUM:ind,Who is the only president to serve 2 non-consecutive terms ?
+what is the population of australia ?,NUM,NUM:other,What is the population of Australia ?
+who painted the ceiling of the sistine chapel ?,HUM,HUM:ind,Who painted the ceiling of the Sistine Chapel ?
+name a stimulant .,ENTY,ENTY:dismed,Name a stimulant .
+what is the effect of volcanoes on the climate ?,DESC,DESC:desc,What is the effect of volcanoes on the climate ?
+what year did the andy griffith show begin ?,NUM,NUM:date,What year did the Andy Griffith show begin ?
+what is acid rain ?,DESC,DESC:def,What is acid rain ?
+what is the date of mexico 's independence ?,NUM,NUM:date,What is the date of Mexico 's independence ?
+what is the location of lake champlain ?,LOC,LOC:other,What is the location of Lake Champlain ?
+what is the illinois state flower ?,ENTY,ENTY:plant,What is the Illinois state flower ?
+what is maryland 's state bird ?,ENTY,ENTY:animal,What is Maryland 's state bird ?
+what is quicksilver ?,DESC,DESC:def,What is quicksilver ?
+"who wrote "" the divine comedy "" ?",HUM,HUM:ind,Who wrote `` The Divine Comedy '' ?
+what is the speed of light ?,NUM,NUM:speed,What is the speed of light ?
+what is the width of a football field ?,NUM,NUM:dist,What is the width of a football field ?
+why in tennis are zero points called love ?,DESC,DESC:reason,Why in tennis are zero points called love ?
+what kind of dog was toto in the wizard of oz ?,ENTY,ENTY:animal,What kind of dog was Toto in the Wizard of Oz ?
+what is a thyroid ?,DESC,DESC:def,What is a thyroid ?
+what does ciao mean ?,DESC,DESC:def,What does ciao mean ?
+what is the only artery that carries blue blood from the heart to the lungs ?,ENTY,ENTY:body,What is the only artery that carries blue blood from the heart to the lungs ?
+how often does old faithful erupt at yellowstone national park ?,NUM,NUM:other,How often does Old Faithful erupt at Yellowstone National Park ?
+what is acetic acid ?,DESC,DESC:def,What is acetic acid ?
+"what is the elevation of st. louis , mo ?",NUM,NUM:dist,"What is the elevation of St. Louis , MO ?"
+what color does litmus paper turn when it comes into contact with a strong acid ?,ENTY,ENTY:color,What color does litmus paper turn when it comes into contact with a strong acid ?
+what are the colors of the german flag ?,ENTY,ENTY:color,What are the colors of the German flag ?
+what is the moulin rouge ?,DESC,DESC:def,What is the Moulin Rouge ?
+what soviet seaport is on the black sea ?,LOC,LOC:other,What soviet seaport is on the Black Sea ?
+what is the atomic weight of silver ?,NUM,NUM:weight,What is the atomic weight of silver ?
+what currency do they use in brazil ?,ENTY,ENTY:currency,What currency do they use in Brazil ?
+what are pathogens ?,DESC,DESC:def,What are pathogens ?
+what is mad cow disease ?,DESC,DESC:def,What is mad cow disease ?
+name a food high in zinc .,ENTY,ENTY:food,Name a food high in zinc .
+when did north carolina enter the union ?,NUM,NUM:date,When did North Carolina enter the union ?
+where do apple snails live ?,LOC,LOC:other,Where do apple snails live ?
+what are ethics ?,DESC,DESC:def,What are ethics ?
+what does cpr stand for ?,ABBR,ABBR:exp,What does CPR stand for ?
+what is an annuity ?,DESC,DESC:def,What is an annuity ?
+who killed john f. kennedy ?,HUM,HUM:ind,Who killed John F. Kennedy ?
+who was the first vice president of the u.s. ?,HUM,HUM:ind,Who was the first vice president of the U.S. ?
+what birthstone is turquoise ?,ENTY,ENTY:substance,What birthstone is turquoise ?
+who was the first us president to ride in an automobile to his inauguration ?,HUM,HUM:ind,Who was the first US President to ride in an automobile to his inauguration ?
+how old was the youngest president of the united states ?,NUM,NUM:period,How old was the youngest president of the United States ?
+when was ulysses s. grant born ?,NUM,NUM:date,When was Ulysses S. Grant born ?
+what is muscular dystrophy ?,DESC,DESC:def,What is Muscular Dystrophy ?
+who lived in the neuschwanstein castle ?,HUM,HUM:ind,Who lived in the Neuschwanstein castle ?
+what is propylene glycol ?,DESC,DESC:def,What is propylene glycol ?
+what is a panic disorder ?,DESC,DESC:def,What is a panic disorder ?
+who invented the instant polaroid camera ?,HUM,HUM:ind,Who invented the instant Polaroid camera ?
+what is a carcinogen ?,DESC,DESC:def,What is a carcinogen ?
+what is a baby lion called ?,ENTY,ENTY:animal,What is a baby lion called ?
+what is the world 's population ?,NUM,NUM:other,What is the world 's population ?
+what is nepotism ?,DESC,DESC:def,What is nepotism ?
+what is die-casting ?,DESC,DESC:def,What is die-casting ?
+what is myopia ?,DESC,DESC:def,What is myopia ?
+what is the sales tax rate in new york ?,NUM,NUM:other,What is the sales tax rate in New York ?
+developing nations comprise what percentage of the world 's population ?,NUM,NUM:perc,Developing nations comprise what percentage of the world 's population ?
+what is the fourth highest mountain in the world ?,LOC,LOC:mount,What is the fourth highest mountain in the world ?
+what is shakespeare 's nickname ?,HUM,HUM:ind,What is Shakespeare 's nickname ?
+what is the heaviest naturally occurring element ?,ENTY,ENTY:substance,What is the heaviest naturally occurring element ?
+when is father 's day ?,NUM,NUM:date,When is Father 's Day ?
+what does the acronym nasa stand for ?,ABBR,ABBR:exp,What does the acronym NASA stand for ?
+how long is the columbia river in miles ?,NUM,NUM:dist,How long is the Columbia River in miles ?
+"what city 's newspaper is called "" the star "" ?",LOC,LOC:city,What city 's newspaper is called `` The Star '' ?
+what is carbon dioxide ?,DESC,DESC:def,What is carbon dioxide ?
+where is the mason/dixon line ?,LOC,LOC:other,Where is the Mason/Dixon line ?
+when was the boston tea party ?,NUM,NUM:date,When was the Boston tea party ?
+what is metabolism ?,DESC,DESC:def,What is metabolism ?
+"which u.s.a. president appeared on "" laugh-in "" ?",HUM,HUM:ind,Which U.S.A. president appeared on `` Laugh-In '' ?
+what are cigarettes made of ?,ENTY,ENTY:substance,What are cigarettes made of ?
+what is the capital of zimbabwe ?,LOC,LOC:city,What is the capital of Zimbabwe ?
+what does nasa stand for ?,ABBR,ABBR:exp,What does NASA stand for ?
+what is the state flower of michigan ?,ENTY,ENTY:plant,What is the state flower of Michigan ?
+what are semiconductors ?,DESC,DESC:def,What are semiconductors ?
+what is nuclear power ?,DESC,DESC:def,What is nuclear power ?
+what is a tsunami ?,DESC,DESC:def,What is a tsunami ?
+who is the congressman from state of texas on the armed forces committee ?,HUM,HUM:ind,Who is the congressman from state of Texas on the armed forces committee ?
+who was president in 1913 ?,HUM,HUM:ind,Who was president in 1913 ?
+when was the first kidney transplant ?,NUM,NUM:date,When was the first kidney transplant ?
+what are canada 's two territories ?,LOC,LOC:other,What are Canada 's two territories ?
+what was the name of the plane lindbergh flew solo across the atlantic ?,ENTY,ENTY:veh,What was the name of the plane Lindbergh flew solo across the Atlantic ?
+what is genocide ?,DESC,DESC:def,What is genocide ?
+what continent is argentina on ?,LOC,LOC:other,What continent is Argentina on ?
+what monastery was raided by vikings in the late eighth century ?,ENTY,ENTY:other,What monastery was raided by Vikings in the late eighth century ?
+what is an earthquake ?,DESC,DESC:def,What is an earthquake ?
+where is the tallest roller coaster located ?,LOC,LOC:other,Where is the tallest roller coaster located ?
+what are enzymes ?,DESC,DESC:def,What are enzymes ?
+who discovered oxygen ?,HUM,HUM:ind,Who discovered oxygen ?
+what is bangers and mash ?,DESC,DESC:def,What is bangers and mash ?
+what is the name given to the tiger at louisiana state university ?,ENTY,ENTY:animal,What is the name given to the Tiger at Louisiana State University ?
+where are the british crown jewels kept ?,LOC,LOC:other,Where are the British crown jewels kept ?
+who was the first person to reach the north pole ?,HUM,HUM:ind,Who was the first person to reach the North Pole ?
+what is an ulcer ?,DESC,DESC:def,What is an ulcer ?
+what is vertigo ?,DESC,DESC:def,What is vertigo ?
+what is the spirometer test ?,DESC,DESC:def,What is the spirometer test ?
+when is the official first day of summer ?,NUM,NUM:date,When is the official first day of summer ?
+what does the abbreviation sos mean ?,ABBR,ABBR:exp,What does the abbreviation SOS mean ?
+what is the smallest bird in britain ?,ENTY,ENTY:animal,What is the smallest bird in Britain ?
+who invented trivial pursuit ?,HUM,HUM:ind,Who invented Trivial Pursuit ?
+what gasses are in the troposphere ?,ENTY,ENTY:substance,What gasses are in the troposphere ?
+which country has the most water pollution ?,LOC,LOC:country,Which country has the most water pollution ?
+what is the scientific name for elephant ?,ENTY,ENTY:animal,What is the scientific name for elephant ?
+"who is the actress known for her role in the movie "" gypsy "" ?",HUM,HUM:ind,Who is the actress known for her role in the movie `` Gypsy '' ?
+what breed of hunting dog did the beverly hillbillies own ?,ENTY,ENTY:animal,What breed of hunting dog did the Beverly Hillbillies own ?
+what is the rainiest place on earth ?,LOC,LOC:other,What is the rainiest place on Earth ?
+who was the first african american to win the nobel prize in literature ?,HUM,HUM:ind,Who was the first African American to win the Nobel Prize in literature ?
+when is st. patrick 's day ?,NUM,NUM:date,When is St. Patrick 's Day ?
+what was fdr 's dog 's name ?,ENTY,ENTY:animal,What was FDR 's dog 's name ?
+what colors need to be mixed to get the color pink ?,ENTY,ENTY:color,What colors need to be mixed to get the color pink ?
+what is the most popular sport in japan ?,ENTY,ENTY:sport,What is the most popular sport in Japan ?
+what is the active ingredient in baking soda ?,ENTY,ENTY:food,What is the active ingredient in baking soda ?
+when was thomas jefferson born ?,NUM,NUM:date,When was Thomas Jefferson born ?
+how cold should a refrigerator be ?,NUM,NUM:temp,How cold should a refrigerator be ?
+when was the telephone invented ?,NUM,NUM:date,When was the telephone invented ?
+what is the most common eye color ?,ENTY,ENTY:color,What is the most common eye color ?
+where was the first golf course in the united states ?,LOC,LOC:other,Where was the first golf course in the United States ?
+what is schizophrenia ?,DESC,DESC:def,What is schizophrenia ?
+what is angiotensin ?,DESC,DESC:def,What is angiotensin ?
+what did jesse jackson organize ?,HUM,HUM:gr,What did Jesse Jackson organize ?
+what is new york 's state bird ?,ENTY,ENTY:animal,What is New York 's state bird ?
+what is the national park in utah ?,LOC,LOC:other,What is the National Park in Utah ?
+what is susan b. anthony 's birthday ?,NUM,NUM:date,What is Susan B. Anthony 's birthday ?
+in which state would you find the catskill mountains ?,LOC,LOC:state,In which state would you find the Catskill Mountains ?
+what do you call a word that is spelled the same backwards and forwards ?,ENTY,ENTY:termeq,What do you call a word that is spelled the same backwards and forwards ?
+what are pediatricians ?,DESC,DESC:def,What are pediatricians ?
+"what chain store is headquartered in bentonville , arkansas ?",HUM,HUM:gr,"What chain store is headquartered in Bentonville , Arkansas ?"
+what are solar cells ?,DESC,DESC:def,What are solar cells ?
+what is compounded interest ?,DESC,DESC:def,What is compounded interest ?
+what are capers ?,DESC,DESC:def,What are capers ?
+what is an antigen ?,DESC,DESC:def,What is an antigen ?
+what currency does luxembourg use ?,ENTY,ENTY:currency,What currency does Luxembourg use ?
+what is the population of venezuela ?,NUM,NUM:other,What is the population of Venezuela ?
+what type of polymer is used for bulletproof vests ?,ENTY,ENTY:other,What type of polymer is used for bulletproof vests ?
+what currency does argentina use ?,ENTY,ENTY:currency,What currency does Argentina use ?
+what is a thermometer ?,DESC,DESC:def,What is a thermometer ?
+what canadian city has the largest population ?,LOC,LOC:city,What Canadian city has the largest population ?
+what color are crickets ?,ENTY,ENTY:color,What color are crickets ?
+which country gave new york the statue of liberty ?,LOC,LOC:country,Which country gave New York the Statue of Liberty ?
+what was the name of the first u.s. satellite sent into space ?,ENTY,ENTY:product,What was the name of the first U.S. satellite sent into space ?
+what precious stone is a form of pure carbon ?,ENTY,ENTY:substance,What precious stone is a form of pure carbon ?
+what kind of gas is in a fluorescent bulb ?,ENTY,ENTY:substance,What kind of gas is in a fluorescent bulb ?
+what is rheumatoid arthritis ?,DESC,DESC:def,What is rheumatoid arthritis ?
+"what river runs through rowe , italy ?",LOC,LOC:other,"What river runs through Rowe , Italy ?"
+what is cerebral palsy ?,DESC,DESC:def,What is cerebral palsy ?
+"what city is also known as "" the gateway to the west "" ?",LOC,LOC:city,What city is also known as `` The Gateway to the West '' ?
+how far away is the moon ?,NUM,NUM:dist,How far away is the moon ?
+what is the source of natural gas ?,ENTY,ENTY:other,What is the source of natural gas ?
+in what spacecraft did u.s. astronaut alan shepard make his historic 1961 flight ?,ENTY,ENTY:veh,In what spacecraft did U.S. astronaut Alan Shepard make his historic 1961 flight ?
+what is pectin ?,DESC,DESC:def,What is pectin ?
+what is bio-diversity ?,DESC,DESC:def,What is bio-diversity ?
+what 's the easiest way to remove wallpaper ?,ENTY,ENTY:techmeth,What 's the easiest way to remove wallpaper ?
+what year did the titanic start on its journey ?,NUM,NUM:date,What year did the Titanic start on its journey ?
+how much of an apple is water ?,NUM,NUM:count,How much of an apple is water ?
+who was the 22nd president of the us ?,HUM,HUM:ind,Who was the 22nd President of the US ?
+what is the money they use in zambia ?,ENTY,ENTY:currency,What is the money they use in Zambia ?
+how many feet in a mile ?,NUM,NUM:count,How many feet in a mile ?
+what is the birthstone of october ?,ENTY,ENTY:substance,What is the birthstone of October ?
+what is e-coli ?,DESC,DESC:def,What is e-coli ?

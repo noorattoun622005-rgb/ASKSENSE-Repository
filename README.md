@@ -96,6 +96,28 @@ jupyter lab notebooks/01_eda.ipynb
 The data is already in `data/raw/`. If you need to download it again, run `python src/download_data.py`.
 The notebook also works on Google Colab; it downloads the data by itself.
 
+### Phase 2: preprocessing
+
+Run this from the main `ASKSENSE-Repository` folder. It cleans the data and creates the train/validation/test split:
+
+```bash
+python src/preprocess.py
+```
+
+You should see:
+
+```
+raw train: 5452
+exact duplicates removed: 71
+near duplicates removed: 5
+test overlap removed: 11
+clean train: 5365
+train: 4828 | val: 537 | test: 500
+```
+
+The clean files are saved in `data/processed/` (`train.csv`, `val.csv`, `test.csv`) and the numbers for each step in `reports/preprocessing_summary.json`.
+The same steps, one per cell, are in `notebooks/02_preprocessing.ipynb`.
+
 ## Folders
 
 ```
@@ -105,13 +127,14 @@ ASKSENSE-Repository/
 ├── app.py                 Streamlit app (phase 3)
 ├── data/
 │   ├── raw/               the original TREC files
-│   ├── processed/         cleaned data (phase 2)
+│   ├── processed/         cleaned train/val/test files
 │   └── README.md
 ├── notebooks/
-│   └── 01_eda.ipynb       data analysis
+│   ├── 01_eda.ipynb       data analysis
+│   └── 02_preprocessing.ipynb  cleaning, step by step
 ├── src/
 │   ├── download_data.py
-│   ├── preprocess.py      (phase 2)
+│   ├── preprocess.py      cleaning and splitting
 │   ├── train_baseline.py  (phase 2)
 │   ├── train_neural.py    (phase 3)
 │   └── evaluate.py        (phase 2-3)

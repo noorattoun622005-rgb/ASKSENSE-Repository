@@ -1,0 +1,27 @@
+{
+  "raw_train": 5452,
+  "raw_test": 500,
+  "exact_duplicates": 71,
+  "near_duplicates": 5,
+  "questions_with_two_labels": [
+    "What is the chromosome number of an elephant ?"
+  ],
+  "overlap_questions": [
+    "What is viscosity ?",
+    "How many hearts does an octopus have ?",
+    "What are amphibians ?",
+    "What are the Twin Cities ?",
+    "What is the largest city in the world ?",
+    "What is leukemia ?",
+    "What is diabetes ?",
+    "How far away is the moon ?",
+    "What does NASA stand for ?",
+    "What is the Milky Way ?",
+    "What does CPR stand for ?"
+  ],
+  "removed_test_overlap": 11,
+  "clean_train_total": 5365,
+  "train": 4828,
+  "validation": 537,
+  "test": 500
+}
