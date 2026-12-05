@@ -1,0 +1,136 @@
+# AskSense: Intelligent Question Understanding
+
+AskSense reads a question and tries to figure out what kind of answer it's asking for. Is it asking about a person? A number? A place? A definition?
+
+We're building this as our project for the Natural Language Processing course at JUST (2026/2027). We compare a classical model with a neural model, and we also test whether they still give the right answer when a question is asked in a different way.
+
+**Team:** Noor Attoun, Shahed Alomari, Fatin Jadou, Duaa Asouly ([who did what](CONTRIBUTIONS.md))
+
+---
+
+## The idea
+
+Some examples of what the system should do:
+
+| Question | Main class | Detailed label |
+|---|---|---|
+| Who painted the Mona Lisa? | HUM (person) | HUM:ind |
+| How far is it from Denver to Aspen? | NUM (number) | NUM:dist |
+| What city hosted the 1992 Olympics? | LOC (place) | LOC:city |
+| What does NASA stand for? | ABBR (abbreviation) | ABBR:exp |
+| Why is the sky blue? | DESC (description) | DESC:reason |
+
+There are 6 main classes and 50 detailed labels. We report accuracy and macro-F1 for both levels. Macro-F1 matters more for us because some classes are really small.
+
+## What we want to find out
+
+1. **Does the model read the whole question?** "What" starts 59% of the questions and shows up in all six classes. *What city...* is a place but *what year...* is a number. We want to see whether the models learn this or just look at the first word.
+2. **Where does BERT actually help?** On the 6 main classes both models should do well. The 50 detailed labels are a lot harder, since some have only 4 examples, so we expect the real difference to show up there.
+3. **What happens if we re-phrase the question?** We'll write around 100 new versions of test questions ourselves, like "Who wrote Hamlet?" → "Hamlet was written by whom?", and count how often each model changes its answer.
+
+## Dataset
+
+We use the **TREC Question Classification** dataset by Li & Roth (2002).
+
+- Link: https://cogcomp.seas.upenn.edu/Data/QA/QC/ (also on Hugging Face as `CogComp/trec`)
+- 5,452 training questions + 500 test questions, all in English
+- Free for research and teaching
+
+More details are in [data/README.md](data/README.md).
+
+## What we found in the data
+
+All of this is in [notebooks/01_eda.ipynb](notebooks/01_eda.ipynb).
+
+- Nothing is missing, no question is empty and every label is valid.
+- ABBR is tiny (1.6% of the data), and some detailed labels have only 4 questions.
+- The test set is mixed differently from training: there are more DESC questions and fewer HUM ones.
+- Questions are short, around 10 words in train and 7.5 in test, and test questions are shorter in every class.
+- There are 8,678 different words, and 60% of them appear only once.
+- All the question words (what, how, who...) are on the usual stop-word list, so **we keep stop words**.
+- Each class has its own phrases: "how many" for NUM, "stand for" for ABBR, "who was" for HUM.
+- Things to clean: 71 repeated questions, 5 near-repeats, 10 questions that are also in the test set, 1 broken character and 394 old-style quotes.
+
+<p align="center">
+  <img src="reports/figures/fig4_first_word.png" width="560" alt="what questions by class"><br>
+  <em>"What" questions show up in every class.</em>
+</p>
+
+## Our plan
+
+<p align="center">
+  <img src="reports/figures/fig0_pipeline.png" width="850" alt="pipeline">
+</p>
+
+- **Cleaning:** remove repeats and the questions that are also in the test set, fix the broken character and the quotes, lowercase everything, and keep stop words.
+- **Split:** the official 500 test questions are only used at the very end. We take 10% of the training set for validation (seed 42).
+- **Classical model:** TF-IDF (words, word pairs and character n-grams) + logistic regression. We'll also try Naive Bayes.
+- **Neural model:** fine-tuned `bert-base-uncased`, and a BiLSTM if we have time.
+- **App:** a Streamlit page where you type a question and get its class.
+
+## Progress
+
+- [x] Phase 1: dataset, data analysis, project plan
+- [ ] Phase 2: cleaning + classical model
+- [ ] Phase 3: BERT, comparison, re-phrased questions, Streamlit app
+
+## How to run it
+
+You need Python 3.10 or newer.
+
+```bash
+git clone https://github.com/noorattoun622005-rgb/ASKSENSE-Repository.git
+cd ASKSENSE-Repository
+python -m venv .venv
+# Windows: .venv\Scripts\activate
+# Mac/Linux: source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+Then open the notebook:
+
+```bash
+jupyter lab notebooks/01_eda.ipynb
+```
+
+The data is already in `data/raw/`. If you need to download it again, run `python src/download_data.py`.
+The notebook also works on Google Colab; it downloads the data by itself.
+
+## Folders
+
+```
+ASKSENSE-Repository/
+├── README.md
+├── requirements.txt
+├── app.py                 Streamlit app (phase 3)
+├── data/
+│   ├── raw/               the original TREC files
+│   ├── processed/         cleaned data (phase 2)
+│   └── README.md
+├── notebooks/
+│   └── 01_eda.ipynb       data analysis
+├── src/
+│   ├── download_data.py
+│   ├── preprocess.py      (phase 2)
+│   ├── train_baseline.py  (phase 2)
+│   ├── train_neural.py    (phase 3)
+│   └── evaluate.py        (phase 2-3)
+├── models/
+├── reports/figures/       all the charts
+└── CONTRIBUTIONS.md
+```
+
+## Results
+
+Coming soon!
+
+| Model | Accuracy (6 classes) | Macro-F1 (6 classes) | Accuracy (50 labels) | Macro-F1 (50 labels) |
+|---|---|---|---|---|
+| TF-IDF + Logistic Regression | | | | |
+| BERT | | | | |
+
+## References
+
+- Li, X., & Roth, D. (2002). Learning question classifiers. *COLING 2002*.
+- Hovy, E., et al. (2001). Toward semantics-based answer pinpointing. *HLT 2001*.
+- Devlin, J., et al. (2019). BERT: Pre-training of deep bidirectional transformers for language understanding. *NAACL 2019*.
