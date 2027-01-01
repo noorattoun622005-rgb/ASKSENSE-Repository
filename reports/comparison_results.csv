@@ -1,0 +1,5 @@
+target,model,accuracy,macro_f1,errors
+coarse,Logistic Regression,0.89,0.878874527651976,55
+coarse,BERT,0.968,0.9632874399710162,16
+fine,Logistic Regression,0.806,0.7091142620091568,97
+fine,BERT,0.904,0.814639588320475,48
