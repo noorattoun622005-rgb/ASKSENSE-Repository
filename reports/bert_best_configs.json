@@ -1,0 +1,22 @@
+{
+  "coarse": {
+    "learning_rate": 3e-05,
+    "epochs": 5,
+    "val_accuracy": 0.9608938547486033,
+    "val_macro_f1": 0.9590075551903289,
+    "model_name": "bert-base-uncased",
+    "batch_size": 32,
+    "max_len": 64,
+    "seed": 42
+  },
+  "fine": {
+    "learning_rate": 5e-05,
+    "epochs": 5,
+    "val_accuracy": 0.9124767225325885,
+    "val_macro_f1": 0.7685676223235952,
+    "model_name": "bert-base-uncased",
+    "batch_size": 32,
+    "max_len": 64,
+    "seed": 42
+  }
+}
