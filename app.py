@@ -1,9 +1,11 @@
-"""AskSense - first Streamlit draft (classical baseline).
+"""AskSense - Streamlit app for question classification by expected answer type.
 
-The user types a question; the app predicts the TYPE of the answer
-(coarse class + top fine classes) with the saved Logistic Regression models.
+The user types an English question. The app predicts the TYPE of the answer
+(one of 6 coarse classes and the most likely fine classes), not the answer itself.
+Two models can be used: the fine-tuned BERT model (default) and the classical
+TF-IDF + Logistic Regression baseline, so the user can compare them.
 
-Run from the repository root:
+Run from the main folder of the repository:
     streamlit run app.py
 """
 
@@ -15,8 +17,8 @@ import streamlit as st
 from scipy.sparse import hstack
 
 MODELS_DIR = Path(__file__).resolve().parent / "models"
-COARSE_MODEL_FILE = "lr_coarse_with_stopwords.joblib"
-FINE_MODEL_FILE = "lr_fine_with_stopwords.joblib"
+MAX_CHARS = 300
+MAX_WORDS = 50
 
 COARSE_MEANING = {
     "ABBR": "Abbreviation",
@@ -29,10 +31,10 @@ COARSE_MEANING = {
 
 EXAMPLE_QUESTIONS = [
     "Who wrote Hamlet?",
-    "Where is the Eiffel Tower?",
     "How many people live in Jordan?",
     "What does NASA stand for?",
-    "What is a black hole?",
+    "Where is the Eiffel Tower?",
+    "What is the Ohio state bird?",
 ]
 
 
@@ -46,24 +48,70 @@ def clean_question(text):
     return re.sub(r"\s+", " ", text).strip()
 
 
+def check_input(text):
+    """Return (error, warning) messages for empty, too long or invalid input."""
+    if not text.strip():
+        return "Please type a question first.", None
+    if len(text) > MAX_CHARS or len(text.split()) > MAX_WORDS:
+        return f"The question is too long. Please keep it under {MAX_WORDS} words.", None
+    if len(re.findall(r"[A-Za-z]", text)) < 3:
+        return "Please type an English question (the model was trained on English only).", None
+    if re.search(r"[^\x00-\x7f]", text):
+        return None, "Some non-English characters were removed before prediction."
+    if not text.strip().endswith("?"):
+        return None, "This does not look like a question. The prediction may be less reliable."
+    return None, None
+
+
+def bert_available():
+    """True when both fine-tuned BERT models are in the models folder."""
+    return all((MODELS_DIR / f"bert_{t}" / "config.json").exists() for t in ("coarse", "fine"))
+
+
 @st.cache_resource
-def load_bundle(file_name):
-    """Load one saved model bundle once and keep it in memory."""
-    return joblib.load(MODELS_DIR / file_name)
+def load_lr(target):
+    """Load the saved Logistic Regression bundle once."""
+    return joblib.load(MODELS_DIR / f"lr_{target}_with_stopwords.joblib")
 
 
-def predict_top(bundle, question, top=3):
-    """Return the `top` most likely classes as (label, score) pairs."""
-    cleaned = [clean_question(question)]
-    features = hstack(
-        [bundle["word_vectorizer"].transform(cleaned),
-         bundle["char_vectorizer"].transform(cleaned)],
-        format="csr",
-    )
-    classifier = bundle["classifier"]
-    scores = classifier.predict_proba(features)[0]
-    best = scores.argsort()[::-1][:top]
-    return [(classifier.classes_[i], float(scores[i])) for i in best]
+@st.cache_resource
+def load_bert(target):
+    """Load the fine-tuned BERT model and its tokenizer once."""
+    from transformers import AutoModelForSequenceClassification, AutoTokenizer
+    path = MODELS_DIR / f"bert_{target}"
+    return AutoTokenizer.from_pretrained(path), AutoModelForSequenceClassification.from_pretrained(path).eval()
+
+
+def predict(model_name, target, question, top=3):
+    """Return the `top` most likely classes as (label, probability) pairs."""
+    cleaned = clean_question(question)
+    if model_name == "BERT":
+        import torch
+        tok, model = load_bert(target)
+        with torch.no_grad():
+            probs = torch.softmax(model(**tok(cleaned, return_tensors="pt", truncation=True, max_length=64)).logits, dim=1)[0]
+        labels = [model.config.id2label[i] for i in range(len(probs))]
+        probs = probs.tolist()
+    else:
+        b = load_lr(target)
+        X = hstack([b["word_vectorizer"].transform([cleaned]), b["char_vectorizer"].transform([cleaned])], format="csr")
+        probs = b["classifier"].predict_proba(X)[0].tolist()
+        labels = list(b["classifier"].classes_)
+    ranked = sorted(zip(labels, probs), key=lambda p: p[1], reverse=True)
+    return ranked[:top]
+
+
+def show_result(model_name, question):
+    """Display the coarse answer type, its confidence and the top fine classes."""
+    coarse, conf = predict(model_name, "coarse", question, top=1)[0]
+    st.markdown(f"#### {model_name}")
+    st.success(f"**{coarse}**: {COARSE_MEANING.get(coarse, '')}")
+    st.progress(conf, text=f"Confidence: {conf:.0%}")
+    if conf < 0.5:
+        st.caption("Low confidence: the model is not sure about this question.")
+    st.write("Most likely fine classes:")
+    for label, p in predict(model_name, "fine", question):
+        st.write(f"- `{label}`: {p:.0%}")
 
 
 def set_question(text):
@@ -71,54 +119,46 @@ def set_question(text):
     st.session_state["question"] = text
 
 
-def show_prediction(question):
-    """Predict and display the result for one question."""
-    coarse_label, coarse_score = predict_top(load_bundle(COARSE_MODEL_FILE), question, top=1)[0]
-    fine_top = predict_top(load_bundle(FINE_MODEL_FILE), question, top=3)
-
-    st.subheader("Predicted answer type")
-    st.success(f"{coarse_label}: {COARSE_MEANING.get(coarse_label, '')}")
-    st.caption(f"Model score: {coarse_score:.0%} (Logistic Regression scores are often too confident, "
-               "so read them as a ranking, not as a real probability)")
-
-    st.subheader("Most likely fine classes")
-    for label, score in fine_top:
-        st.write(f"**{label}**")
-        st.progress(min(max(score, 0.0), 1.0))
-
-    if question.strip().lower().startswith("what"):
-        st.info("Questions that start with 'what' are the hardest for this model "
-                "(about 14% coarse errors on the test set), so double-check this one.")
-
-
 def main():
     st.set_page_config(page_title="AskSense", page_icon="?")
     st.title("AskSense")
-    st.write("Type an English question. The app predicts the **type of the answer** "
-             "(not the answer itself).")
+    st.write("Type an English question. The app predicts the **type of the answer** (not the answer itself).")
 
-    missing = [f for f in (COARSE_MODEL_FILE, FINE_MODEL_FILE) if not (MODELS_DIR / f).exists()]
-    if missing:
-        st.error(f"Model files not found in {MODELS_DIR}: {', '.join(missing)}. "
-                 "Run `python src/train_baseline.py` first.")
-        st.stop()
-
-    st.text_input("Your question", key="question", placeholder="e.g. Who painted the Mona Lisa?")
-
-    st.write("Or try an example:")
-    columns = st.columns(len(EXAMPLE_QUESTIONS))
-    for column, example in zip(columns, EXAMPLE_QUESTIONS):
-        column.button(example, on_click=set_question, args=(example,), use_container_width=True)
-
-    question = st.session_state.get("question", "").strip()
-    if question:
-        show_prediction(question)
+    models = (["BERT"] if bert_available() else []) + ["Logistic Regression"]
+    if not bert_available():
+        st.info("BERT models were not found in models/, so only the classical model is available. "
+                "See the README for the download link.")
 
     with st.sidebar:
+        st.header("Settings")
+        model_name = st.radio("Model", models)
+        compare = len(models) > 1 and st.checkbox("Compare both models")
         st.header("About")
-        st.write("Model: TF-IDF (words + characters) with Logistic Regression, trained on TREC (6 and 50 classes).")
-        st.write("Validation accuracy: 90.1% (6 classes), 82.9% (50 classes).")
-        st.write("Test accuracy: 89.0% (6 classes), 80.6% (50 classes).")
+        st.write("Trained on the TREC question classification dataset: 6 coarse and 50 fine classes.")
+        st.write("Test accuracy of the classical model: 89.0% (6 classes), 80.6% (50 classes).")
+
+    st.text_input("Your question", key="question", placeholder="e.g. Who painted the Mona Lisa?")
+    st.write("Or try an example:")
+    cols = st.columns(len(EXAMPLE_QUESTIONS))
+    for col, ex in zip(cols, EXAMPLE_QUESTIONS):
+        col.button(ex, on_click=set_question, args=(ex,), use_container_width=True)
+
+    question = st.session_state.get("question", "")
+    if st.button("Classify", type="primary") or question:
+        error, warning = check_input(question)
+        if error:
+            st.warning(error)
+            return
+        if warning:
+            st.caption(warning)
+        if compare:
+            left, right = st.columns(2)
+            with left:
+                show_result("BERT", question)
+            with right:
+                show_result("Logistic Regression", question)
+        else:
+            show_result(model_name, question)
 
 
 if __name__ == "__main__":

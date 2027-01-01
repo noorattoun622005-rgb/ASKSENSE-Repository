@@ -1,8 +1,19 @@
+# Python 3.11 or newer (the project was run on Python 3.13)
+
+# Data and classical models
 numpy==2.1.3
-pandas==2.2.3
-matplotlib==3.9.2
-scikit-learn==1.6.1
-jupyterlab==4.2.5
-ipykernel==6.29.5
-nbconvert==7.16.4
-nbformat==5.10.4
+pandas==2.3.3
+scipy==1.16.3
+scikit-learn==1.6.1   # the saved TF-IDF models were trained with this version
+joblib==1.6.0
+
+# Charts and notebooks
+matplotlib==3.10.0
+jupyter==1.1.1
+
+# BERT
+torch==2.14.1
+transformers==5.20.2   # the fine-tuned BERT models were saved with this version
+
+# Demo app
+streamlit==1.69.0
