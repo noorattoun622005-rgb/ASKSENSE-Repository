@@ -1,0 +1,15 @@
+sample_id,type,reason,raw_question,true_coarse,bert_coarse,bert_coarse_conf,lr_coarse
+190,Questionable gold label,"Labeled ENTY, but a tax rate is a number or a short description",What is the sales tax in Minnesota ?,ENTY,DESC,0.9934,DESC
+223,Questionable gold label,"Labeled ENTY, but an electrical output is a number, so NUM is reasonable","What is the electrical output in Madrid , Spain ?",ENTY,NUM,0.9929,DESC
+249,Questionable gold label,"Labeled ENTY, but a criterion is a short explanation, so DESC is reasonable",What is the criterion for being legally blind ?,ENTY,DESC,0.996,DESC
+99,Questionable gold label,"A winning streak is counted in games, so NUM is reasonable",What is the longest major league baseball-winning streak ?,ENTY,NUM,0.9613,HUM
+135,Place word pulls to LOC,"'near Kentucky' makes BERT answer with a place, but a fault line is a thing",What is the major fault line near Kentucky ?,ENTY,LOC,0.9964,ENTY
+425,Place word pulls to LOC,"A monastery is a building, so BERT reads it as a location",What monastery was raided by Vikings in the late eighth century ?,ENTY,LOC,0.993,HUM
+488,Place word pulls to LOC,"'source of' sounds like 'where from', but the answer is a thing",What is the source of natural gas ?,ENTY,LOC,0.9639,ENTY
+291,'What is X?' read as a definition,Looks like a definition question; the label wants the disease type (ENTY),What is foot and mouth disease ?,ENTY,DESC,0.9951,ENTY
+325,'What is X?' read as a definition,'What does X mean' is used for both abbreviations and definitions,What does the technical term ISDN mean ?,ABBR,DESC,0.9325,DESC
+251,'What is X?' read as a definition,"'What are the twin cities?' asks which cities (LOC), not a definition",What are the twin cities ?,LOC,DESC,0.7875,LOC
+496,Money or time words pull to NUM,"'money' suggests an amount, but the answer is a currency name (ENTY)",What is the money they use in Zambia ?,ENTY,NUM,0.7826,ENTY
+241,Money or time words pull to NUM,"'Day' suggests a date, but the question asks what the day is (DESC)",What is Valentine 's Day ?,DESC,NUM,0.749,DESC
+293,Person word pulls to HUM,"'map drawer' is a person, but the answer is the word 'cartographer' (ENTY)",What do you call a professional map drawer ?,ENTY,HUM,0.997,ENTY
+460,Person word pulls to HUM,"The answer is an organization (HUM:gr), but BERT predicts a thing",What did Jesse Jackson organize ?,HUM,ENTY,0.9977,ENTY
